@@ -332,6 +332,131 @@ Strings can contain letters, numbers, spaces, and special characters.<br>
     `;
 }
 
+function renderNumbers(content){
+    content.innerHTML = 
+    `
+<h1>PHP Numbers</h1>
+
+<h3>PHP Numbers</h3>
+<p>
+Numbers are used to perform mathematical calculations in PHP.<br>
+PHP mainly supports two numerical types:<br>
+</p>
+<ul>
+    <li>Integers</li>
+    <li>Floating-point numbers</li>
+</ul>
+
+<h3>Integer Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+               &lt;?php
+                    $x = 100;
+                    $y = 50;
+                    
+                    echo $x + $y;
+               ?&gt;
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+<h3>Float Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+               &lt;?php
+                    $price = 25.50;
+                    $tax = 5.25;
+                    
+                    echo $price + $tax;
+               ?&gt;
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+<h3>Mathematical Functions</h3>
+<p>PHP provides mathematical functions such as abs(), round(), sqrt(), max(), and min().</p>
+
+    `;
+}
+
+function renderTypeCasting(content){
+    content.innerHTML = 
+    `
+<h1>PHP Type Casting</h1>
+
+<h3>What Is Type Casting?</h3>
+<p>
+Type casting means converting a value from one data type into another.<br>
+PHP allows developers to convert values into different types when necessary.<br>
+</p>
+
+<h3>Common Type Casts</h3>
+<ul>
+    <li>(string) – Converts to a string.</li>
+    <li>(int) – Converts to an integer.</li>
+    <li>(float) – Converts to a float.</li>
+    <li>(bool) – Converts to a Boolean.</li>
+    <li>(array) – Converts to an array.</li>
+</ul>
+
+<h3>Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+               &lt;?php
+                    $number = "100";
+                    
+                    $convertedNumber = (int)$number;
+                    
+                    var_dump($convertedNumber);
+               ?&gt;
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+    `;
+}
+
+function renderContants(content){
+    content.innerHTML = 
+    `
+<h1>PHP Constants</h1>
+
+<h3>What Is a Constant?</h3>
+<p>
+A constant is an identifier for a value that cannot be changed after it has been defined.<br>
+Constants are useful for storing fixed information such as application names and configuration values.<br>
+</p>
+
+<h3>Creating Constants</h3>
+<p>PHP provides the define() function and the const keyword to create constants.</p>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+               &lt;?php
+                    define("SITE_NAME", "SchoolX");
+                    
+                    echo SITE_NAME;
+               ?&gt;
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+<h3>Important Points</h3>
+<ul>
+    <li>Constants do not use the $ symbol.</li>
+    <li>Constants cannot be changed after definition.</li>
+    <li>Constants are useful for fixed values.</li>
+</ul>
+
+    `;
+}
+
 
 
 document.querySelectorAll('.linkd').forEach(link => {
@@ -357,11 +482,11 @@ document.querySelectorAll('.linkd').forEach(link => {
     }else if (module === 'strings') {
       renderStrings(content);
     }else if (module === 'numbers') {
-      renderLists(content);
+      renderNumbers(content);
     }else if (module === 'type_casting') {
-      renderTables(content);
+      renderTypeCasting(content);
     }else if (module === 'constants') {
-      renderForms(content);
+      renderContants(content);
     } 
   });
 });
