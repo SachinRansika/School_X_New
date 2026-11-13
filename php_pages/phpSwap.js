@@ -174,6 +174,166 @@ Comments are notes written inside a program to explain the code. They are ignore
     `;
 }
 
+function renderVariables(content){
+    content.innerHTML = 
+    `
+<h1>PHP Variables</h1>
+
+<h3>What Are Variables?</h3>
+<p>
+Variables are used to store information in a program. In PHP, every variable starts with the dollar sign $.
+</p>
+
+<h3>Creating Variables</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+               &lt;?php
+                      $name = "John";
+                      $age = 20;
+                      
+                      echo $name;
+                      echo $age;
+               ?&gt;
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+<h3>Variable Naming Rules</h3>
+<ul>
+    <li>A variable must start with $.</li>
+    <li>A variable name must start with a letter or underscore after $.</li>
+    <li>A variable name cannot start with a number.</li>
+    <li>Variable names are case-sensitive.</li>
+    <li>Variable names cannot contain spaces.</li>
+</ul>
+
+<h3>PHP Variables Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+               &lt;?php
+                    $studentName = "Kamal";
+                    $course = "Web Development";
+                    
+                    echo $studentName;
+                    echo $course;
+               ?&gt;
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+
+
+    `;
+}
+
+function renderDataTypes(content){
+    content.innerHTML = 
+    `
+<h1>PHP Data Types</h1>
+
+<h3>What Are Data Types?</h3>
+<p>
+A data type defines the kind of value stored in a variable.<br>
+PHP supports several data types.<br>
+</p>
+
+<h3>Main PHP Data Types</h3>
+<ul>
+    <li>String - Stores text.</li>
+    <li>Integer - Stores whole numbers.</li>
+    <li>Float - Stores decimal numbers.</li>
+    <li>Boolean - Stores TRUE or FALSE.</li>
+    <li>Array - Stores multiple values.</li>
+    <li>Object - Stores data and methods.</li>
+    <li>NULL - Represents a variable with no value.</li>
+</ul>
+
+<h3>Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+               &lt;?php
+                      $name = "SchoolX";
+                      $age = 18;
+                      $price = 99.50;
+                      $isActive = true;
+                      
+                      var_dump($name);
+                      var_dump($age);
+                      var_dump($price);
+                      var_dump($isActive);
+               ?&gt;
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+    `;
+}
+
+function renderStrings(content){
+    content.innerHTML = 
+    `
+<h1>PHP Strings</h1>
+
+<h3>What Is a String?</h3>
+<p>
+A string is a sequence of characters used to represent text.<br>
+Strings can contain letters, numbers, spaces, and special characters.<br>
+</p>
+
+<h3>Creating Strings</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+               &lt;?php
+                    $name = "SchoolX";
+                    $message = 'Welcome to PHP';
+                    
+                    echo $name;
+                    echo $message;
+               ?&gt;
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+<h3>String Functions</h3>
+<p>PHP provides built-in functions for working with strings.</p>
+<ul>
+    <li>strlen() – Returns the length of a string.</li>
+    <li>str_word_count() – Counts the words in a string.</li>
+    <li>strrev() – Reverses a string.</li>
+    <li>strtoupper() – Converts text to uppercase.</li>
+    <li>strtolower() – Converts text to lowercase.</li>
+    <li>str_replace() – Replaces text within a string.</li>
+</ul>
+
+<h3>Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+               &lt;?php
+                    $text = "Learn PHP with SchoolX";
+                    
+                    echo strlen($text);
+                    echo strtoupper($text);
+               ?&gt;
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+
+
+    `;
+}
+
+
+
 document.querySelectorAll('.linkd').forEach(link => {
   link.addEventListener('click', e => {
     e.preventDefault();
@@ -193,9 +353,9 @@ document.querySelectorAll('.linkd').forEach(link => {
     }else if (module === 'variables') {
       renderVariables(content);
     }else if (module === 'data_types') {
-      renderLinks(content);
+      renderDataTypes(content);
     }else if (module === 'strings') {
-      renderImages(content);
+      renderStrings(content);
     }else if (module === 'numbers') {
       renderLists(content);
     }else if (module === 'type_casting') {
