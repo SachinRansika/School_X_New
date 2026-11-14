@@ -46,6 +46,7 @@
         <a href="#" id="syntaxLink">CSS Syntax</a>
         <a href="#" id="selectorsLink">CSS Selectors</a>
         <a href="#" id="attributeSelectorsLink">CSS Attribute Selectors</a>
+        <a href="#" id="stylingLink">CSS Styling</a>
     </div>
 
     <div class="content" id="portalContent"></div>

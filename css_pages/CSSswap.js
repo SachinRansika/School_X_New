@@ -452,6 +452,174 @@ function renderAttributeSelectors() {
     `;
 }
 
+// CSS STYLING PAGE
+function renderStyling() {
+    content.innerHTML = `
+        <h1>CSS Styling</h1>
+
+        <p>
+            CSS is used to style HTML elements and make web pages
+            more attractive. You can change colours, fonts, borders,
+            spacing and many other visual properties.
+        </p>
+
+        <hr>
+
+        <h2>1. Background Color</h2>
+
+        <p>
+            The background-color property is used to change
+            the background colour of an element.
+        </p>
+
+        <pre>
+h1 {
+    background-color: lightblue;
+}
+        </pre>
+
+        <h2>2. Text Color</h2>
+
+        <p>
+            The color property changes the colour of text.
+        </p>
+
+        <pre>
+p {
+    color: blue;
+}
+        </pre>
+
+        <h2>3. Font Family</h2>
+
+        <p>
+            The font-family property specifies the font
+            used for text.
+        </p>
+
+        <pre>
+p {
+    font-family: Arial, sans-serif;
+}
+        </pre>
+
+        <h2>4. Font Size</h2>
+
+        <p>
+            The font-size property controls the size of text.
+        </p>
+
+        <pre>
+h1 {
+    font-size: 32px;
+}
+        </pre>
+
+        <h2>5. Text Alignment</h2>
+
+        <p>
+            The text-align property sets the horizontal
+            alignment of text.
+        </p>
+
+        <pre>
+h1 {
+    text-align: center;
+}
+        </pre>
+
+        <h2>6. Borders</h2>
+
+        <p>
+            The border property adds a border around an element.
+        </p>
+
+        <pre>
+p {
+    border: 2px solid black;
+}
+        </pre>
+
+        <h2>7. Margin</h2>
+
+        <p>
+            The margin property creates space outside an element.
+        </p>
+
+        <pre>
+p {
+    margin: 20px;
+}
+        </pre>
+
+        <h2>8. Padding</h2>
+
+        <p>
+            The padding property creates space inside an element,
+            between its content and border.
+        </p>
+
+        <pre>
+p {
+    padding: 15px;
+}
+        </pre>
+
+        <hr>
+
+        <h2>Try It Yourself</h2>
+
+        <p>
+            Change the CSS code below and click Run to see
+            how different styling properties work.
+        </p>
+
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="csscode" rows="22" cols="50">h1 {
+    color: darkblue;
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+    text-align: center;
+    padding: 15px;
+}
+
+p {
+    color: darkgreen;
+    font-size: 18px;
+    border: 2px solid green;
+    margin: 15px;
+    padding: 10px;
+}
+
+button {
+    background-color: lightblue;
+    padding: 10px;
+    border: 2px solid blue;
+}</textarea>
+
+            <br><br>
+
+            <button type="submit" name="runCss">Run</button>
+        </form>
+
+        <hr>
+
+        <h2>Important Points</h2>
+
+        <ul>
+            <li>Use background-color to change an element's background.</li>
+            <li>Use color to change text colour.</li>
+            <li>Use font-family to change the font.</li>
+            <li>Use font-size to change text size.</li>
+            <li>Use text-align to align text.</li>
+            <li>Use border to add a border.</li>
+            <li>Use margin for outside spacing.</li>
+            <li>Use padding for inside spacing.</li>
+        </ul>
+    `;
+}
+
 // SIDEBAR NAVIGATION
 document.getElementById("homeLink").addEventListener("click", function(event) {
     event.preventDefault();
@@ -476,6 +644,11 @@ document.getElementById("selectorsLink").addEventListener("click", function(even
 document.getElementById("attributeSelectorsLink").addEventListener("click", function(event) {
     event.preventDefault();
     renderAttributeSelectors();
+});
+
+document.getElementById("stylingLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderStyling();
 });
 
 // LOAD HOME PAGE INITIALLY
