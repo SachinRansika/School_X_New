@@ -44,6 +44,7 @@
         <a href="#" id="homeLink">CSS HOME</a>
         <a href="#" id="introLink">CSS Introduction</a>
         <a href="#" id="syntaxLink">CSS Syntax</a>
+        <a href="#" id="selectorsLink">CSS Selectors</a>
     </div>
 
     <div class="content" id="portalContent"></div>

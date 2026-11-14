@@ -155,6 +155,162 @@ button {
     `;
 }
 
+// CSS SELECTORS PAGE
+function renderSelectors() {
+    content.innerHTML = `
+        <h1>CSS Selectors</h1>
+
+        <p>
+            CSS selectors are used to select HTML elements
+            that you want to style.
+        </p>
+
+        <hr>
+
+        <h2>What are CSS Selectors?</h2>
+
+        <p>
+            A CSS selector identifies the HTML elements
+            to which CSS styles should be applied.
+        </p>
+
+        <h2>Types of CSS Selectors</h2>
+
+        <p>There are several types of CSS selectors:</p>
+
+        <ul>
+            <li>Element Selector</li>
+            <li>Class Selector</li>
+            <li>ID Selector</li>
+            <li>Universal Selector</li>
+            <li>Grouping Selector</li>
+        </ul>
+
+        <hr>
+
+        <h2>1. Element Selector</h2>
+
+        <p>
+            The element selector selects HTML elements
+            using their element names.
+        </p>
+
+        <pre>
+h1 {
+    color: blue;
+}
+        </pre>
+
+        <p>This example changes all h1 headings to blue.</p>
+
+        <h2>2. Class Selector</h2>
+
+        <p>
+            The class selector selects elements using
+            their class attribute. It starts with a dot (.).
+        </p>
+
+        <pre>
+.intro {
+    color: green;
+}
+        </pre>
+
+        <h2>3. ID Selector</h2>
+
+        <p>
+            The ID selector selects an element using its
+            unique ID. It starts with a hash (#).
+        </p>
+
+        <pre>
+#main {
+    background-color: lightyellow;
+}
+        </pre>
+
+        <h2>4. Universal Selector</h2>
+
+        <p>
+            The universal selector (*) selects all HTML elements.
+        </p>
+
+        <pre>
+* {
+    font-family: Arial;
+}
+        </pre>
+
+        <h2>5. Grouping Selector</h2>
+
+        <p>
+            The grouping selector applies the same styles
+            to multiple elements.
+        </p>
+
+        <pre>
+h1, p {
+    color: purple;
+}
+        </pre>
+
+        <hr>
+
+        <h2>Try It Yourself</h2>
+
+        <p>
+            Change the CSS code and click Run to see
+            the result in a new browser tab.
+        </p>
+
+        <form action="../output.php" method="post" target="_blank">
+
+            <textarea name="csscode" rows="15" cols="50">h1 {
+    color: blue;
+}
+
+p {
+    color: green;
+}
+
+.intro {
+    background-color: lightyellow;
+    padding: 10px;
+}
+
+#main {
+    color: red;
+}
+
+li {
+    font-size: 20px;
+}
+
+button {
+    background-color: lightblue;
+    padding: 10px;
+}</textarea>
+
+            <br><br>
+
+            <button type="submit" name="runCss">Run</button>
+
+        </form>
+
+        <hr>
+
+        <h2>Important Points</h2>
+
+        <ul>
+            <li>Element selectors use HTML element names.</li>
+            <li>Class selectors start with a dot (.).</li>
+            <li>ID selectors start with a hash (#).</li>
+            <li>The universal selector uses an asterisk (*).</li>
+            <li>Grouping selectors use commas.</li>
+        </ul>
+    `;
+}
+
 // SIDEBAR NAVIGATION
 document.getElementById("homeLink").addEventListener("click", function(event) {
     event.preventDefault();
@@ -169,6 +325,11 @@ document.getElementById("introLink").addEventListener("click", function(event) {
 document.getElementById("syntaxLink").addEventListener("click", function(event) {
     event.preventDefault();
     renderSyntax();
+});
+
+document.getElementById("selectorsLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderSelectors();
 });
 
 // LOAD HOME PAGE INITIALLY
