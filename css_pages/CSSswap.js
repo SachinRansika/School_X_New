@@ -311,6 +311,147 @@ button {
     `;
 }
 
+// CSS ATTRIBUTE SELECTORS PAGE
+function renderAttributeSelectors() {
+    content.innerHTML = `
+        <h1>CSS Attribute Selectors</h1>
+
+        <p>
+            CSS attribute selectors are used to select HTML elements
+            based on their attributes and attribute values.
+        </p>
+
+        <hr>
+
+        <h2>What are Attribute Selectors?</h2>
+
+        <p>
+            Attribute selectors allow you to style HTML elements
+            that have a particular attribute or attribute value.
+        </p>
+
+        <h2>1. [attribute] Selector</h2>
+
+        <p>
+            This selector selects elements that have a specified attribute.
+        </p>
+
+        <pre>
+[attribute] {
+    property: value;
+}
+        </pre>
+
+        <p>Example:</p>
+
+        <pre>
+[id] {
+    color: blue;
+}
+        </pre>
+
+        <h2>2. [attribute="value"] Selector</h2>
+
+        <p>
+            This selector selects elements with an attribute
+            that has an exact specified value.
+        </p>
+
+        <pre>
+[class="intro"] {
+    background-color: lightyellow;
+}
+        </pre>
+
+        <h2>3. [attribute^="value"] Selector</h2>
+
+        <p>
+            This selector selects elements whose attribute value
+            starts with a specified value.
+        </p>
+
+        <pre>
+[class^="int"] {
+    color: green;
+}
+        </pre>
+
+        <h2>4. [attribute$="value"] Selector</h2>
+
+        <p>
+            This selector selects elements whose attribute value
+            ends with a specified value.
+        </p>
+
+        <pre>
+[class$="intro"] {
+    font-weight: bold;
+}
+        </pre>
+
+        <h2>5. [attribute*="value"] Selector</h2>
+
+        <p>
+            This selector selects elements whose attribute value
+            contains a specified value.
+        </p>
+
+        <pre>
+[class*="nt"] {
+    border: 2px solid blue;
+}
+        </pre>
+
+        <hr>
+
+        <h2>Try It Yourself</h2>
+
+        <p>
+            Change the CSS code below and click Run to see the result
+            in a new browser tab.
+        </p>
+
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="csscode" rows="18" cols="50">[id] {
+    color: blue;
+}
+
+[class="intro"] {
+    background-color: lightyellow;
+    padding: 10px;
+}
+
+[class^="int"] {
+    font-size: 22px;
+}
+
+[class$="intro"] {
+    font-weight: bold;
+}
+
+[class*="nt"] {
+    border: 2px solid green;
+}</textarea>
+
+            <br><br>
+
+            <button type="submit" name="runCss">Run</button>
+        </form>
+
+        <hr>
+
+        <h2>Important Points</h2>
+
+        <ul>
+            <li>[attribute] selects elements with a specified attribute.</li>
+            <li>[attribute="value"] selects an exact attribute value.</li>
+            <li>^= selects attribute values that start with a value.</li>
+            <li>$= selects attribute values that end with a value.</li>
+            <li>*= selects attribute values that contain a value.</li>
+        </ul>
+    `;
+}
+
 // SIDEBAR NAVIGATION
 document.getElementById("homeLink").addEventListener("click", function(event) {
     event.preventDefault();
@@ -330,6 +471,11 @@ document.getElementById("syntaxLink").addEventListener("click", function(event) 
 document.getElementById("selectorsLink").addEventListener("click", function(event) {
     event.preventDefault();
     renderSelectors();
+});
+
+document.getElementById("attributeSelectorsLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderAttributeSelectors();
 });
 
 // LOAD HOME PAGE INITIALLY
