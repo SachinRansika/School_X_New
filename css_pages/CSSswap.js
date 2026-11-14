@@ -65,6 +65,96 @@ h1 {
     `;
 }
 
+// CSS SYNTAX PAGE
+function renderSyntax() {
+    content.innerHTML = `
+        <h1>CSS Syntax</h1>
+
+        <p>
+            CSS syntax describes how CSS rules are written.
+            A CSS rule consists of a selector and a declaration block.
+        </p>
+
+        <hr>
+
+        <h2>CSS Rule Structure</h2>
+
+        <pre>
+selector {
+    property: value;
+}
+        </pre>
+
+        <h2>Understanding CSS Syntax</h2>
+
+        <ul>
+            <li><b>Selector:</b> Selects the HTML element to style.</li>
+            <li><b>Property:</b> Defines what you want to change.</li>
+            <li><b>Value:</b> Defines the setting for that property.</li>
+        </ul>
+
+        <h2>Example</h2>
+
+        <pre>
+h1 {
+    color: blue;
+    font-size: 32px;
+}
+        </pre>
+
+        <h2>Explanation</h2>
+
+        <p>
+            In this example, h1 is the selector.
+            Color and font-size are properties.
+            Blue and 32px are their respective values.
+        </p>
+
+        <hr>
+
+        <h2>Try It Yourself</h2>
+
+        <p>
+            Change the CSS code below and click Run
+            to see the result in a new tab.
+        </p>
+
+        <form action="../output.php" method="post" target="_blank">
+
+            <textarea name="csscode" rows="12" cols="50">h1 {
+    color: blue;
+    font-size: 32px;
+}
+
+p {
+    color: green;
+    font-size: 20px;
+}
+
+button {
+    background-color: lightblue;
+    padding: 10px;
+}</textarea>
+
+            <br>
+
+            <button type="submit" name="runCss">Run</button>
+
+        </form>
+
+        <hr>
+
+        <h2>Important Points</h2>
+
+        <ul>
+            <li>A CSS rule starts with a selector.</li>
+            <li>Curly brackets contain declarations.</li>
+            <li>A colon separates the property and value.</li>
+            <li>A semicolon separates CSS declarations.</li>
+        </ul>
+    `;
+}
+
 // SIDEBAR NAVIGATION
 document.getElementById("homeLink").addEventListener("click", function(event) {
     event.preventDefault();
@@ -74,6 +164,11 @@ document.getElementById("homeLink").addEventListener("click", function(event) {
 document.getElementById("introLink").addEventListener("click", function(event) {
     event.preventDefault();
     renderIntroduction();
+});
+
+document.getElementById("syntaxLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderSyntax();
 });
 
 // LOAD HOME PAGE INITIALLY

@@ -43,6 +43,7 @@
         <h3>CSS Tutorial</h3>
         <a href="#" id="homeLink">CSS HOME</a>
         <a href="#" id="introLink">CSS Introduction</a>
+        <a href="#" id="syntaxLink">CSS Syntax</a>
     </div>
 
     <div class="content" id="portalContent"></div>
