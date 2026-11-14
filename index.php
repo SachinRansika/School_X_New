@@ -42,6 +42,62 @@
     <p class="signin">Already a member? <a href="login/login.php">Sign in</a></p>
 </div>
 
-<!-- Day 2 goes here -->
+<div class="container">
+    <div class="text-section">
+        <h2>Learn Web Development</h2>
+        <p>Build modern websites from scratch and turn your ideas into real, working websites.</p>
+        <p>Learn the fundamentals of HTML, CSS, JavaScript, and PHP through simple lessons, practical examples, and hands-on coding.</p>
+        <h3>From Beginner to Web Developer</h3>
+        <p>Start with the basics, practice what you learn, complete challenges, and gradually build real websites.</p>
+        <h4>Learn → Practice → Build → Become a Developer</h4>
+    </div>
+    <div class="image-section">
+        <img src="images/webt.png" alt="Web development preview">
+    </div>    
+</div>
+
+<div class="content2" id="languages">
+    <div class="whyw">
+        <h2>What is web Development</h2>
+        <p>Web development is the process of creating websites and web applications. HTML builds the structure, CSS designs the look, javaScript adds interaction and PHP powers the backend.</p>
+    </div>
+
+    <h2>All languages</h2>
+    <div class="languages">
+        <a href="html_pages/htmlx.php" style="text-decoration: none;">
+            <div class="card">
+                <img src="images/h.webp" alt="HTML logo">
+                <h3>HTML</h3>
+                <p>The building blocks of every webpage</p>
+            </div>
+        </a>
+
+        <a href="css_pages/cssx.php"  style="text-decoration: none;">
+            <div class="card">
+                <img src="images/c.webp" alt="CSS logo">
+                <h3>CSS</h3>
+                <p>Style and layout for web pages</p>
+            </div>
+        </a>
+
+        <a href="js_pages/jsx.php" style="text-decoration: none;">
+            <div class="card">
+                <img src="images/j.webp" alt="JavaScript logo">
+                <h3>JavaScript</h3>
+                <p>Interactive and dynamic web pages</p>
+            </div>
+        </a>
+        
+        <a href="php_pages/phpx.php" style="text-decoration: none;">
+            <div class="card">
+                <img src="images/p.webp" alt="PHP logo">
+                <h3>PHP</h3>
+                <p>Server-side scripting for web development</p>
+            </div>
+        </a>
+    </div>
+</div>
+
+
 </body>
 </html>
