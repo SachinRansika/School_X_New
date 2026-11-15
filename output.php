@@ -81,3 +81,27 @@ else if (isset($_POST['runJs'])) {
 
 }
 
+else if (isset($_POST['runPhp'])) {
+    $code = $_POST['phpcode'];
+
+    echo "<div style='display:flex; justify-content:space-between; gap:20px;'>";
+
+    echo "<div style='flex:1; border:1px solid #ccc; padding:10px;'>";
+    echo "<h2>Source PHP:</h2>";
+    echo "<pre>" . htmlspecialchars($code) . "</pre>";
+    echo "</div>";
+
+    echo "<div style='flex:1; border:1px solid #ccc; padding:10px;'>";
+    echo "<h2>PHP Output:</h2>";
+    echo "<pre>" . htmlspecialchars($code) . "</pre>";
+    echo "<p>PHP code is not run on this website for security reasons. Run it on your own computer with XAMPP.</p>";
+    echo "</div>";
+    echo "</div>";
+
+    
+
+} else {
+    echo "No code submitted.";
+}
+
+
