@@ -1,622 +1,718 @@
 const content = document.getElementById("portalContent");
 
+
 // CSS HOME PAGE
 function renderHome() {
+
     content.innerHTML = `
+
         <h1>CSS Tutorial</h1>
-        <h2>Welcome to SchoolX CSS Tutorial</h2>
-        <p>CSS stands for Cascading Style Sheets.</p>
-        <p>CSS is used to style HTML web pages.</p>
+
+        <div class="css-intro-box">
+            <h2>Learn CSS</h2>
+
+            <p>
+                CSS is the language we use to style an HTML document.
+                CSS describes how HTML elements should be displayed.
+                It controls the appearance and layout of web pages.
+            </p>
+
+            <button onclick="renderIntroduction()">
+                Start Learning CSS
+            </button>
+        </div>
+
+
+        <h2>What is CSS?</h2>
+
+        <p>
+            CSS stands for Cascading Style Sheets.
+            It is used to control the presentation of HTML elements.
+        </p>
+
+        <p>
+            HTML creates the structure of a webpage, while CSS makes
+            the webpage attractive by adding colours, fonts,
+            backgrounds, spacing and layouts.
+        </p>
+
+
+        <h2>What Can CSS Do?</h2>
+
+        <ul>
+            <li>Change text colours and backgrounds.</li>
+            <li>Change font styles and text sizes.</li>
+            <li>Add borders around HTML elements.</li>
+            <li>Control margins and padding.</li>
+            <li>Set the width and height of elements.</li>
+            <li>Create attractive webpage layouts.</li>
+            <li>Make websites responsive for different devices.</li>
+        </ul>
+
+
+        <h2>CSS Example</h2>
+
+        <p>
+            The following example demonstrates how CSS can change
+            the appearance of HTML elements.
+        </p>
+
+        ${createCssExample(
+            "Example",
+            "Change the background colour, heading colour and paragraph font size.",
+            `body {
+    background-color: lightblue;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+p {
+    font-family: Verdana;
+    font-size: 20px;
+}`
+        )}
+
 
         <h2>Why Learn CSS?</h2>
+
         <ul>
-            <li>Change text colours.</li>
-            <li>Change background colours.</li>
-            <li>Control webpage layouts.</li>
+            <li>CSS makes webpages more attractive.</li>
+            <li>It separates webpage content from presentation.</li>
+            <li>It allows consistent styling across multiple pages.</li>
+            <li>It helps create responsive and user-friendly websites.</li>
         </ul>
+
+
+        <div class="css-note">
+            <strong>Tip:</strong>
+            Follow this tutorial step by step to understand CSS
+            from the basics to advanced styling techniques.
+        </div>
+
+
+        <div class="tutorial-navigation">
+            <button onclick="renderIntroduction()">
+                Next ❯
+            </button>
+        </div>
+
     `;
 }
 
 // CSS INTRODUCTION PAGE
 function renderIntroduction() {
+
     content.innerHTML = `
+
         <h1>CSS Introduction</h1>
+
+        <h2>What is CSS?</h2>
 
         <p>
             CSS stands for Cascading Style Sheets.
             CSS describes how HTML elements should be displayed
-            on the screen.
+            on a screen, paper or other media.
         </p>
 
-        <hr>
-
-        <h2>What is CSS?</h2>
         <p>
-            CSS is a language used to style HTML documents.
-            It controls the appearance and layout of web pages.
+            CSS saves a lot of work because it can control the
+            layout of multiple web pages at the same time.
         </p>
 
-        <h2>What Can CSS Do?</h2>
+
+        <h2>Why Use CSS?</h2>
+
+        <p>CSS is used to define styles for your web pages, including:</p>
+
         <ul>
-            <li>Change text colours.</li>
-            <li>Change background colours.</li>
-            <li>Change font sizes and styles.</li>
-            <li>Add borders and spacing.</li>
-            <li>Control webpage layouts.</li>
+            <li>Colours of text and backgrounds.</li>
+            <li>Font styles and font sizes.</li>
+            <li>Text alignment and decoration.</li>
+            <li>Spacing between HTML elements.</li>
+            <li>Borders and element dimensions.</li>
+            <li>Page layouts and responsive designs.</li>
         </ul>
 
-        <h2>Example of CSS</h2>
 
-        <pre>
-body {
-    background-color: lightblue;
-}
+        <h2>CSS Solves a Big Problem</h2>
 
-h1 {
-    color: blue;
-}
-        </pre>
-
-        <h2>Why Learn CSS?</h2>
         <p>
-            CSS makes websites attractive, organised
-            and easier to use.
+            Before CSS, developers had to add styling information
+            directly into HTML elements. This made websites difficult
+            to maintain.
         </p>
+
+        <p>
+            CSS allows developers to separate HTML content from
+            its visual presentation.
+        </p>
+
+
+        <h2>CSS Saves a Lot of Work!</h2>
+
+        <p>
+            A single CSS stylesheet can control the appearance
+            of many HTML pages. When a style is changed in the
+            stylesheet, all connected pages can use the updated style.
+        </p>
+
+
+        <h2>Example: Styling an HTML Page</h2>
+
+        <p>
+            The following CSS example changes the appearance of
+            a heading and paragraph.
+        </p>
+
+        ${createCssExample(
+            "Example 1",
+            "Change the heading colour and paragraph font.",
+            `h1 {
+    color: green;
+    text-align: center;
+}
+
+p {
+    color: blue;
+    font-size: 18px;
+}`
+        )}
+
+
+        <h2>CSS Styling Capabilities</h2>
+
+        <p>CSS can control many aspects of a webpage.</p>
+
+        <h3>1. Backgrounds</h3>
+
+        <p>
+            CSS can change the background colour or add background images.
+        </p>
+
+        <h3>2. Text and Fonts</h3>
+
+        <p>
+            CSS can change text colour, alignment, font family and size.
+        </p>
+
+        <h3>3. Borders and Spacing</h3>
+
+        <p>
+            CSS can add borders and control the space inside and
+            outside HTML elements.
+        </p>
+
+        <h3>4. Layout</h3>
+
+        <p>
+            CSS can control the position and arrangement of elements
+            on a webpage.
+        </p>
+
+
+        <div class="css-note">
+            <strong>Remember:</strong>
+            HTML provides the structure of a webpage,
+            while CSS controls its appearance.
+        </div>
+
+
+        <div class="tutorial-navigation">
+
+            <button onclick="renderHome()">
+                ❮ Previous
+            </button>
+
+            <button onclick="renderSyntax()">
+                Next ❯
+            </button>
+
+        </div>
+
     `;
 }
 
 // CSS SYNTAX PAGE
 function renderSyntax() {
+
     content.innerHTML = `
+
         <h1>CSS Syntax</h1>
 
+        <h2>CSS Syntax</h2>
+
         <p>
-            CSS syntax describes how CSS rules are written.
             A CSS rule consists of a selector and a declaration block.
         </p>
 
-        <hr>
+        <p>
+            The selector points to the HTML element you want to style.
+            The declaration block contains one or more declarations.
+        </p>
+
 
         <h2>CSS Rule Structure</h2>
 
-        <pre>
+        <div class="css-code-explanation">
+
+            <pre>
 selector {
     property: value;
 }
-        </pre>
+            </pre>
 
-        <h2>Understanding CSS Syntax</h2>
+        </div>
+
+        <h3>CSS Syntax Components</h3>
 
         <ul>
-            <li><b>Selector:</b> Selects the HTML element to style.</li>
-            <li><b>Property:</b> Defines what you want to change.</li>
-            <li><b>Value:</b> Defines the setting for that property.</li>
+            <li><strong>Selector:</strong> Identifies the HTML element to style.</li>
+
+            <li><strong>Property:</strong> Defines which style you want to change.</li>
+
+            <li><strong>Value:</strong> Specifies the setting for that property.</li>
+
+            <li><strong>Declaration:</strong> A property and its value together.</li>
+
+            <li><strong>Declaration block:</strong> Contains declarations inside curly braces.</li>
         </ul>
+
 
         <h2>Example</h2>
 
-        <pre>
-h1 {
-    color: blue;
-    font-size: 32px;
-}
-        </pre>
-
-        <h2>Explanation</h2>
-
         <p>
-            In this example, h1 is the selector.
-            Color and font-size are properties.
-            Blue and 32px are their respective values.
+            In this example, all paragraph elements will have
+            red text and centered alignment.
         </p>
 
-        <hr>
+        ${createCssExample(
+            "Example 1",
+            "Change the CSS properties and click Run to see the result.",
+            `p {
+    color: red;
+    text-align: center;
+}`
+        )}
 
-        <h2>Try It Yourself</h2>
 
-        <p>
-            Change the CSS code below and click Run
-            to see the result in a new tab.
-        </p>
-
-        <form action="../output.php" method="post" target="_blank">
-
-            <textarea name="csscode" rows="12" cols="50">h1 {
-    color: blue;
-    font-size: 32px;
-}
-
-p {
-    color: green;
-    font-size: 20px;
-}
-
-button {
-    background-color: lightblue;
-    padding: 10px;
-}</textarea>
-
-            <br>
-
-            <button type="submit" name="runCss">Run</button>
-
-        </form>
-
-        <hr>
-
-        <h2>Important Points</h2>
+        <h2>Example Explained</h2>
 
         <ul>
-            <li>A CSS rule starts with a selector.</li>
-            <li>Curly brackets contain declarations.</li>
-            <li>A colon separates the property and value.</li>
-            <li>A semicolon separates CSS declarations.</li>
+            <li><strong>p</strong> is the selector.</li>
+
+            <li><strong>color</strong> is a CSS property.</li>
+
+            <li><strong>red</strong> is the value of the color property.</li>
+
+            <li><strong>text-align</strong> is another CSS property.</li>
+
+            <li><strong>center</strong> is the value of text-align.</li>
         </ul>
+
+
+        <h2>Multiple CSS Declarations</h2>
+
+        <p>
+            A CSS declaration block can contain multiple declarations.
+            Each declaration must be separated by a semicolon.
+        </p>
+
+        ${createCssExample(
+            "Example 2",
+            "This example uses multiple CSS properties to style a heading.",
+            `h1 {
+    color: blue;
+    background-color: lightyellow;
+    text-align: center;
+    font-size: 32px;
+}`
+        )}
+
+
+        <h2>CSS Comments</h2>
+
+        <p>
+            CSS comments are used to explain code.
+            Comments are ignored by the browser.
+        </p>
+
+        <p>
+            A CSS comment starts with /* and ends with */.
+        </p>
+
+        ${createCssExample(
+            "Example 3",
+            "Try changing the comment and CSS properties.",
+            `/* This is a CSS comment */
+
+h1 {
+    color: green;
+}
+
+/* This styles all paragraphs */
+
+p {
+    font-size: 18px;
+}`
+        )}
+
+
+        <div class="css-note">
+            <strong>Remember:</strong>
+            Always use a colon between a property and its value,
+            and a semicolon to separate declarations.
+        </div>
+
+
+        <div class="tutorial-navigation">
+
+            <button onclick="renderIntroduction()">
+                ❮ Previous
+            </button>
+
+            <button onclick="renderSelectors()">
+                Next ❯
+            </button>
+
+        </div>
+
     `;
 }
 
 // CSS SELECTORS PAGE
 function renderSelectors() {
+
     content.innerHTML = `
+
         <h1>CSS Selectors</h1>
-
-        <p>
-            CSS selectors are used to select HTML elements
-            that you want to style.
-        </p>
-
-        <hr>
 
         <h2>What are CSS Selectors?</h2>
 
         <p>
-            A CSS selector identifies the HTML elements
-            to which CSS styles should be applied.
+            CSS selectors are used to select the HTML elements
+            you want to style.
         </p>
+
+        <p>
+            A selector identifies which elements should receive
+            the CSS styling rules.
+        </p>
+
 
         <h2>Types of CSS Selectors</h2>
 
-        <p>There are several types of CSS selectors:</p>
+        <p>CSS selectors can be divided into five main categories:</p>
 
-        <ul>
-            <li>Element Selector</li>
-            <li>Class Selector</li>
-            <li>ID Selector</li>
-            <li>Universal Selector</li>
-            <li>Grouping Selector</li>
-        </ul>
+        <ol>
 
-        <hr>
+            <li>Simple selectors</li>
 
-        <h2>1. Element Selector</h2>
+            <li>Combinator selectors</li>
+
+            <li>Pseudo-class selectors</li>
+
+            <li>Pseudo-element selectors</li>
+
+            <li>Attribute selectors</li>
+
+        </ol>
 
         <p>
-            The element selector selects HTML elements
-            using their element names.
+            In this lesson, we will learn the basic simple selectors.
         </p>
 
-        <pre>
-h1 {
+
+        <h2>1. CSS Element Selector</h2>
+
+        <p>
+            The element selector selects HTML elements based
+            on their element name.
+        </p>
+
+        <p>
+            For example, the p selector selects all paragraph elements.
+        </p>
+
+        ${createCssExample(
+            "Example 1",
+            "This example selects all paragraph elements.",
+            `p {
+    color: red;
+    text-align: center;
+}`
+        )}
+
+
+        <h2>2. CSS ID Selector</h2>
+
+        <p>
+            The ID selector uses the id attribute of an HTML element
+            to select one specific element.
+        </p>
+
+        <p>
+            To select an element with a particular ID, write a hash
+            character (#) followed by the ID name.
+        </p>
+
+        ${createCssExample(
+            "Example 2",
+            "This example selects the element with id='heading'.",
+            `#heading {
     color: blue;
-}
-        </pre>
+    text-align: center;
+}`
+        )}
 
-        <p>This example changes all h1 headings to blue.</p>
+        <div class="css-note">
+            <strong>Note:</strong>
+            An ID should be unique within an HTML page.
+        </div>
 
-        <h2>2. Class Selector</h2>
+
+        <h2>3. CSS Class Selector</h2>
 
         <p>
-            The class selector selects elements using
-            their class attribute. It starts with a dot (.).
+            The class selector selects HTML elements with
+            a specific class attribute.
         </p>
 
-        <pre>
-.intro {
+        <p>
+            To select elements with a particular class,
+            write a period (.) followed by the class name.
+        </p>
+
+        ${createCssExample(
+            "Example 3",
+            "This example selects all elements with class='highlight'.",
+            `.highlight {
     color: green;
-}
-        </pre>
-
-        <h2>3. ID Selector</h2>
-
-        <p>
-            The ID selector selects an element using its
-            unique ID. It starts with a hash (#).
-        </p>
-
-        <pre>
-#main {
     background-color: lightyellow;
-}
-        </pre>
+}`
+        )}
 
-        <h2>4. Universal Selector</h2>
 
-        <p>
-            The universal selector (*) selects all HTML elements.
-        </p>
-
-        <pre>
-* {
-    font-family: Arial;
-}
-        </pre>
-
-        <h2>5. Grouping Selector</h2>
+        <h2>4. CSS Element and Class Selector</h2>
 
         <p>
-            The grouping selector applies the same styles
-            to multiple elements.
+            You can also specify that only particular HTML elements
+            with a class should be affected.
         </p>
 
-        <pre>
-h1, p {
-    color: purple;
-}
-        </pre>
+        ${createCssExample(
+            "Example 4",
+            "This example selects only paragraph elements with class='center'.",
+            `p.center {
+    text-align: center;
+    color: red;
+}`
+        )}
 
-        <hr>
 
-        <h2>Try It Yourself</h2>
+        <h2>5. CSS Universal Selector</h2>
 
         <p>
-            Change the CSS code and click Run to see
-            the result in a new browser tab.
+            The universal selector (*) selects all HTML elements
+            on a webpage.
         </p>
 
-        <form action="../output.php" method="post" target="_blank">
+        ${createCssExample(
+            "Example 5",
+            "This example applies a font family to all elements.",
+            `* {
+    font-family: Arial, sans-serif;
+}`
+        )}
 
-            <textarea name="csscode" rows="15" cols="50">h1 {
+
+        <div class="css-note">
+
+            <strong>Important:</strong>
+
+            Class selectors use a period (.), while ID selectors
+            use a hash (#).
+
+        </div>
+
+
+        <div class="tutorial-navigation">
+
+            <button onclick="renderSyntax()">
+                ❮ Previous
+            </button>
+
+            <button onclick="renderGroupingSelectors()">
+                Next ❯
+            </button>
+
+        </div>
+
+    `;
+}
+
+// CSS GROUPING SELECTORS PAGE
+function renderGroupingSelectors() {
+
+    content.innerHTML = `
+
+        <h1>CSS Grouping Selectors</h1>
+
+        <h2>The CSS Universal Selector</h2>
+
+        <p>
+            The universal selector (*) selects all HTML elements
+            on a webpage.
+        </p>
+
+        <p>
+            It is useful when you want to apply the same style
+            to every element.
+        </p>
+
+
+        <h2>Example: Universal Selector</h2>
+
+        ${createCssExample(
+            "Example 1",
+            "This example centers the text and changes its colour for all elements.",
+            `* {
+    text-align: center;
     color: blue;
-}
+}`
+        )}
 
-p {
-    color: green;
-}
 
-.intro {
-    background-color: lightyellow;
-    padding: 10px;
-}
+        <h2>The CSS Grouping Selector</h2>
 
-#main {
+        <p>
+            The grouping selector selects multiple HTML elements
+            and applies the same style definitions to them.
+        </p>
+
+        <p>
+            To group selectors, separate each selector with a comma.
+        </p>
+
+
+        <h2>Without Grouping</h2>
+
+        <p>
+            The following example applies the same styles separately
+            to three different HTML elements.
+        </p>
+
+        ${createCssExample(
+            "Example 2",
+            "Notice that the same properties are repeated for each selector.",
+            `h1 {
+    text-align: center;
     color: red;
 }
 
-li {
-    font-size: 20px;
+h2 {
+    text-align: center;
+    color: red;
 }
 
-button {
-    background-color: lightblue;
-    padding: 10px;
-}</textarea>
+p {
+    text-align: center;
+    color: red;
+}`
+        )}
 
-            <br><br>
 
-            <button type="submit" name="runCss">Run</button>
+        <h2>With Grouping</h2>
 
-        </form>
+        <p>
+            Instead of writing the same CSS declarations repeatedly,
+            we can group the selectors using commas.
+        </p>
 
-        <hr>
+        ${createCssExample(
+            "Example 3",
+            "This example groups h1, h2 and p selectors into one CSS rule.",
+            `h1, h2, p {
+    text-align: center;
+    color: red;
+}`
+        )}
 
-        <h2>Important Points</h2>
+
+        <h2>Advantages of Grouping Selectors</h2>
 
         <ul>
-            <li>Element selectors use HTML element names.</li>
-            <li>Class selectors start with a dot (.).</li>
-            <li>ID selectors start with a hash (#).</li>
-            <li>The universal selector uses an asterisk (*).</li>
-            <li>Grouping selectors use commas.</li>
+            <li>Reduces repeated CSS code.</li>
+
+            <li>Makes stylesheets shorter.</li>
+
+            <li>Makes CSS code easier to read.</li>
+
+            <li>Helps maintain consistent styles.</li>
         </ul>
+
+
+        <div class="css-note">
+
+            <strong>Remember:</strong>
+
+            A comma is used to separate selectors when
+            grouping multiple selectors.
+
+        </div>
+
+
+        <div class="tutorial-navigation">
+
+            <button onclick="renderSelectors()">
+                ❮ Previous
+            </button>
+
+            <button onclick="renderHome()">
+                CSS HOME
+            </button>
+
+        </div>
+
     `;
 }
 
-// CSS ATTRIBUTE SELECTORS PAGE
-function renderAttributeSelectors() {
-    content.innerHTML = `
-        <h1>CSS Attribute Selectors</h1>
 
-        <p>
-            CSS attribute selectors are used to select HTML elements
-            based on their attributes and attribute values.
-        </p>
-
-        <hr>
-
-        <h2>What are Attribute Selectors?</h2>
-
-        <p>
-            Attribute selectors allow you to style HTML elements
-            that have a particular attribute or attribute value.
-        </p>
-
-        <h2>1. [attribute] Selector</h2>
-
-        <p>
-            This selector selects elements that have a specified attribute.
-        </p>
-
-        <pre>
-[attribute] {
-    property: value;
-}
-        </pre>
-
-        <p>Example:</p>
-
-        <pre>
-[id] {
-    color: blue;
-}
-        </pre>
-
-        <h2>2. [attribute="value"] Selector</h2>
-
-        <p>
-            This selector selects elements with an attribute
-            that has an exact specified value.
-        </p>
-
-        <pre>
-[class="intro"] {
-    background-color: lightyellow;
-}
-        </pre>
-
-        <h2>3. [attribute^="value"] Selector</h2>
-
-        <p>
-            This selector selects elements whose attribute value
-            starts with a specified value.
-        </p>
-
-        <pre>
-[class^="int"] {
-    color: green;
-}
-        </pre>
-
-        <h2>4. [attribute$="value"] Selector</h2>
-
-        <p>
-            This selector selects elements whose attribute value
-            ends with a specified value.
-        </p>
-
-        <pre>
-[class$="intro"] {
-    font-weight: bold;
-}
-        </pre>
-
-        <h2>5. [attribute*="value"] Selector</h2>
-
-        <p>
-            This selector selects elements whose attribute value
-            contains a specified value.
-        </p>
-
-        <pre>
-[class*="nt"] {
-    border: 2px solid blue;
-}
-        </pre>
-
-        <hr>
-
-        <h2>Try It Yourself</h2>
-
-        <p>
-            Change the CSS code below and click Run to see the result
-            in a new browser tab.
-        </p>
-
-        <form action="../output.php" method="post" target="_blank">
-            <textarea name="csscode" rows="18" cols="50">[id] {
-    color: blue;
+// Escape CSS code before displaying it inside a textarea
+function escapeCssExample(code) {
+    return code
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
 }
 
-[class="intro"] {
-    background-color: lightyellow;
-    padding: 10px;
-}
 
-[class^="int"] {
-    font-size: 22px;
-}
+// Create an individual CSS example with an editable code area
+function createCssExample(title, explanation, code) {
+    return `
+        <div class="css-example">
 
-[class$="intro"] {
-    font-weight: bold;
-}
+            <h3>${title}</h3>
 
-[class*="nt"] {
-    border: 2px solid green;
-}</textarea>
+            <p>${explanation}</p>
 
-            <br><br>
+            <form action="../output.php" method="post" target="_blank">
 
-            <button type="submit" name="runCss">Run</button>
-        </form>
+                <textarea
+                    name="csscode"
+                    rows="9"
+                    spellcheck="false"
+                    class="css-code-editor">${escapeCssExample(code)}</textarea>
 
-        <hr>
+                <button type="submit" name="runCss">
+                    Run
+                </button>
 
-        <h2>Important Points</h2>
+            </form>
 
-        <ul>
-            <li>[attribute] selects elements with a specified attribute.</li>
-            <li>[attribute="value"] selects an exact attribute value.</li>
-            <li>^= selects attribute values that start with a value.</li>
-            <li>$= selects attribute values that end with a value.</li>
-            <li>*= selects attribute values that contain a value.</li>
-        </ul>
-    `;
-}
-
-// CSS STYLING PAGE
-function renderStyling() {
-    content.innerHTML = `
-        <h1>CSS Styling</h1>
-
-        <p>
-            CSS is used to style HTML elements and make web pages
-            more attractive. You can change colours, fonts, borders,
-            spacing and many other visual properties.
-        </p>
-
-        <hr>
-
-        <h2>1. Background Color</h2>
-
-        <p>
-            The background-color property is used to change
-            the background colour of an element.
-        </p>
-
-        <pre>
-h1 {
-    background-color: lightblue;
-}
-        </pre>
-
-        <h2>2. Text Color</h2>
-
-        <p>
-            The color property changes the colour of text.
-        </p>
-
-        <pre>
-p {
-    color: blue;
-}
-        </pre>
-
-        <h2>3. Font Family</h2>
-
-        <p>
-            The font-family property specifies the font
-            used for text.
-        </p>
-
-        <pre>
-p {
-    font-family: Arial, sans-serif;
-}
-        </pre>
-
-        <h2>4. Font Size</h2>
-
-        <p>
-            The font-size property controls the size of text.
-        </p>
-
-        <pre>
-h1 {
-    font-size: 32px;
-}
-        </pre>
-
-        <h2>5. Text Alignment</h2>
-
-        <p>
-            The text-align property sets the horizontal
-            alignment of text.
-        </p>
-
-        <pre>
-h1 {
-    text-align: center;
-}
-        </pre>
-
-        <h2>6. Borders</h2>
-
-        <p>
-            The border property adds a border around an element.
-        </p>
-
-        <pre>
-p {
-    border: 2px solid black;
-}
-        </pre>
-
-        <h2>7. Margin</h2>
-
-        <p>
-            The margin property creates space outside an element.
-        </p>
-
-        <pre>
-p {
-    margin: 20px;
-}
-        </pre>
-
-        <h2>8. Padding</h2>
-
-        <p>
-            The padding property creates space inside an element,
-            between its content and border.
-        </p>
-
-        <pre>
-p {
-    padding: 15px;
-}
-        </pre>
-
-        <hr>
-
-        <h2>Try It Yourself</h2>
-
-        <p>
-            Change the CSS code below and click Run to see
-            how different styling properties work.
-        </p>
-
-        <form action="../output.php" method="post" target="_blank">
-            <textarea name="csscode" rows="22" cols="50">h1 {
-    color: darkblue;
-    background-color: lightblue;
-    font-family: Arial, sans-serif;
-    font-size: 32px;
-    text-align: center;
-    padding: 15px;
-}
-
-p {
-    color: darkgreen;
-    font-size: 18px;
-    border: 2px solid green;
-    margin: 15px;
-    padding: 10px;
-}
-
-button {
-    background-color: lightblue;
-    padding: 10px;
-    border: 2px solid blue;
-}</textarea>
-
-            <br><br>
-
-            <button type="submit" name="runCss">Run</button>
-        </form>
-
-        <hr>
-
-        <h2>Important Points</h2>
-
-        <ul>
-            <li>Use background-color to change an element's background.</li>
-            <li>Use color to change text colour.</li>
-            <li>Use font-family to change the font.</li>
-            <li>Use font-size to change text size.</li>
-            <li>Use text-align to align text.</li>
-            <li>Use border to add a border.</li>
-            <li>Use margin for outside spacing.</li>
-            <li>Use padding for inside spacing.</li>
-        </ul>
+        </div>
     `;
 }
 
@@ -641,14 +737,9 @@ document.getElementById("selectorsLink").addEventListener("click", function(even
     renderSelectors();
 });
 
-document.getElementById("attributeSelectorsLink").addEventListener("click", function(event) {
+document.getElementById("groupingSelectorsLink").addEventListener("click", function(event) {
     event.preventDefault();
-    renderAttributeSelectors();
-});
-
-document.getElementById("stylingLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderStyling();
+ renderGroupingSelectors();
 });
 
 // LOAD HOME PAGE INITIALLY
