@@ -14,7 +14,7 @@ if (!isset($_SESSION['useruid'])) {
     <title>Document</title>
     <link rel="stylesheet" href="../headerStyle.css">
     <link rel="stylesheet" href="../sidebarStyle.css">
-    <link rel="stylesheet" href="htmlQuizStyle.css">
+    <link rel="stylesheet" href="quizStyle.css">
 
 </head>
 <body>
