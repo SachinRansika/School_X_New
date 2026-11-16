@@ -1,28 +1,99 @@
-function renderHome(content){
+function renderHome(content) {
     content.innerHTML = 
     `
-    <h1>HTML</h1><br>
+        <h1>Welcome to HTML Tutorial</h1>
 
-    <h3>Learn HTML from the beginning</h3><br>
-    
-    <p>HTML (HyperText Markup Language) is the foundation of every website. It is used to create the structure and content of web pages, such as headings, paragraphs, images, links, tables, forms, and more.</p><br>
-    
-    <p>With SchoolX, you can learn HTML step by step through simple explanations, examples, and practical exercises.</p><br>
-    
-    <h3>What you will learn:</h3>
-    
-    <ul>
-        <li>HTML document structure</li>
-        <li>Headings and paragraphs</li>
-        <li>Links and images</li>
-        <li>Lists and tables</li>
-        <li>Forms and input fields</li>
-        <li>Semantic HTML</li>
-        <li>HTML attributes</li>
-        <li>Building your first web page</li>
-    </ul><br>
-    
-    <h3>Start learning HTML and build your first webpage today.</h3>
+        <p>Welcome to our HTML learning platform! This tutorial is designed to help beginners understand HTML and learn how to create their own webpages step by step.</p>
+
+        <p>HTML is the foundation of almost every website. By learning HTML, you can understand how webpages are structured and how different elements work together.</p>
+
+        <hr>
+
+        <h3>What Will You Learn?</h3>
+
+        <p>In this tutorial, you will learn the basic and advanced concepts of HTML with simple explanations and practical examples.</p>
+
+        <ul>
+            <li>Introduction to HTML</li>
+            <li>HTML document structure</li>
+            <li>Headings and paragraphs</li>
+            <li>Links and images</li>
+            <li>Lists and tables</li>
+            <li>HTML forms and input elements</li>
+            <li>HTML attributes</li>
+            <li>Semantic HTML elements</li>
+            <li>HTML comments and formatting</li>
+            <li>Audio, video and other advanced features</li>
+        </ul>
+
+        <hr>
+
+        <h3>Why Should You Learn HTML?</h3>
+
+        <ul>
+            <li>HTML is easy to learn for beginners.</li>
+            <li>It is the foundation of web development.</li>
+            <li>It helps you create the structure of websites.</li>
+            <li>It works together with CSS and JavaScript.</li>
+            <li>It is useful for frontend and full-stack development.</li>
+        </ul>
+
+        <hr>
+
+        <h3>How to Use This Tutorial</h3>
+
+        <ol>
+            <li>Select a topic from the sidebar.</li>
+            <li>Read the explanation carefully.</li>
+            <li>Study the HTML syntax and examples.</li>
+            <li>Try the examples using the Run Code button.</li>
+            <li>Complete the practice exercises.</li>
+        </ol>
+
+        <hr>
+
+        <h3>What Do You Need to Start?</h3>
+
+        <p>You only need a computer, a web browser and a text editor to start learning HTML.</p>
+
+        <ul>
+            <li><strong>Text Editor:</strong> Visual Studio Code or Notepad.</li>
+            <li><strong>Web Browser:</strong> Google Chrome, Firefox or Edge.</li>
+            <li><strong>Basic Knowledge:</strong> No previous programming experience is required.</li>
+        </ul>
+
+        <hr>
+
+        <h3>How HTML Works with Other Technologies</h3>
+
+        <table border="1">
+            <tr>
+                <th>Technology</th>
+                <th>Purpose</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Creates the structure of a webpage.</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Controls the appearance and design.</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Adds interactivity and dynamic behavior.</td>
+            </tr>
+        </table>
+        <br><br>
+
+        <strong>Remember:</strong>HTML builds the structure, CSS styles the webpage, and JavaScript makes the webpage interactive.
+
+        <hr>
+
+        <h3>Start Learning Today!</h3>
+
+        <p>Choose Introduction from the sidebar and begin your journey into web development.</p>
+        <br><br><br><br>
 
     `;
 }
@@ -421,6 +492,383 @@ function renderForms(content){
 }
 
 
+function renderFormAttributes(content) {
+    content.innerHTML =
+    `
+        <h1>HTML Form Attributes</h1>
+
+        <p>HTML form attributes control how form data is submitted to a server.</p>
+
+        <p>They help specify where the data should go and how it should be sent.</p>
+
+        <h3>Example</h3>
+
+        <pre>
+            &lt;form action="submit.php" method="post"&gt;
+                &lt;input type="text" name="username"&gt;
+                &lt;input type="email" name="email"&gt;
+                &lt;button type="submit"&gt;Submit&lt;/button&gt;
+            &lt;/form&gt;
+        </pre>
+
+        <h3>Common Form Attributes</h3>
+
+        <table border="1">
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>action</td>
+                <td>Specifies where form data is sent.</td>
+            </tr>
+            <tr>
+                <td>method</td>
+                <td>Specifies the HTTP method.</td>
+            </tr>
+            <tr>
+                <td>target</td>
+                <td>Specifies where the response is displayed.</td>
+            </tr>
+            <tr>
+                <td>autocomplete</td>
+                <td>Controls automatic form completion.</td>
+            </tr>
+            <tr>
+                <td>enctype</td>
+                <td>Specifies how form data is encoded.</td>
+            </tr>
+            <tr>
+                <td>novalidate</td>
+                <td>Disables built-in form validation.</td>
+            </tr>
+        </table>
+        <br><br>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="mcg" id="mcg" rows="10" cols="50">
+                <form action="#" method="get">
+                    <label>Enter your name:</label>
+                    <input type="text" name="username">
+                    <button type="submit">Submit</button>
+                </form>
+            </textarea>
+            <br>
+            <button type="submit" name="runHtml">Run</button>
+        </form>
+
+        <h3>Important Points</h3>
+
+        <ul>
+            <li>The action attribute defines the submission destination.</li>
+            <li>The method attribute commonly uses GET or POST.</li>
+            <li>GET sends form data in the URL.</li>
+            <li>POST sends form data in the request body.</li>
+            <li>Use POST for sensitive or larger submissions, together with appropriate server-side security.</li>
+        </ul>
+        <br><br><br>
+
+    `;
+}
+
+
+function renderInputTypes(content) {
+    content.innerHTML =
+    `
+        <h1>HTML Input Types</h1>
+
+        <p>The HTML input element is used to create input fields inside forms.</p>
+
+        <p>The type attribute specifies what kind of input field should be displayed.</p>
+
+        <h3>Example</h3>
+
+        <pre>
+            &lt;form&gt;
+                &lt;label&gt;Name:&lt;/label&gt;
+                &lt;input type="text"&gt;
+
+                &lt;label&gt;Email:&lt;/label&gt;
+                &lt;input type="email"&gt;
+
+                &lt;label&gt;Password:&lt;/label&gt;
+                &lt;input type="password"&gt;
+            &lt;/form&gt;
+        </pre>
+
+        <h3>Common Input Types</h3>
+
+        <table border="1">
+            <tr>
+                <th>Input Type</th>
+                <th>Purpose</th>
+            </tr>
+            <tr>
+                <td>text</td>
+                <td>Single-line text</td>
+            </tr>
+            <tr>
+                <td>password</td>
+                <td>Password input</td>
+            </tr>
+            <tr>
+                <td>email</td>
+                <td>Email address</td>    
+            </tr>
+            <tr>
+                <td>number</td>
+                <td>Numeric value</td>
+            </tr>
+            <tr>
+                <td>date</td>
+                <td>Date selection</td>
+            </tr>
+            <tr>
+                <td>radio</td>
+                <td>Select one option</td>
+            </tr>
+            <tr>
+                <td>checkbox</td>
+                <td>Select multiple options</td>
+            </tr>
+            <tr>
+                <td>files</td>
+                <td>Upload a file</td>
+            </tr>
+            <tr>
+                <td>range</td>
+                <td>Select a value from a range</td>
+            </tr>
+            <tr>
+                <td>submit</td>
+                <td>Submit the form</td>
+            </tr>
+            <tr>
+                <td>reset</td>
+                <td>Reset form values</td>
+            </tr>
+        </table>
+        <br><br>
+
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="mcg" id="mcg" rows="10" cols="50">
+                <form>
+                    <label>Name:</label>
+                    <input type="text">
+
+                    <br><br>
+
+                    <label>Email:</label>
+                    <input type="email">
+
+                    <br><br>
+
+                    <label>Password:</label>
+                    <input type="password">
+
+                    <br><br>
+
+                    <label>Date:</label>
+                    <input type="date">
+
+                    <br><br>
+
+                    <label>Age:</label>
+                    <input type="number">
+
+                    <br><br>
+
+                    <input type="submit" value="Submit">
+                </form>
+            </textarea>
+            <br>
+            <button type="submit" name="runHtml">Run</button>
+        </form>
+
+        <h3>Important Points</h3>
+
+        <ul>
+            <li>Input types control the appearance and behavior of input fields.</li>
+            <li>Different input types are suitable for different data.</li>
+            <li>The input element is commonly used inside forms.</li>
+        </ul>
+        <br><br><br>
+
+    `;
+}
+
+
+function renderInputAttributes(content) {
+    content.innerHTML =
+    `
+        <h1>HTML Input Attributes</h1>
+
+        <p>HTML input attributes provide additional information and control the behavior of input elements.</p>
+
+        <h3>Example</h3>
+
+        <pre>
+            &lt;form&gt;
+                &lt;input type="text" placeholder="Enter your name" required&gt;
+
+                &lt;button type="submit"&gt;Submit&lt;/button&gt;
+            &lt;/form&gt;
+        </pre>
+
+        <h3>Common Input Attributes</h3>
+
+        <table border="1">
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>value</td>
+                <td>Specifies the initial value.</td>
+            </tr>
+            <tr>
+                <td>placeholder</td>
+                <td>Displays a hint inside the input.</td>
+            </tr>
+            <tr>
+                <td>required</td>
+                <td>Makes the field compulsory.</td>
+            </tr>
+            <tr>
+                <td>readonly</td>
+                <td>Makes the field read-only.</td>
+            </tr>
+            <tr>
+                <td>disabled</td>
+                <td>Disables the input field.</td>
+            </tr>
+            <tr>
+                <td>maxlength</td>
+                <td>Sets the maximum text length.</td>
+            </tr>
+            <tr>
+                <td>min / max</td>
+                <td>Sets minimum and maximum values for number inputs.</td>
+            </tr>
+            <tr>
+                <td>checked</td>
+                <td>Selects a checkbox or radio button by default.</td>
+            </tr>
+            <tr>
+                <td>multiple</td>
+                <td>Allows multiple values where supported.</td>
+            </tr>
+        </table>
+        <br><br>
+
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="mcg" id="mcg" rows="10" cols="50">
+                <form>
+                    <label>Username:</label>
+                    <input type="text" placeholder="Enter your username" required>
+
+                    <br><br>
+
+                    <button type="submit">Submit</button>
+                </form>
+            </textarea>
+            <br>
+            <button type="submit" name="runHtml">Run</button>
+        </form>
+
+        <h3>Important Points</h3>
+
+        <ul>
+            <li>Attributes provide extra control over input elements.</li>
+            <li>Required prevents submission when a required field is empty.</li>
+            <li>Min and max control numeric or date ranges where supported.</li>
+            <li>Readonly and disabled have different behaviors.</li>
+        </ul>
+        <br><br><br>
+
+    `;
+}
+
+
+function renderInputFormAttributes(content) {
+    content.innerHTML =
+    `
+        <h1>HTML Input Form Attributes</h1>
+
+        <p>Input form attributes allow input elements to control form submission behavior.</p>
+
+        <p>They can also connect input elements to forms even when the inputs are outside the form element.</p>
+
+        <h3>Example</h3>
+
+        <pre>
+            &lt;form id="studentForm" action="submit.php" method="post"&gt;
+                &lt;input type="text" name="studentName"&gt;
+            &lt;/form&gt;
+
+            &lt;input type="submit" form="studentForm" value="Submit"&gt;
+        </pre>
+
+        <h3>Common Input Form Attributes</h3>
+
+        <table border="1">
+            <tr>
+                <th>Attribute</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>form</td>
+                <td>Connects an input to a form.</td>
+            </tr>
+            <tr>
+                <td>formaction</td>
+                <td>Overrides the form action.</td>
+            </tr>
+            <tr>
+                <td>formenctype</td>
+                <td>Overrides the form encoding type.</td>
+            </tr>
+            <tr>
+                <td>formmethod</td>
+                <td>Overrides the form method.</td>
+            </tr>
+            <tr>
+                <td>formtarget</td>
+                <td>Overrides the form target.</td>
+            </tr>
+            <tr>
+                <td>formnovalidate</td>
+                <td>Disables validation for that submission.</td>
+            </tr>
+        </table>
+        <br><br>
+
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="mcg" id="mcg" rows="10" cols="50">
+                <form id="studentForm" action="#">
+                    <label>Student Name:</label>
+                    <input type="text" name="studentName">
+                </form>
+
+                <input type="submit" form="studentForm" value="Submit">
+            </textarea>
+            <br>
+            <button type="submit" name="runHtml">Run</button>
+        </form>
+
+        <h3>Important Points</h3>
+
+        <ul>
+            <li>The form attribute connects an input to a form using its ID.</li>
+            <li>Form submission attributes can override the parent form settings.</li>
+            <li>These attributes are useful when organizing complex forms.</li>
+        </ul>
+        <br><br><br>
+
+    `;
+}
+
+
 function renderAttributes(content){
     content.innerHTML = 
     `
@@ -538,7 +986,8 @@ function renderComments(content){
 
 
 function renderFormatting(content) {
-    content.innerHTML = `
+    content.innerHTML = 
+    `
 
     <h1>HTML Text Formatting</h1>
 
@@ -587,8 +1036,6 @@ function renderFormatting(content) {
     <h3>11. Superscript Text</h3>
     <p>The &lt;sup&gt; tag displays text above the normal text line.</p>
     <p>Mathematics: 10<sup>2</sup> = 100</p>
-
-    <h3>Complete Example</h3>
 
     <form action="../output.php" method="post" target="_blank">
 
@@ -827,6 +1274,7 @@ function renderBlockInline(content) {
                 <td>Examples: span, a, strong.</td>
             </tr>
         </table>
+        <br><br>
 
 
         <form action="../output.php" method="post" target="_blank">
@@ -866,29 +1314,27 @@ function renderClasses(content) {
 
         <p>Use the class attribute inside an HTML opening tag.</p>
 
-        <div class="code-example">
-            <pre><code>&lt;element class="classname"&gt;Content&lt;/element&gt;</code></pre>
-        </div>
+        <pre>&lt;element class="classname"&gt;Content&lt;/element&gt;</pre>
 
         <h3>Example</h3>
 
         <p>In this example, two elements use the same class name. Both elements receive the same CSS styling.</p>
 
-        <div class="code-example">
-            <pre><code>&lt;style&gt; <br>
-                .city { <br>
-                background-color: lightblue;<br>
-                padding: 15px;<br>
-                }<br>
-            &lt;/style&gt;<br>
+        <pre>
+            &lt;style&gt;
+                .city {
+                background-color: lightblue;
+                padding: 15px;
+                }
+            &lt;/style&gt;
 
-            &lt;h2 class="city"&gt;Colombo&lt;/h2&gt;<br>
-            &lt;p class="city"&gt;Colombo is a city in Sri Lanka.&lt;/p&gt;</code></pre>
-        </div>
+            &lt;h2 class="city"&gt;Colombo&lt;/h2&gt;
+            &lt;p class="city"&gt;Colombo is a city in Sri Lanka.&lt;/p&gt;
+        </pre>
 
 
         <form action="../output.php" method="post" target="_blank">
-            <textarea name="mcg" id="mcg" rows="10" style="width:100%;">
+            <textarea name="mcg" id="mcg" rows="10" cols="50">
                 
                 <style>
                     .city {
@@ -931,28 +1377,26 @@ function renderId(content) {
 
         <h3>HTML ID Syntax</h3>
 
-        <div class="code-example">
-            <pre><code>&lt;element id="uniqueName"&gt;Content&lt;/element&gt;</code></pre>
-        </div>
+        <pre>&lt;element id="uniqueName"&gt;Content&lt;/element&gt;</pre>
 
         <h3>Example</h3>
 
         <p>The following example uses an ID to style a heading.</p>
 
-        <div class="code-example">
-            <pre><code>&lt;style&gt;<br>
-                #main-heading {<br>
-                color: blue;<br>
-                text-align: center;<br>
-                }<br>
-            &lt;/style&gt;<br>
+        <pre>
+            &lt;style&gt;
+                #main-heading {
+                color: blue;
+                text-align: center;
+                }
+            &lt;/style&gt;
 
-            &lt;h1 id="main-heading"&gt;Welcome to HTML&lt;/h1&gt;</code></pre>
-        </div>
+            &lt;h1 id="main-heading"&gt;Welcome to HTML&lt;/h1&gt;
+        </pre>
 
 
         <form action="../output.php" method="post" target="_blank">
-            <textarea name="mcg" id="mcg" rows="10" style="width:100%;">
+            <textarea name="mcg" id="mcg" rows="10" cols="50">
 
                 <style>
                     #main-heading {
@@ -971,9 +1415,7 @@ function renderId(content) {
 
         <p>JavaScript can access an element using the getElementById() method.</p>
 
-        <div class="code-example">
-            <pre><code>document.getElementById("demo");</code></pre>
-        </div>
+        <pre>document.getElementById("demo");</pre>
 
         <h3>Important Points</h3>
         
@@ -1000,25 +1442,25 @@ function renderDiv(content) {
 
         <h3>HTML Div Syntax</h3>
 
-        <div class="code-example">
-            <pre><code>&lt;div&gt;<br>
-                Content goes here<br>
-            &lt;/div&gt;</code></pre>
-        </div>
+        <pre>
+            &lt;div&gt;
+                Content goes here
+            &lt;/div&gt;
+        </pre>
 
         <h3>Example</h3>
 
         <p>This example groups a heading and a paragraph inside a div element.</p>
 
-        <div class="code-example">
-            <pre><code>&lt;div style="background-color: lightblue; padding: 20px;"&gt;<br>
-                &lt;h2&gt;About Us&lt;/h2&gt;<br>
-                &lt;p&gt;Welcome to our website.&lt;/p&gt;<br>
-            &lt;/div&gt;</code></pre>
-        </div>
+        <pre>
+            &lt;div style="background-color: lightblue; padding: 20px;"&gt;
+                &lt;h2&gt;About Us&lt;/h2&gt;
+                &lt;p&gt;Welcome to our website.&lt;/p&gt;
+            &lt;/div&gt;
+        </pre>
 
         <form action="../output.php" method="post" target="_blank">
-            <textarea name="mcg" id="mcg" rows="10" style="width:100%;">
+            <textarea name="mcg" id="mcg" rows="10" cols="50">
 
                 <div style="background-color: lightblue; padding: 20px;">
                 
@@ -1057,24 +1499,22 @@ function renderSpan(content) {
 
         <h3>HTML Span Syntax</h3>
 
-        <div class="code-example">
-            <pre><code>&lt;span&gt;Content goes here&lt;/span&gt;</code></pre>
-        </div>
+        <pre>&lt;span&gt;Content goes here&lt;/span&gt;</pre>
 
         <h3>Example</h3>
 
         <p>The following example changes the color of a single word.</p>
 
-        <div class="code-example">
-            <pre><code>&lt;p&gt;
+        <pre>
+            &lt;p&gt;
                 Learning
                 &lt;span style="color: red;"&gt;HTML&lt;/span&gt;
                 is interesting.
-            &lt;/p&gt;</code></pre>
-        </div>
+            &lt;/p&gt;
+        </pre>
 
         <form action="../output.php" method="post" target="_blank">
-            <textarea name="mcg" id="mcg" rows="8" style="width:100%;">
+            <textarea name="mcg" id="mcg" rows="8" cols="50">
             
                 <p>
                     Learning
@@ -1115,16 +1555,16 @@ function renderEntities(content) {
 
         <h3>Example</h3>
 
-        <div class="code-example">
-            <pre><code>&lt;p&gt;5 &amp;lt; 10&lt;/p&gt;
+        <pre>
+            &lt;p&gt;5 &amp;lt; 10&lt;/p&gt;
             &lt;p&gt;10 &amp;gt; 5&lt;/p&gt;
             &lt;p&gt;Tom &amp;amp; Jerry&lt;/p&gt;
-            &lt;p&gt;&amp;copy; 2026 My Website&lt;/p&gt;</code></pre>
-        </div>
+            &lt;p&gt;&amp;copy; 2026 My Website&lt;/p&gt;
+        </pre>
 
         <h3>Common HTML Entities</h3>
 
-        <table border="1" cellpadding="10" style="border-collapse:collapse; width:100%;">
+        <table border="1">
             <tr>
                 <th>Entity</th>
                 <th>Display</th>
@@ -1165,9 +1605,10 @@ function renderEntities(content) {
                 <td>&reg;</td>
             </tr>
         </table>
+        <br><br>
 
         <form action="../output.php" method="post" target="_blank">
-            <textarea name="mcg" id="mcg" rows="10" style="width:100%;">
+            <textarea name="mcg" id="mcg" rows="10" cols="50">
 
                 <h3>HTML Entities</h3>
                 
@@ -1208,17 +1649,17 @@ function renderSymbols(content) {
 
         <h3>Example</h3>
 
-        <div class="code-example">
-            <pre><code>&lt;p&gt;Euro: &amp;euro;&lt;/p&gt;
+        <pre>
+            &lt;p&gt;Euro: &amp;euro;&lt;/p&gt;
             &lt;p&gt;Trademark: &amp;trade;&lt;/p&gt;
             &lt;p&gt;Heart: &amp;hearts;&lt;/p&gt;
             &lt;p&gt;Arrow: &amp;rarr;&lt;/p&gt;
-            &lt;p&gt;Check: &amp;#10003;&lt;/p&gt;</code></pre>
-        </div>
+            &lt;p&gt;Check: &amp;#10003;&lt;/p&gt;
+        </pre>
 
         <h3>Common HTML Symbols</h3>
 
-        <table border="1" cellpadding="10" style="border-collapse:collapse; width:100%;">
+        <table border="1">
             <tr>
                 <th>Symbol</th>
                 <th>Entity</th>
@@ -1260,9 +1701,10 @@ function renderSymbols(content) {
                 <td>Right Arrow</td>
             </tr>
         </table>
+        <br><br>
 
         <form action="../output.php" method="post" target="_blank">
-            <textarea name="mcg" id="mcg" rows="10" style="width:100%;">
+            <textarea name="mcg" id="mcg" rows="10" cols="50">
             
                 <h3>Special Symbols</h3>
                     
@@ -1293,3 +1735,74 @@ function renderSymbols(content) {
 }
 
 
+
+document.querySelectorAll('.linkb').forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    const module = link.dataset.module;
+    const content = document.getElementById('portalContent');  
+
+  
+
+    if (module === 'home') {
+       renderHome(content);
+      
+    } else if (module === 'intro') {
+      renderIntro(content);
+    } else if (module === 'document') {
+      renderDocument(content);
+    }else if (module === 'headings') {
+      renderHedings(content);
+    }else if (module === 'paragraphs') {
+      renderParagraphs(content);
+    }else if (module === 'links') {
+      renderLinks(content);
+    }else if (module === 'images') {
+      renderImages(content);
+    }else if (module === 'lists') {
+      renderLists(content);
+    }else if (module === 'tables') {
+      renderTables(content);
+    }else if (module === 'forms') {
+      renderForms(content);
+    }else if (module === 'formAttributes') {
+      renderFormAttributes(content);
+    }else if (module === 'inputTypes') {
+      renderInputTypes(content);
+    }else if (module === 'inputAttributes') {
+      renderInputAttributes(content);
+    }else if (module === 'inputFormAttributes') {
+      renderInputFormAttributes(content);
+    }else if (module === 'attributes') {
+      renderAttributes(content);
+    }else if (module === 'semantic') {
+      renderSemantic(content);
+    }else if (module === 'comments') {
+      renderComments(content);
+    }else if (module === 'formatting') {
+      renderFormatting(content);
+    }else if (module === 'media') {
+      renderMedia(content);
+    }else if (module === 'iframes') {
+      renderIframes(content);
+    }else if (module === 'blockInline') {
+      renderBlockInline(content);
+    }else if (module === 'classes') {
+      renderClasses(content);
+    }else if (module === 'id') {
+      renderId(content);
+    }else if (module === 'div') {
+      renderDiv(content);
+    }else if (module === 'span') {
+      renderSpan(content);
+    }else if (module === 'entities') {
+      renderEntities(content);
+    }else if (module === 'symbols') {
+      renderSymbols(content);
+    }
+  });
+});
+
+
+const content = document.getElementById('portalContent');
+renderHome(content);
