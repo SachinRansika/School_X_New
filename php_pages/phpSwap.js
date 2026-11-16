@@ -49,7 +49,7 @@ When a user requests a PHP webpage, the web server processes the PHP code. The s
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;<!DOCTYPE html>
+                    <!DOCTYPE html>
                     <html>
                     <body>
                     
@@ -61,7 +61,6 @@ When a user requests a PHP webpage, the web server processes the PHP code. The s
                     
                     </body>
                     </html>
-               ?&gt;
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -96,9 +95,9 @@ A PHP script starts with the <?php opening tag. PHP statements usually end with 
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                     echo "Welcome to PHP!";
-               ?&gt;
+                    ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -137,10 +136,10 @@ Comments are notes written inside a program to explain the code. They are ignore
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                     // This is a single-line comment
                     echo "Hello!";
-               ?&gt;
+                    ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -151,13 +150,13 @@ Comments are notes written inside a program to explain the code. They are ignore
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                     /*
                     This is a multi-line comment.
                     It can contain several lines.
                     */
                     echo "Welcome!";
-               ?&gt;
+                    ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -188,13 +187,13 @@ Variables are used to store information in a program. In PHP, every variable sta
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                       $name = "John";
                       $age = 20;
                       
                       echo $name;
                       echo $age;
-               ?&gt;
+                      ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -213,13 +212,13 @@ Variables are used to store information in a program. In PHP, every variable sta
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                     $studentName = "Kamal";
                     $course = "Web Development";
                     
                     echo $studentName;
                     echo $course;
-               ?&gt;
+                    ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -256,7 +255,7 @@ PHP supports several data types.<br>
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                       $name = "SchoolX";
                       $age = 18;
                       $price = 99.50;
@@ -266,7 +265,7 @@ PHP supports several data types.<br>
                       var_dump($age);
                       var_dump($price);
                       var_dump($isActive);
-               ?&gt;
+                      ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -289,13 +288,13 @@ Strings can contain letters, numbers, spaces, and special characters.<br>
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                     $name = "SchoolX";
                     $message = 'Welcome to PHP';
                     
                     echo $name;
                     echo $message;
-               ?&gt;
+                    ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -316,12 +315,12 @@ Strings can contain letters, numbers, spaces, and special characters.<br>
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                     $text = "Learn PHP with SchoolX";
                     
                     echo strlen($text);
                     echo strtoupper($text);
-               ?&gt;
+                    ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -351,12 +350,12 @@ PHP mainly supports two numerical types:<br>
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                     $x = 100;
                     $y = 50;
                     
                     echo $x + $y;
-               ?&gt;
+                    ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -366,12 +365,12 @@ PHP mainly supports two numerical types:<br>
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                     $price = 25.50;
                     $tax = 5.25;
                     
                     echo $price + $tax;
-               ?&gt;
+                    ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -407,13 +406,13 @@ PHP allows developers to convert values into different types when necessary.<br>
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                     $number = "100";
                     
                     $convertedNumber = (int)$number;
                     
                     var_dump($convertedNumber);
-               ?&gt;
+                    ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -437,11 +436,11 @@ Constants are useful for storing fixed information such as application names and
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="phpcode" rows="10" cols="50">
-               &lt;?php
+                    <?php
                     define("SITE_NAME", "SchoolX");
                     
                     echo SITE_NAME;
-               ?&gt;
+                    ?>
             </textarea>
             <br>
             <button type="submit" name="runPhp">Run PHP</button>
@@ -457,7 +456,165 @@ Constants are useful for storing fixed information such as application names and
     `;
 }
 
+function renderOperators(content){
+    content.innerHTML = 
+    `
+<h1>PHP Operators</h1>
 
+<h3>What Are Operators?</h3>
+<p>
+Operators are symbols used to perform operations on variables and values.
+</p>
+
+<h3>Types of PHP Operators</h3>
+<ul>
+    <li>Arithmetic operators</li>
+    <li>Assignment operators</li>
+    <li>Comparison operators</li>
+    <li>Increment and decrement operators</li>
+    <li>Logical operators</li>
+    <li>String operators</li>
+    <li>Conditional operators></li>
+</ul>
+
+<h3>Arithmetic Operators</h3>
+<p>Arithmetic operators are used to perform mathematical calculations.</p>
+
+<table>
+    <tr align="center">
+        <th>Operator</th>
+        <th>Description</th>
+    </tr>
+    <tr align="center">
+        <td>+</td>
+        <td>Addition</td>
+    </tr>
+    <tr align="center">
+        <td>-</td>
+        <td>Subtraction</td>
+    </tr>
+    <tr align="center">
+        <td>*</td>
+        <td>Multiplication</td>
+    </tr>
+    <tr align="center" >
+        <td>/</td>
+        <td>Division</td>
+    </tr>
+    <tr align="center">
+        <td>%</td>
+        <td>Modulus</td>
+    </tr>
+    <tr align="center">
+        <td>**</td>
+        <td>Exponentiation</td>
+    </tr>
+</table>
+
+<h3>Example</h3>
+<p>PHP provides the define() function and the const keyword to create constants.</p>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <?php
+                    $a = 20;
+                    $b = 10;
+                    
+                    echo $a + $b;
+                    echo $a - $b;
+                    echo $a * $b;
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+
+
+    `;
+}
+
+function renderIfElse(content){
+    content.innerHTML = 
+    `
+<h1>PHP If...Else Statements</h1>
+
+<h3>What Are Conditional Statements?</h3>
+<p>
+Conditional statements allow a program to make decisions based on conditions.<br>
+PHP executes different blocks of code depending on whether a condition is true or false.<br>
+</p>
+
+<h3>Types of Conditional Statements</h3>
+<ul>
+    <li>if</li>
+    <li>if...else</li>
+    <li>if...elseif...else</li>
+</ul>
+
+<h3>Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <?php
+                    $age = 18;
+                    
+                    if ($age >= 18) {
+                        echo "You are an adult.";
+                    } else {
+                        echo "You are not an adult.";
+                    }
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+
+
+    `;
+}
+
+function renderSwitch(content){
+    content.innerHTML = 
+    `
+<h1>PHP Switch Statement</h1>
+
+<h3>What Is a Switch Statement?</h3>
+<p>
+The switch statement is used when a program needs to choose between multiple possible conditions.<br>
+It compares an expression with different case values.<br>
+</p>
+
+<h3>Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <?php
+                        $day = "Monday";
+                        
+                        switch ($day) {
+                            case "Monday":
+                                echo "Start of the week";
+                                break;
+                        
+                            case "Friday":
+                                echo "End of the working week";
+                                break;
+                        
+                            default:
+                                echo "Another day";
+                        }
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+
+
+    `;
+}
 
 document.querySelectorAll('.linkd').forEach(link => {
   link.addEventListener('click', e => {
@@ -487,7 +644,27 @@ document.querySelectorAll('.linkd').forEach(link => {
       renderTypeCasting(content);
     }else if (module === 'constants') {
       renderContants(content);
-    } 
+    } else if (module === 'operators') {
+      renderOperators(content);
+    } else if (module === 'if_else') {
+      renderIfElse(content);
+    }else if (module === 'switch') {
+      renderSwitch(content);
+    }else if (module === 'loops') {
+      renderLoops(content);
+    }else if (module === 'functions') {
+      renderFunctions(content);
+    }else if (module === 'arrays') {
+      renderArrays(content);
+    }else if (module === 'array_sorting') {
+      renderArraySorting(content);
+    }else if (module === 'superglobals') {
+      renderSuperglobals(content);
+    }else if (module === 'regular_expressions') {
+      renderRegularExpressions(content);
+    }else if (module === 'forms') {
+      renderForms(content);
+    }
   });
 });
 

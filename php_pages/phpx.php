@@ -29,6 +29,16 @@
     <li><a class="linkd" data-module="numbers" href="#">PHP Numbers</a></li>
     <li><a class="linkd" data-module="type_casting" href="#">PHP Type Casting</a></li>
     <li><a class="linkd" data-module="constants" href="#">PHP Constants</a></li>
+    <li><a class="linkd" data-module="operators" href="#">PHP Operators</a></li>
+    <li><a class="linkd" data-module="if_else" href="#">PHP If...Else Statements</a></li>
+    <li><a class="linkd" data-module="switch" href="#">PHP Switch Statement</a></li>
+    <li><a class="linkd" data-module="loops" href="#">PHP Loops</a></li>
+    <li><a class="linkd" data-module="functions" href="#">PHP Functions</a></li>
+    <li><a class="linkd" data-module="arrays" href="#">PHP Arrays</a></li>
+    <li><a class="linkd" data-module="array_sorting" href="#">PHP Array Sorting</a></li>
+    <li><a class="linkd" data-module="superglobals" href="#">PHP Superglobals</a></li>
+    <li><a class="linkd" data-module="regular_expressions" href="#">PHP Regular Expressions</a></li>
+    <li><a class="linkd" data-module="forms" href="#">PHP Forms</a></li>
     
 
     </ul>
