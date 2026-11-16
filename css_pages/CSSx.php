@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>CSS Tutorial - SchoolX</title>
@@ -16,6 +17,11 @@
             background-color: #e7e9eb;
             position: fixed;
             padding-top: 15px;
+            overflow-y: auto;
+        }
+
+        .sidebar h3 {
+            padding-left: 12px;
         }
 
         .sidebar a {
@@ -39,18 +45,42 @@
 
 <body>
 
+    <!-- CSS SIDEBAR NAVIGATION -->
+
     <div class="sidebar">
+
         <h3>CSS Tutorial</h3>
+
         <a href="#" id="homeLink">CSS HOME</a>
+
         <a href="#" id="introLink">CSS Introduction</a>
+
         <a href="#" id="syntaxLink">CSS Syntax</a>
+
         <a href="#" id="selectorsLink">CSS Selectors</a>
-        <a href="#" id="groupingSelectorsLink">CSS Grouping Selectors</a>
+
+        <a href="#" id="groupingSelectorsLink">
+            CSS Grouping Selectors
+        </a>
+
+        <a href="#" id="howToLink">CSS How To</a>
+
+        <a href="#" id="commentsLink">CSS Comments</a>
+
+        <a href="#" id="errorsLink">CSS Errors</a>
+
     </div>
 
+
+    
+
     <div class="content" id="portalContent"></div>
+
+
+   
 
     <script src="CSSswap.js"></script>
 
 </body>
+
 </html>

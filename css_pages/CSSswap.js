@@ -670,14 +670,468 @@ p {
                 ❮ Previous
             </button>
 
-            <button onclick="renderHome()">
-                CSS HOME
+            <button onclick="renderHowTo()">
+                CSS How To
             </button>
 
         </div>
 
     `;
 }
+
+function renderHowTo() {
+    content.innerHTML = `
+        <h1>CSS How To</h1>
+
+        <p>
+            CSS can be added to HTML documents in three main ways:
+            External CSS, Internal CSS, and Inline CSS.
+        </p>
+
+        <h2>1. External CSS</h2>
+
+        <p>
+            External CSS is written in a separate file with a .css extension.
+            An HTML page connects to this file using the link element
+            inside the head section.
+        </p>
+
+        <p><b>Example HTML connection:</b></p>
+
+        <pre>
+&lt;head&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+        </pre>
+
+        <p>
+            The styles.css file contains the CSS rules.
+            One external stylesheet can be used by multiple HTML pages.
+        </p>
+
+        ${createCssExample(
+            "External CSS – Example",
+            "This CSS represents the rules stored inside an external stylesheet.",
+            `body {
+    background-color: lightblue;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+    color: black;
+}`
+        )}
+
+        <h2>2. Internal CSS</h2>
+
+        <p>
+            Internal CSS is written inside a style element in the head
+            section of an HTML document. It is useful when one HTML page
+            needs its own styles.
+        </p>
+
+        <p><b>Example HTML:</b></p>
+
+        <pre>
+&lt;head&gt;
+    &lt;style&gt;
+        h1 {
+            color: green;
+            text-align: center;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+        </pre>
+
+        ${createCssExample(
+            "Internal CSS – Example",
+            "Try changing the heading color and text alignment.",
+            `h1 {
+    color: green;
+    text-align: center;
+}
+
+p {
+    color: darkblue;
+    font-size: 18px;
+}`
+        )}
+
+        <h2>3. Inline CSS</h2>
+
+        <p>
+            Inline CSS is written directly inside an HTML element using
+            the style attribute. It is used to apply styles to a
+            particular element.
+        </p>
+
+        <p><b>Example HTML:</b></p>
+
+        <pre>
+&lt;h1 style="color: red; text-align: center;"&gt;
+    Welcome to CSS
+&lt;/h1&gt;
+        </pre>
+
+        <p>
+            In the following example, the CSS rules demonstrate the
+            appearance of the inline styles.
+        </p>
+
+        ${createCssExample(
+            "Inline CSS – Example",
+            "Try changing the color, font size, and background color.",
+            `h1 {
+    color: red;
+    text-align: center;
+    background-color: lightyellow;
+}
+
+p {
+    font-size: 18px;
+    color: blue;
+}`
+        )}
+
+        <h2>4. Multiple Style Sheets</h2>
+
+        <p>
+            An HTML document can use more than one external CSS file.
+            When different styles affect the same element, the CSS
+            cascade determines which declaration is applied.
+        </p>
+
+        <p><b>Example HTML:</b></p>
+
+        <pre>
+&lt;head&gt;
+    &lt;link rel="stylesheet" href="style1.css"&gt;
+    &lt;link rel="stylesheet" href="style2.css"&gt;
+&lt;/head&gt;
+        </pre>
+
+        <p>
+            When two rules have the same specificity and importance,
+            the later applicable rule generally takes priority.
+        </p>
+
+        ${createCssExample(
+            "Multiple Style Sheets – Example",
+            "Try changing the order of these rules. Notice how the later rule with the same specificity changes the heading color.",
+            `h1 {
+    color: blue;
+}
+
+h1 {
+    color: red;
+}
+
+p {
+    font-size: 18px;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderGroupingSelectors()">
+                Previous
+            </button>
+
+            <button onclick="renderComments()">
+                Next
+            </button>
+        </div>
+    `;
+}
+
+function renderComments() {
+    content.innerHTML = `
+        <h1>CSS Comments</h1>
+
+        <p>
+            CSS comments are used to explain code and make stylesheets
+            easier to understand and maintain.
+        </p>
+
+        <p>
+            Comments are ignored by the browser, so they do not affect
+            how a webpage is displayed.
+        </p>
+
+        <h2>CSS Comment Syntax</h2>
+
+        <p>
+            A CSS comment starts with <b>/*</b> and ends with <b>*/</b>.
+            Any text written between these symbols is treated as a comment.
+        </p>
+
+        <pre>
+/* This is a CSS comment */
+        </pre>
+
+        <h2>1. Single-Line Comments</h2>
+
+        <p>
+            A single-line comment is used to write a short explanation
+            about a CSS rule or declaration.
+        </p>
+
+        ${createCssExample(
+            "Single-Line Comment – Example",
+            "The comment explains the purpose of the heading styles. Try changing the heading color.",
+            `/* Style the main heading */
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+/* Style the paragraph */
+p {
+    font-size: 18px;
+    color: darkgreen;
+}`
+        )}
+
+        <h2>2. Multi-Line Comments</h2>
+
+        <p>
+            CSS comments can also contain multiple lines.
+            This is useful when explaining a larger section of CSS code.
+        </p>
+
+        ${createCssExample(
+            "Multi-Line Comment – Example",
+            "The comment contains several lines explaining the styles.",
+            `/*
+   Main heading styles
+   The heading is blue and centered
+*/
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+/*
+   Paragraph styles
+   The paragraph uses a larger font
+*/
+p {
+    font-size: 20px;
+}`
+        )}
+
+        <h2>3. Using Comments to Disable CSS</h2>
+
+        <p>
+            Comments can be used to temporarily disable CSS declarations.
+            The browser ignores the declarations placed inside the comment.
+        </p>
+
+        ${createCssExample(
+            "Disable CSS – Example",
+            "The red color declaration is inside a comment, so it will not be applied. Remove the comment symbols to activate it.",
+            `h1 {
+    /* color: red; */
+    color: blue;
+    text-align: center;
+}
+
+p {
+    /* background-color: yellow; */
+    font-size: 18px;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderHowTo()">
+                Previous
+            </button>
+
+            <button onclick="renderErrors()">
+                Next
+            </button>
+        </div>
+    `;
+}
+
+function renderErrors() {
+    content.innerHTML = `
+        <h1>CSS Errors</h1>
+
+        <p>
+            CSS errors happen when CSS code contains mistakes.
+            These mistakes may prevent some styles from being applied
+            correctly. Learning to identify and fix them helps you
+            write better CSS.
+        </p>
+
+        <div class="css-intro-box">
+            <h2>Common CSS Errors</h2>
+            <p>
+                Some common CSS mistakes include missing semicolons,
+                missing colons, missing braces, misspelled properties,
+                and invalid property values.
+            </p>
+        </div>
+
+        <h2>1. Missing Semicolon</h2>
+
+        <p>
+            A semicolon separates CSS declarations. Forgetting a
+            semicolon can cause the following declaration to be
+            interpreted incorrectly.
+        </p>
+
+        <h3>Incorrect CSS</h3>
+        <pre><code>h1 {
+    color: blue
+    text-align: center;
+}</code></pre>
+
+        <h3>Correct CSS</h3>
+        ${createCssExample(
+            "Example: Correct Semicolon",
+            "Place a semicolon after each CSS declaration.",
+            `h1 {
+    color: blue;
+    text-align: center;
+}`
+        )}
+
+        <h2>2. Missing Colon</h2>
+
+        <p>
+            A colon must separate a CSS property from its value.
+        </p>
+
+        <h3>Incorrect CSS</h3>
+        <pre><code>p {
+    color blue;
+}</code></pre>
+
+        <h3>Correct CSS</h3>
+        ${createCssExample(
+            "Example: Correct Colon",
+            "Add a colon between the property and its value.",
+            `p {
+    color: green;
+}`
+        )}
+
+        <h2>3. Missing Closing Brace</h2>
+
+        <p>
+            Every CSS rule block must have an opening brace
+            <code>{</code> and a closing brace <code>}</code>.
+            Missing a closing brace can affect how later rules
+            are interpreted.
+        </p>
+
+        <h3>Incorrect CSS</h3>
+        <pre><code>h1 {
+    color: red;
+
+p {
+    color: blue;
+}</code></pre>
+
+        <h3>Correct CSS</h3>
+        ${createCssExample(
+            "Example: Correct Braces",
+            "Close the h1 rule before starting the p rule.",
+            `h1 {
+    color: red;
+}
+
+p {
+    color: blue;
+}`
+        )}
+
+        <h2>4. Misspelled Property Names</h2>
+
+        <p>
+            CSS property names must be written correctly.
+            A misspelled property will not be recognized by
+            the browser.
+        </p>
+
+        <h3>Incorrect CSS</h3>
+        <pre><code>h1 {
+    colr: red;
+}</code></pre>
+
+        <h3>Correct CSS</h3>
+        ${createCssExample(
+            "Example: Correct Property Name",
+            "The correct property name is color.",
+            `h1 {
+    color: red;
+}`
+        )}
+
+        <h2>5. Invalid Property Values</h2>
+
+        <p>
+            A CSS property must have a valid value.
+            An invalid value is usually ignored by the browser.
+        </p>
+
+        <h3>Incorrect CSS</h3>
+        <pre><code>p {
+    color: rainbow;
+}</code></pre>
+
+        <h3>Correct CSS</h3>
+        ${createCssExample(
+            "Example: Correct Property Value",
+            "Use a valid color name such as purple.",
+            `p {
+    color: purple;
+}`
+        )}
+
+        <h2>6. Incorrect Selectors</h2>
+
+        <p>
+            Selectors must correctly identify the HTML elements
+            you want to style. For example, use a dot for a class
+            selector and a hash symbol for an ID selector.
+        </p>
+
+        <h3>Incorrect CSS</h3>
+        <pre><code>student {
+    color: blue;
+}</code></pre>
+
+        <h3>Correct CSS</h3>
+        ${createCssExample(
+            "Example: Class Selector",
+            "Use a dot before a class name.",
+            `.student {
+    color: blue;
+}`
+        )}
+
+        <div class="css-note">
+            <strong>Important:</strong>
+            Browsers generally ignore invalid CSS declarations
+            instead of displaying an error message on the webpage.
+            Correcting the code helps the intended styles appear.
+        </div>
+
+        <div class="tutorial-navigation">
+            <button onclick="renderComments()">❮ Previous</button>
+            <button onclick="renderColors()">Next ❯</button>
+        </div>
+    `;
+}
+
+
 
 
 // Escape CSS code before displaying it inside a textarea
@@ -717,6 +1171,7 @@ function createCssExample(title, explanation, code) {
 }
 
 // SIDEBAR NAVIGATION
+
 document.getElementById("homeLink").addEventListener("click", function(event) {
     event.preventDefault();
     renderHome();
@@ -739,8 +1194,24 @@ document.getElementById("selectorsLink").addEventListener("click", function(even
 
 document.getElementById("groupingSelectorsLink").addEventListener("click", function(event) {
     event.preventDefault();
- renderGroupingSelectors();
+    renderGroupingSelectors();
 });
+
+document.getElementById("howToLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderHowTo();
+});
+
+document.getElementById("commentsLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderComments();
+});
+
+document.getElementById("errorsLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderErrors();
+});
+
 
 // LOAD HOME PAGE INITIALLY
 renderHome();
