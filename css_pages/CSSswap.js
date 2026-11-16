@@ -1131,6 +1131,256 @@ p {
     `;
 }
 
+function renderColors() {
+    content.innerHTML = `
+        <h1>CSS Colors</h1>
+
+        <p>CSS colors are used to change the color of text, backgrounds, borders, and other elements on a webpage.</p>
+
+        <h2>CSS Color Names</h2>
+        <p>You can use predefined color names such as red, blue, green, and orange.</p>
+
+        ${createCssExample(
+            "Example 1: Color Names",
+            "This example uses color names to change text colors.",
+            `h1 {
+    color: blue;
+}
+
+p {
+    color: red;
+}`
+        )}
+
+        <h2>CSS Background Color</h2>
+        <p>The background-color property sets the background color of an element.</p>
+
+        ${createCssExample(
+            "Example 2: Background Color",
+            "This example changes the background color of a heading and paragraph.",
+            `h1 {
+    background-color: lightblue;
+}
+
+p {
+    background-color: lightyellow;
+}`
+        )}
+
+        <h2>CSS Border Color</h2>
+        <p>You can use the border-color property to change the color of an element's border.</p>
+
+        ${createCssExample(
+            "Example 3: Border Color",
+            "This example creates a colored border around a heading.",
+            `h1 {
+    border-style: solid;
+    border-color: red;
+}`
+        )}
+
+        <h2>CSS Color Values</h2>
+        <p>CSS supports different color formats, including HEX, RGB, and HSL.</p>
+
+        ${createCssExample(
+            "Example 4: Different Color Values",
+            "This example demonstrates HEX, RGB, and HSL color values.",
+            `h1 {
+    color: #ff0000;
+}
+
+p {
+    color: rgb(0, 0, 255);
+}
+
+h2 {
+    color: hsl(120, 100%, 25%);
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderErrors()">❮ Previous</button>
+            <button onclick="renderBackgrounds()">❮ Next</button>
+        </div>
+    `;
+}
+
+function renderBackgrounds() {
+    content.innerHTML = `
+        <h1>CSS Backgrounds</h1>
+
+        <p>CSS background properties are used to add colors and images to the background of HTML elements.</p>
+
+        <h2>CSS Background Color</h2>
+        <p>The background-color property sets the background color of an element.</p>
+
+        ${createCssExample(
+            "Example 1: Background Color",
+            "This example adds different background colors to elements.",
+            `body {
+    background-color: lightblue;
+}
+
+h1 {
+    background-color: yellow;
+}
+
+p {
+    background-color: lightgreen;
+}`
+        )}
+
+        <h2>CSS Background Image</h2>
+        <p>The background-image property adds an image to the background of an element.",
+        </p>
+
+        ${createCssExample(
+            "Example 2: Background Image",
+            "This example uses an image as the background.",
+            `body {
+    background-image: url("https://www.w3schools.com/css/img_tree.png");
+}`
+        )}
+
+        <h2>CSS Background Repeat</h2>
+        <p>The background-repeat property controls whether a background image repeats.</p>
+
+        ${createCssExample(
+            "Example 3: Background Repeat",
+            "This example prevents the background image from repeating.",
+            `body {
+    background-image: url("https://www.w3schools.com/css/img_tree.png");
+    background-repeat: no-repeat;
+}`
+        )}
+
+        <h2>CSS Background Position</h2>
+        <p>The background-position property sets the starting position of a background image.</p>
+
+        ${createCssExample(
+            "Example 4: Background Position",
+            "This example positions the background image at the top right.",
+            `body {
+    background-image: url("https://www.w3schools.com/css/img_tree.png");
+    background-repeat: no-repeat;
+    background-position: top right;
+}`
+        )}
+
+        <h2>CSS Background Attachment</h2>
+        <p>The background-attachment property specifies whether the background image scrolls with the page or stays fixed.</p>
+
+        ${createCssExample(
+            "Example 5: Background Attachment",
+            "This example keeps the background image fixed.",
+            `body {
+    background-image: url("https://www.w3schools.com/css/img_tree.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}`
+        )}
+
+        
+        <div class="tutorial-navigation">
+    <button onclick="renderColors()">❮ Previous</button>
+    <button onclick="renderBorders()">Next ❯</button>
+</div>
+    `;
+}
+
+function renderBorders() {
+    content.innerHTML = `
+        <h1>CSS Borders</h1>
+
+        <p>The CSS border properties allow you to specify the style, width, and color of an element's border.</p>
+
+        <h2>CSS Border Style</h2>
+        <p>The border-style property specifies the type of border to display.</p>
+
+        ${createCssExample(
+            "Example 1: Border Styles",
+            "This example demonstrates different border styles.",
+            `h1 {
+    border-style: solid;
+}
+
+p {
+    border-style: dashed;
+}
+
+h2 {
+    border-style: dotted;
+}`
+        )}
+
+        <h2>CSS Border Width</h2>
+        <p>The border-width property specifies the thickness of the border.</p>
+
+        ${createCssExample(
+            "Example 2: Border Width",
+            "This example changes the width of different borders.",
+            `h1 {
+    border-style: solid;
+    border-width: 5px;
+}
+
+p {
+    border-style: solid;
+    border-width: 2px;
+}`
+        )}
+
+        <h2>CSS Border Color</h2>
+        <p>The border-color property sets the color of the border.</p>
+
+        ${createCssExample(
+            "Example 3: Border Color",
+            "This example uses different colors for borders.",
+            `h1 {
+    border-style: solid;
+    border-color: red;
+}
+
+p {
+    border-style: solid;
+    border-color: blue;
+}`
+        )}
+
+        <h2>CSS Individual Borders</h2>
+        <p>You can set different border styles for each side of an element.</p>
+
+        ${createCssExample(
+            "Example 4: Individual Borders",
+            "This example applies borders to individual sides.",
+            `h1 {
+    border-top: 3px solid red;
+    border-right: 3px solid blue;
+    border-bottom: 3px solid green;
+    border-left: 3px solid orange;
+}`
+        )}
+
+        <h2>CSS Border Shorthand</h2>
+        <p>The border shorthand property allows you to set the width, style, and color in one declaration.</p>
+
+        ${createCssExample(
+            "Example 5: Border Shorthand",
+            "This example sets all border properties using one declaration.",
+            `h1 {
+    border: 3px solid red;
+}
+
+p {
+    border: 2px dashed blue;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderBackgrounds()">❮ Previous</button>
+        </div>
+    `;
+}
 
 
 
@@ -1169,6 +1419,8 @@ function createCssExample(title, explanation, code) {
         </div>
     `;
 }
+
+
 
 // SIDEBAR NAVIGATION
 
@@ -1212,6 +1464,20 @@ document.getElementById("errorsLink").addEventListener("click", function(event) 
     renderErrors();
 });
 
+document.getElementById("colorsLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderColors();
+});
+
+document.getElementById("backgroundsLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderBackgrounds();
+});
+
+document.getElementById("bordersLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderBorders();
+});
 
 // LOAD HOME PAGE INITIALLY
 renderHome();

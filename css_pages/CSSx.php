@@ -69,6 +69,12 @@
 
         <a href="#" id="errorsLink">CSS Errors</a>
 
+        <a href="#" id="colorsLink">CSS Colors</a>
+
+        <a href="#" id="backgroundsLink">CSS Backgrounds</a>
+
+        <a href="#" id="bordersLink">CSS Borders</a>
+
     </div>
 
 
