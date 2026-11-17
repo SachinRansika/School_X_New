@@ -616,6 +616,157 @@ It compares an expression with different case values.<br>
     `;
 }
 
+function renderLoops(content){
+    content.innerHTML = 
+    `
+<h1>PHP Loops</h1>
+
+<h3>What Are Loops?</h3>
+<p>
+Loops are used to execute a block of code repeatedly while a condition is satisfied.
+</p>
+
+<h3>Types of PHP Loops</h3>
+<ul>
+    <li>while loop</li>
+    <li>do...while loop/li>
+    <li>for loop</li>
+    <li>foreach loop</li>
+</ul>
+
+<h3>For Loop Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <?php
+                    for ($i = 1; $i <= 5; $i++) {
+                        echo $i;
+                    }
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+<h3>While Loop Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <?php
+                    $i = 1;
+                    
+                    while ($i <= 5) {
+                        echo $i;
+                        $i++;
+                    }
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+    `;
+}
+
+function renderFunctions(content){
+    content.innerHTML = 
+    `
+<h1>PHP Functions</h1>
+
+<h3>What Is a Function?</h3>
+<p>
+A function is a reusable block of code that performs a specific task.<br>
+Functions help developers organize programs and avoid repeating the same code.
+</p>
+
+<h3>Creating a Function</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <?php
+                    function greeting() {
+                        echo "Welcome to SchoolX!";
+                    }
+                    
+                    greeting();
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+<h3>Function Parameters</h3>
+<p>Parameters allow information to be passed into a function.</p>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <?php
+                    function greet($name) {
+                        echo "Hello " . $name;
+                    }
+                    
+                    greet("John");
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+    `;
+}
+
+function renderArrays(content){
+    content.innerHTML = 
+    `
+<h1>PHP Arrays</h1>
+
+<h3>What Is an Array?</h3>
+<p>
+An array is a variable that can store multiple values under a single name.<br>
+PHP supports three main types of arrays.
+</p>
+
+<h3>Indexed Arrays</h3>
+<p>Indexed arrays use numerical indexes to identify values.</p>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <?php
+                    $fruits = array("Apple", "Banana", "Orange");
+                    
+                    echo $fruits[0];
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+<h3>Associative Arrays</h3>
+<p>Associative arrays use named keys.</p>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <?php
+                    $student = array(
+                        "name" => "John",
+                        "age" => 20
+                    );
+                    
+                    echo $student["name"];
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+            </form>
+
+<h3>Multidimensional Arrays</h3>
+<p>
+Multidimensional arrays contain one or more arrays inside another array.<br>
+They are useful for storing structured information.
+</p>
+    `;
+}
+
 document.querySelectorAll('.linkd').forEach(link => {
   link.addEventListener('click', e => {
     e.preventDefault();
