@@ -1200,7 +1200,7 @@ h2 {
 
         <div class="tutorial-navigation">
             <button onclick="renderErrors()">❮ Previous</button>
-            <button onclick="renderBackgrounds()">❮ Next</button>
+            <button onclick="renderBackgrounds()">Next ❯</button>
         </div>
     `;
 }
@@ -1378,10 +1378,332 @@ p {
 
         <div class="tutorial-navigation">
             <button onclick="renderBackgrounds()">❮ Previous</button>
+            <button onclick="renderMargins()">Next ❯</button>
         </div>
     `;
 }
 
+function renderMargins() {
+    content.innerHTML = `
+        <h1>CSS Margins</h1>
+
+        <p>CSS margins are used to create space around elements, outside their borders. They control the distance between HTML elements.</p>
+
+        <h2>CSS Margin Properties</h2>
+        <p>The margin properties set the space around an element.</p>
+
+        ${createCssExample(
+            "Example 1: Margin on All Sides",
+            "This example adds 30px of margin around a heading.",
+            `h1 {
+    margin: 30px;
+}`
+        )}
+
+        <h2>CSS Individual Margins</h2>
+        <p>You can set different margins for the top, right, bottom, and left sides.</p>
+
+        ${createCssExample(
+            "Example 2: Individual Margins",
+            "This example applies different margins to each side.",
+            `h1 {
+    margin-top: 20px;
+    margin-right: 40px;
+    margin-bottom: 30px;
+    margin-left: 10px;
+}`
+        )}
+
+        <h2>CSS Margin Shorthand</h2>
+        <p>The margin shorthand property allows you to set all four margins in one declaration.</p>
+
+        ${createCssExample(
+            "Example 3: Margin Shorthand",
+            "This example uses four values to set individual margins.",
+            `h1 {
+    margin: 10px 20px 30px 40px;
+}`
+        )}
+
+        <h2>CSS Auto Margin</h2>
+        <p>You can use margin: auto to horizontally center an element inside its container when it has a defined width.</p>
+
+        ${createCssExample(
+            "Example 4: Centering with Auto Margin",
+            "This example centers a block element horizontally.",
+            `div {
+    width: 300px;
+    margin: auto;
+}`
+        )}
+
+        <h2>CSS Margin Collapse</h2>
+        <p>When two vertical margins meet, they can sometimes collapse into a single margin. The larger margin is used instead of adding both margins together.</p>
+
+        ${createCssExample(
+            "Example 5: Margin Collapse",
+            "This example demonstrates vertical margins between two headings.",
+            `h1 {
+    margin-bottom: 40px;
+}
+
+h2 {
+    margin-top: 30px;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderBorders()">❮ Previous</button>
+            <button onclick="renderPadding()">Next ❯</button>
+        </div>
+    `;
+}
+
+function renderPadding() {
+    content.innerHTML = `
+        <h1>CSS Padding</h1>
+
+        <p>CSS padding is used to create space inside an element, between its content and its border.</p>
+
+        <h2>CSS Padding Properties</h2>
+        <p>The padding property controls the space around the content on all four sides of an element.</p>
+
+        ${createCssExample(
+            "Example 1: Padding on All Sides",
+            "This example adds 30px of padding to all four sides.",
+            `div {
+    padding: 30px;
+    border: 2px solid black;
+}`
+        )}
+
+        <h2>CSS Individual Padding</h2>
+        <p>You can set different padding values for the top, right, bottom, and left sides.</p>
+
+        ${createCssExample(
+            "Example 2: Individual Padding",
+            "This example applies different padding values to each side.",
+            `div {
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+    padding-left: 40px;
+    border: 2px solid blue;
+}`
+        )}
+
+        <h2>CSS Padding Shorthand</h2>
+        <p>The padding shorthand property allows you to set all four sides in one declaration.</p>
+
+        ${createCssExample(
+            "Example 3: Four Values",
+            "The values represent top, right, bottom, and left padding.",
+            `div {
+    padding: 10px 20px 30px 40px;
+    border: 2px solid red;
+}`
+        )}
+
+        <h2>CSS Padding with Two Values</h2>
+        <p>When two values are used, the first value applies to the top and bottom, while the second applies to the left and right.</p>
+
+        ${createCssExample(
+            "Example 4: Two Values",
+            "This example uses two values to set vertical and horizontal padding.",
+            `div {
+    padding: 20px 40px;
+    border: 2px solid green;
+}`
+        )}
+
+        <h2>CSS Padding and Element Width</h2>
+        <p>By default, padding is added to an element's specified width. The box-sizing property can change this behavior.</p>
+
+        ${createCssExample(
+            "Example 5: Box Sizing",
+            "This example uses border-box to include padding and borders within the specified width.",
+            `div {
+    width: 300px;
+    padding: 20px;
+    border: 2px solid black;
+    box-sizing: border-box;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderMargins()">❮ Previous</button>
+            <button onclick="renderHeightWidth()">Next ❯</button>
+        </div>
+    `;
+}
+
+function renderHeightWidth() {
+    content.innerHTML = `
+        <h1>CSS Height and Width</h1>
+
+        <p>The CSS height and width properties are used to set the height and width of an element. They control the size of an element on a webpage.</p>
+
+        <h2>CSS Height and Width Properties</h2>
+        <p>You can use the width and height properties to specify the dimensions of an element.</p>
+
+        ${createCssExample(
+            "Example 1: Setting Height and Width",
+            "This example sets a specific width and height for a div element.",
+            `div {
+    width: 300px;
+    height: 150px;
+    background-color: lightblue;
+}`
+        )}
+
+        <h2>CSS Width and Height with Percentage</h2>
+        <p>You can use percentage values to set the size of an element relative to its parent container.</p>
+
+        ${createCssExample(
+            "Example 2: Percentage Width",
+            "This example sets the width of an element to 50% of its parent container.",
+            `div {
+    width: 50%;
+    height: 100px;
+    background-color: lightgreen;
+}`
+        )}
+
+        <h2>CSS Max-Width</h2>
+        <p>The max-width property sets the maximum width of an element. It helps an element fit smaller screens.</p>
+
+        ${createCssExample(
+            "Example 3: Maximum Width",
+            "This example prevents an element from becoming wider than 500px.",
+            `div {
+    width: 100%;
+    max-width: 500px;
+    height: 120px;
+    background-color: lightyellow;
+}`
+        )}
+
+        <h2>CSS Min-Height</h2>
+        <p>The min-height property sets the minimum height of an element. The element can become taller if its content needs more space.</p>
+
+        ${createCssExample(
+            "Example 4: Minimum Height",
+            "This example gives a div element a minimum height of 150px.",
+            `div {
+    min-height: 150px;
+    width: 300px;
+    background-color: lightpink;
+}`
+        )}
+
+        <h2>CSS Box Sizing</h2>
+        <p>By default, padding and borders are added to an element's specified width and height. The box-sizing property can include them within the specified dimensions.</p>
+
+        ${createCssExample(
+            "Example 5: Box Sizing",
+            "This example uses border-box to include padding and borders within the specified width and height.",
+            `div {
+    width: 300px;
+    height: 150px;
+    padding: 20px;
+    border: 5px solid blue;
+    box-sizing: border-box;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderPadding()">❮ Previous</button>
+            <button onclick="renderBoxModel()">Next ❯</button>
+        </div>
+    `;
+}
+
+function renderBoxModel() {
+    content.innerHTML = `
+        <h1>CSS Box Model</h1>
+
+        <p>Every HTML element can be represented as a rectangular box. The CSS box model describes how these boxes are structured and how their sizes are calculated.</p>
+
+        <h2>Parts of the CSS Box Model</h2>
+        <p>The CSS box model consists of four main parts:</p>
+
+        <ul>
+            <li><b>Content:</b> The actual text or image inside the element.</li>
+            <li><b>Padding:</b> The space between the content and the border.</li>
+            <li><b>Border:</b> A line surrounding the padding and content.</li>
+            <li><b>Margin:</b> The space outside the border.</li>
+        </ul>
+
+        ${createCssExample(
+            "Example 1: Basic Box Model",
+            "This example demonstrates content, padding, border, and margin.",
+            `div {
+    width: 250px;
+    padding: 20px;
+    border: 5px solid blue;
+    margin: 30px;
+}`
+        )}
+
+        <h2>CSS Content</h2>
+        <p>The content area contains the actual text, images, or other elements. You can control its size using width and height.</p>
+
+        ${createCssExample(
+            "Example 2: Content Area",
+            "This example sets the width and height of the content area.",
+            `div {
+    width: 300px;
+    height: 100px;
+    background-color: lightblue;
+}`
+        )}
+
+        <h2>CSS Padding</h2>
+        <p>Padding creates space between the content and the border of an element.</p>
+
+        ${createCssExample(
+            "Example 3: Padding",
+            "This example adds space inside the element.",
+            `div {
+    padding: 30px;
+    background-color: lightyellow;
+    border: 2px solid orange;
+}`
+        )}
+
+        <h2>CSS Border and Margin</h2>
+        <p>The border surrounds the content and padding, while the margin creates space outside the border.</p>
+
+        ${createCssExample(
+            "Example 4: Border and Margin",
+            "This example demonstrates the border and margin properties.",
+            `div {
+    border: 5px solid green;
+    margin: 40px;
+    padding: 20px;
+}`
+        )}
+
+        <h2>CSS Box Sizing</h2>
+        <p>The box-sizing property controls how the total width and height of an element are calculated. With border-box, padding and border are included in the specified width and height.</p>
+
+        ${createCssExample(
+            "Example 5: Box Sizing",
+            "This example uses border-box to control the total size of an element.",
+            `div {
+    width: 300px;
+    height: 150px;
+    padding: 20px;
+    border: 5px solid red;
+    box-sizing: border-box;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderHeightWidth()">❮ Previous</button>
+        </div>
+    `;
+}
 
 
 // Escape CSS code before displaying it inside a textarea
@@ -1477,6 +1799,26 @@ document.getElementById("backgroundsLink").addEventListener("click", function(ev
 document.getElementById("bordersLink").addEventListener("click", function(event) {
     event.preventDefault();
     renderBorders();
+});
+
+document.getElementById("marginsLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderMargins();
+});
+
+document.getElementById("paddingLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderPadding();
+});
+
+document.getElementById("heightWidthLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderHeightWidth();
+});
+
+document.getElementById("boxModelLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderBoxModel();
 });
 
 // LOAD HOME PAGE INITIALLY

@@ -75,6 +75,14 @@
 
         <a href="#" id="bordersLink">CSS Borders</a>
 
+        <a href="#" id="marginsLink">CSS Margins</a>
+
+        <a href="#" id="paddingLink">CSS Padding</a>
+
+        <a href="#" id="heightWidthLink">CSS Height and Width</a>
+
+        <a href="#" id="boxModelLink">CSS Box Model</a>
+
     </div>
 
 
