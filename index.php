@@ -98,6 +98,44 @@
     </div>
 </div>
 
+    <div class="content2" id="about">
+        <div class="whyw">
+            <h2>About SchoolX</h2>
+            <p>SchoolX is a learning website built by our group for beginners who want to learn web development step by step.</p>
+            <p>We started this project to make learning simple: short lessons, clear examples, and a place to practise what you learn.</p>
 
+            <h3>What we offer</h3>
+            <p>Lessons in HTML, CSS, JavaScript and PHP, with quizzes and code outputs so you can check your understanding as you go.</p>
+
+           
+        </div>
+    </div>
+
+
+<div class="footer">
+    <h2>SchoolX</h2>
+    <h4>Learn. Practice. Build.</h4>
+    <p>Learn HTML, CSS, JavaScript, and PHP and start building your own websites.</p>
+
+    <div class="final">
+        <ul>
+            <li style="font-weigth: bold; color: #93deff;">Learn</li>
+            <li><a href="html_pages/htmlx.php">HTML</a></li>
+            <li><a href="css_pages/cssx.php">CSS</a></li>
+            <li><a href="js_pages/jsx.php">JavaScript</a></li>
+            <li><a href="php_pages/phpx.php">PHP</a></li>
+        </ul>
+
+        <ul>
+            <li style="font-weight: bold; color: #93deff;">About Us</li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#languages">Courses</a></li>
+        </ul>
+    </div>
+
+    <p>© 2026 SchoolX. All rights reserved.</p>
+        <h3 style="text-align: center;">Made for learners who want to build the web.</h3>
+
+</div>
 </body>
 </html>
