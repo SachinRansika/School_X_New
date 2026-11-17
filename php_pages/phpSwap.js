@@ -767,6 +767,161 @@ They are useful for storing structured information.
     `;
 }
 
+function renderArraySorting(content){
+    content.innerHTML = 
+    `
+<h1>PHP Array Sorting</h1>
+
+<h3>What Is Array Sorting?</h3>
+<p>
+Array sorting means arranging array elements in a particular order.<br>
+PHP provides built-in functions to sort arrays.
+</p>
+
+<h3>Common Sorting Functions</h3>
+<ul>
+    <li>sort() – Sorts an indexed array in ascending order.</li>
+    <li>rsort() – Sorts an indexed array in descending order.</li>
+    <li>asort() – Sorts an associative array by value in ascending order.</li>
+    <li>arsort() – Sorts an associative array by value in descending order.</li>
+    <li>ksort() – Sorts an associative array by key in ascending order.</li>
+    <li>krsort() – Sorts an associative array by key in descending order.</li>
+</ul>
+
+
+    `;
+}
+
+function renderSuperglobals(content){
+    content.innerHTML = 
+    `
+<h1>PHP Superglobals</h1>
+
+<h3>What Are Superglobals?</h3>
+<p>
+Superglobals are built-in PHP variables that are available throughout a PHP script.<br>
+They provide access to information from different parts of a web application.
+</p>
+
+<h3>Common Superglobals</h3>
+<ul>
+    <li>$_GET</li>
+    <li>$_POST</li>
+    <li>$_REQUEST</li>
+    <li>$_SERVER</li>
+    <li>$_SESSION</li>
+    <li>$_COOKIE</li>
+    <li>$_FILES</li>
+    <li>$_ENV</li>
+    <li>$GLOBALS</li>
+</ul>
+
+<h3>Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <?php
+                    $name = "SchoolX";
+                    
+                    function showName() {
+                        global $name;
+                        echo $name;
+                    }
+                    
+                    showName();
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+    `;
+}
+
+function renderRegularExpressions(content){
+    content.innerHTML = 
+    `
+<h1>PHP Regular Expressions</h1>
+
+<h3>What Are Regular Expressions?</h3>
+<p>
+Regular expressions are patterns used to search, match, and replace text.<br>
+They are useful for checking whether text follows a specific format.
+</p>
+
+<h3>Common PHP Regex Functions</h3>
+<ul>
+    <li>preg_match()</li>
+    <li>preg_match_all()</li>
+    <li>preg_replace()</li>
+    
+</ul>
+
+<h3>Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <?php
+                    $text = "Welcome to SchoolX";
+                    
+                    if (preg_match("/SchoolX/", $text)) {
+                        echo "Text found!";
+                    }
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+    `;
+}
+
+function renderForms(content){
+    content.innerHTML = 
+    `
+<h1>PHP Forms</h1>
+
+<h3>What Are PHP Forms?</h3>
+<p>
+HTML forms allow users to enter information and submit it to a server.<br>
+PHP can receive and process the submitted information.
+</p>
+
+<h3>GET Method</h3>
+<p>
+The GET method sends form information through the URL. It is suitable for non-sensitive information and search requests.
+</p>
+
+<h3>POST Method</h3>
+<p>
+The POST method sends form information in the HTTP request body. It is commonly used for registration and login forms.
+</p>
+
+<h3>Example</h3>
+        
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="phpcode" rows="10" cols="50">
+                    <form method="post" action="">
+                    Name:
+                    <input type="text" name="username">
+                    
+                    <input type="submit" value="Submit">
+                    </form>
+                    
+                    <?php
+                    if ($_SERVER["REQUEST_METHOD"] == "POST") {
+                        $name = htmlspecialchars($_POST["username"]);
+                        echo "Welcome " . $name;
+                    }
+                    ?>
+            </textarea>
+            <br>
+            <button type="submit" name="runPhp">Run PHP</button>
+        </form>
+
+    `;
+}
+
 document.querySelectorAll('.linkd').forEach(link => {
   link.addEventListener('click', e => {
     e.preventDefault();
