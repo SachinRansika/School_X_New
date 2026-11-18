@@ -87,6 +87,16 @@
 
         <a href="#" id="textLink">CSS Text</a>
 
+        <a href="#" id="fontsLink">CSS Fonts</a>
+
+        <a href="#" id="iconsLink">CSS Icons</a>
+
+        <a href="#" id="linksLink">CSS Links</a>
+
+        <a href="#" id="listsLink">CSS Lists</a>
+
+        <a href="#" id="tablesLink">CSS Tables</a>
+
     </div>
 
 

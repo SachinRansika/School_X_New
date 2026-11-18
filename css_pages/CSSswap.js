@@ -1903,9 +1903,486 @@ h2 {
 
         <div class="tutorial-navigation">
             <button onclick="renderOutline()">❮ Previous</button>
+            <button onclick="renderFonts()">Next ❯</button>
         </div>
     `;
 }
+
+function renderFonts() {
+    content.innerHTML = `
+        <h1>CSS Fonts</h1>
+
+        <p>CSS font properties are used to control the appearance of text. You can change the font family, size, style, weight, and other font settings.</p>
+
+        <h2>CSS Font Family</h2>
+        <p>The font-family property specifies the font used for text. You can choose different font families such as Arial, Verdana, and Times New Roman.</p>
+
+        ${createCssExample(
+            "Example 1: Font Family",
+            "This example uses different font families for text elements.",
+            `h1 {
+    font-family: Arial, sans-serif;
+}
+
+p {
+    font-family: "Times New Roman", serif;
+}
+
+h2 {
+    font-family: Verdana, sans-serif;
+}`
+        )}
+
+        <h2>CSS Font Size</h2>
+        <p>The font-size property sets the size of the text. You can use units such as px, em, and rem.</p>
+
+        ${createCssExample(
+            "Example 2: Font Size",
+            "This example demonstrates different font sizes.",
+            `h1 {
+    font-size: 40px;
+}
+
+p {
+    font-size: 18px;
+}
+
+h2 {
+    font-size: 2em;
+}`
+        )}
+
+        <h2>CSS Font Style</h2>
+        <p>The font-style property is mainly used to make text normal, italic, or oblique.</p>
+
+        ${createCssExample(
+            "Example 3: Font Style",
+            "This example demonstrates different font styles.",
+            `h1 {
+    font-style: normal;
+}
+
+p {
+    font-style: italic;
+}
+
+h2 {
+    font-style: oblique;
+}`
+        )}
+
+        <h2>CSS Font Weight</h2>
+        <p>The font-weight property specifies how thick or bold the text should appear.</p>
+
+        ${createCssExample(
+            "Example 4: Font Weight",
+            "This example demonstrates different font weights.",
+            `h1 {
+    font-weight: bold;
+}
+
+p {
+    font-weight: normal;
+}
+
+h2 {
+    font-weight: 900;
+}`
+        )}
+
+        <h2>CSS Font Shorthand</h2>
+        <p>The font shorthand property allows you to set multiple font properties in a single declaration.</p>
+
+        ${createCssExample(
+            "Example 5: Font Shorthand",
+            "This example uses the font shorthand property to set font style, weight, size, and family.",
+            `p {
+    font: italic bold 20px Arial, sans-serif;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderText()">❮ Previous</button>
+            <button onclick="renderIcons()">Next ❯</button>
+        </div>
+    `;
+}
+
+function renderIcons() {
+    content.innerHTML = `
+        <h1>CSS Icons</h1>
+
+        <p>CSS icons are small graphical symbols used to improve the appearance and usability of a webpage. Icons can represent actions, objects, and information.</p>
+
+        <h2>Using Unicode Symbols as Icons</h2>
+        <p>You can use Unicode characters to display simple icons without installing an additional library.</p>
+
+        ${createCssExample(
+            "Example 1: Unicode Icons",
+            "This example displays symbols using CSS.",
+            `h1::before {
+    content: "★ ";
+    color: orange;
+}
+
+p::before {
+    content: "✓ ";
+    color: green;
+}`
+        )}
+
+        <h2>CSS Icon Color</h2>
+        <p>You can use the color property to change the color of icons.</p>
+
+        ${createCssExample(
+            "Example 2: Icon Colors",
+            "This example changes the colors of icon symbols.",
+            `h1::before {
+    content: "♥ ";
+    color: red;
+}
+
+p::before {
+    content: "★ ";
+    color: blue;
+}`
+        )}
+
+        <h2>CSS Icon Size</h2>
+        <p>The font-size property controls the size of text-based icons.</p>
+
+        ${createCssExample(
+            "Example 3: Icon Size",
+            "This example displays icons in different sizes.",
+            `h1::before {
+    content: "★ ";
+    font-size: 40px;
+}
+
+p::before {
+    content: "✓ ";
+    font-size: 25px;
+}`
+        )}
+
+        <h2>Using Icon Libraries</h2>
+        <p>Icon libraries such as Font Awesome, Bootstrap Icons, and Google Material Icons provide ready-made icons for websites. They require the appropriate library to be included in the HTML page.</p>
+
+        ${createCssExample(
+            "Example 4: Styling Library Icons",
+            "This CSS styles icon elements when an icon library and matching HTML elements are available.",
+            `i {
+    color: blue;
+    font-size: 30px;
+}
+
+.icon {
+    color: green;
+    font-size: 35px;
+}`
+        )}
+
+        <h2>CSS Icon Hover Effect</h2>
+        <p>You can use the hover selector to change an icon's appearance when a user moves the mouse over it.</p>
+
+        ${createCssExample(
+            "Example 5: Icon Hover Effect",
+            "This example changes the icon color when the mouse moves over the heading.",
+            `h1::before {
+    content: "★ ";
+    color: orange;
+    transition: color 0.3s;
+}
+
+h1:hover::before {
+    color: red;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderFonts()">❮ Previous</button>
+            <button onclick="renderLinks()">Next ❯</button>
+        </div>
+    `;
+}
+
+function renderLinks() {
+    content.innerHTML = `
+        <h1>CSS Links</h1>
+
+        <p>CSS links allow you to style hyperlinks on a webpage. You can change their colors, remove underlines, and create different effects when users interact with them.</p>
+
+        <h2>CSS Link Colors</h2>
+        <p>The color property changes the color of hyperlinks.</p>
+
+        ${createCssExample(
+            "Example 1: Link Colors",
+            "This example sets different colors for hyperlinks.",
+            `a {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}`
+        )}
+
+        <h2>CSS Link Text Decoration</h2>
+        <p>The text-decoration property controls decorative lines on links. You can remove the default underline.</p>
+
+        ${createCssExample(
+            "Example 2: Removing Underlines",
+            "This example removes the underline from hyperlinks.",
+            `a {
+    text-decoration: none;
+}`
+        )}
+
+        <h2>CSS Link Background Color</h2>
+        <p>You can use the background-color property to add a background color to hyperlinks.</p>
+
+        ${createCssExample(
+            "Example 3: Link Background",
+            "This example adds a background color and padding to hyperlinks.",
+            `a {
+    background-color: lightblue;
+    padding: 10px;
+    text-decoration: none;
+}`
+        )}
+
+        <h2>CSS Link States</h2>
+        <p>Links have four common states:</p>
+
+        <ul>
+            <li><b>a:link</b> - A normal, unvisited link.</li>
+            <li><b>a:visited</b> - A link the user has visited.</li>
+            <li><b>a:hover</b> - A link when the mouse moves over it.</li>
+            <li><b>a:active</b> - A link while it is being clicked.</li>
+        </ul>
+
+        ${createCssExample(
+            "Example 4: Link States",
+            "This example demonstrates the four common link states.",
+            `a:link {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+a:active {
+    color: green;
+}`
+        )}
+
+        <h2>CSS Link as a Button</h2>
+        <p>You can style a hyperlink to look like a button by adding background colors, padding, and other properties.</p>
+
+        ${createCssExample(
+            "Example 5: Link Button",
+            "This example creates a button-like appearance for a hyperlink.",
+            `a {
+    display: inline-block;
+    background-color: green;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: darkgreen;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderIcons()">❮ Previous</button>
+            <button onclick="renderLists()">Next ❯</button>
+        </div>
+    `;
+}
+
+function renderLists() {
+    content.innerHTML = `
+        <h1>CSS Lists</h1>
+
+        <p>CSS list properties allow you to control the appearance of ordered and unordered lists. You can change list markers, positions, and styles.</p>
+
+        <h2>CSS List Style Type</h2>
+        <p>The list-style-type property specifies the type of marker used for list items.</p>
+
+        ${createCssExample(
+            "Example 1: List Style Type",
+            "This example demonstrates different list marker styles.",
+            `ul {
+    list-style-type: square;
+}
+
+ol {
+    list-style-type: upper-roman;
+}
+
+ul.circle-list {
+    list-style-type: circle;
+}`
+        )}
+
+        <h2>CSS List Style Position</h2>
+        <p>The list-style-position property specifies whether list markers appear inside or outside the content flow.</p>
+
+        ${createCssExample(
+            "Example 2: List Style Position",
+            "This example demonstrates inside and outside list marker positions.",
+            `ul {
+    list-style-position: inside;
+}
+
+ol {
+    list-style-position: outside;
+}`
+        )}
+
+        <h2>CSS List Style Image</h2>
+        <p>The list-style-image property allows you to use an image as a list marker.</p>
+
+        ${createCssExample(
+            "Example 3: List Style Image",
+            "This example uses an image as the list marker.",
+            `ul {
+    list-style-image: url("https://www.w3schools.com/css/sqpurple.gif");
+}`
+        )}
+
+        <h2>CSS Remove List Markers</h2>
+        <p>You can remove the default list markers by setting list-style-type to none.</p>
+
+        ${createCssExample(
+            "Example 4: Remove List Markers",
+            "This example removes the markers from an unordered list.",
+            `ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}`
+        )}
+
+        <h2>CSS List Shorthand</h2>
+        <p>The list-style shorthand property allows you to set the list marker type, position, and image in one declaration.</p>
+
+        ${createCssExample(
+            "Example 5: List Style Shorthand",
+            "This example uses the list-style shorthand property.",
+            `ul {
+    list-style: square inside;
+}
+
+ol {
+    list-style: upper-roman outside;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderLinks()">❮ Previous</button>
+            <button onclick="renderTables()">Next ❯</button>
+        </div>
+    `;
+}
+
+function renderTables() {
+    content.innerHTML = `
+        <h1>CSS Tables</h1>
+
+        <p>CSS table properties allow you to control the appearance of HTML tables. You can change borders, spacing, alignment, and background colors.</p>
+
+        <h2>CSS Table Borders</h2>
+        <p>The border property is used to add borders around table elements.</p>
+
+        ${createCssExample(
+            "Example 1: Table Borders",
+            "This example adds borders to a table and its cells.",
+            `table, th, td {
+    border: 1px solid black;
+}`
+        )}
+
+        <h2>CSS Border Collapse</h2>
+        <p>The border-collapse property specifies whether table borders should be separated or combined into a single border.</p>
+
+        ${createCssExample(
+            "Example 2: Border Collapse",
+            "This example combines adjacent table borders.",
+            `table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}`
+        )}
+
+        <h2>CSS Table Width and Height</h2>
+        <p>You can use the width and height properties to control the size of a table and its cells.</p>
+
+        ${createCssExample(
+            "Example 3: Table Width and Height",
+            "This example sets the table width and cell height.",
+            `table {
+    width: 100%;
+}
+
+th, td {
+    height: 50px;
+    padding: 10px;
+}`
+        )}
+
+        <h2>CSS Table Alignment</h2>
+        <p>The text-align property controls horizontal text alignment, while vertical-align controls vertical alignment inside table cells.</p>
+
+        ${createCssExample(
+            "Example 4: Table Alignment",
+            "This example aligns text horizontally and vertically.",
+            `th {
+    text-align: center;
+}
+
+td {
+    text-align: left;
+    vertical-align: middle;
+}`
+        )}
+
+        <h2>CSS Table Hover and Striped Rows</h2>
+        <p>You can use pseudo-classes such as nth-child() and hover to create striped table rows and highlight rows when users move the mouse over them.</p>
+
+        ${createCssExample(
+            "Example 5: Table Hover and Striped Rows",
+            "This example adds alternate row colors and a hover effect.",
+            `tr:nth-child(even) {
+    background-color: lightgray;
+}
+
+tr:hover {
+    background-color: lightblue;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderLists()">❮ Previous</button>
+            <button onclick="renderDisplay()">Next ❯</button>
+        </div>
+    `;
+}
+
+
 
 
 // Escape CSS code before displaying it inside a textarea
@@ -2031,6 +2508,31 @@ document.getElementById("outlineLink").addEventListener("click", function(event)
 document.getElementById("textLink").addEventListener("click", function(event) {
     event.preventDefault();
     renderText();
+});
+
+document.getElementById("fontsLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderFonts();
+});
+
+document.getElementById("iconsLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderIcons();
+});
+
+document.getElementById("linksLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderLinks();
+});
+
+document.getElementById("listsLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderLists();
+});
+
+document.getElementById("tablesLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderTables();
 });
 
 // LOAD HOME PAGE INITIALLY
