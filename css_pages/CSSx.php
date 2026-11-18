@@ -83,6 +83,10 @@
 
         <a href="#" id="boxModelLink">CSS Box Model</a>
 
+        <a href="#" id="outlineLink">CSS Outline</a>
+
+        <a href="#" id="textLink">CSS Text</a>
+
     </div>
 
 

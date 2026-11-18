@@ -1701,6 +1701,208 @@ function renderBoxModel() {
 
         <div class="tutorial-navigation">
             <button onclick="renderHeightWidth()">❮ Previous</button>
+            <button onclick="renderOutline()">Next ❯</button>
+        </div>
+    `;
+}
+
+function renderOutline() {
+    content.innerHTML = `
+        <h1>CSS Outline</h1>
+
+        <p>An outline is a line drawn outside an element's border. It is used to make elements stand out on a webpage.</p>
+
+        <h2>CSS Outline Style</h2>
+        <p>The outline-style property specifies the style of an outline.</p>
+
+        ${createCssExample(
+            "Example 1: Outline Styles",
+            "This example demonstrates different outline styles.",
+            `h1 {
+    outline-style: solid;
+}
+
+p {
+    outline-style: dashed;
+}
+
+h2 {
+    outline-style: dotted;
+}`
+        )}
+
+        <h2>CSS Outline Width</h2>
+        <p>The outline-width property specifies the thickness of the outline.</p>
+
+        ${createCssExample(
+            "Example 2: Outline Width",
+            "This example sets different outline widths.",
+            `h1 {
+    outline-style: solid;
+    outline-width: 5px;
+}
+
+p {
+    outline-style: solid;
+    outline-width: 2px;
+}`
+        )}
+
+        <h2>CSS Outline Color</h2>
+        <p>The outline-color property is used to set the color of an outline.</p>
+
+        ${createCssExample(
+            "Example 3: Outline Color",
+            "This example applies different colors to outlines.",
+            `h1 {
+    outline-style: solid;
+    outline-color: red;
+}
+
+p {
+    outline-style: solid;
+    outline-color: blue;
+}`
+        )}
+
+        <h2>CSS Outline Shorthand</h2>
+        <p>The outline shorthand property allows you to set the outline width, style, and color in one declaration.</p>
+
+        ${createCssExample(
+            "Example 4: Outline Shorthand",
+            "This example uses the outline shorthand property.",
+            `h1 {
+    outline: 3px solid red;
+}
+
+p {
+    outline: 2px dashed blue;
+}`
+        )}
+
+        <h2>CSS Outline Offset</h2>
+        <p>The outline-offset property adds space between the outline and the element's border.</p>
+
+        ${createCssExample(
+            "Example 5: Outline Offset",
+            "This example creates space between the border and the outline.",
+            `h1 {
+    border: 2px solid black;
+    outline: 3px solid red;
+    outline-offset: 10px;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderBoxModel()">❮ Previous</button>
+            <button onclick="renderText()">Next ❯</button>
+        </div>
+    `;
+}
+
+function renderText() {
+    content.innerHTML = `
+        <h1>CSS Text</h1>
+
+        <p>CSS provides several properties to control the appearance of text on a webpage. You can change text color, alignment, decoration, transformation, spacing, and more.</p>
+
+        <h2>CSS Text Color</h2>
+        <p>The color property is used to set the color of text.</p>
+
+        ${createCssExample(
+            "Example 1: Text Color",
+            "This example changes the colors of different text elements.",
+            `h1 {
+    color: blue;
+}
+
+p {
+    color: red;
+}
+
+h2 {
+    color: green;
+}`
+        )}
+
+        <h2>CSS Text Alignment</h2>
+        <p>The text-align property is used to set the horizontal alignment of text. Common values include left, right, center, and justify.</p>
+
+        ${createCssExample(
+            "Example 2: Text Alignment",
+            "This example demonstrates different text alignment values.",
+            `h1 {
+    text-align: center;
+}
+
+p {
+    text-align: justify;
+}
+
+h2 {
+    text-align: right;
+}`
+        )}
+
+        <h2>CSS Text Decoration</h2>
+        <p>The text-decoration property is used to add or remove decorative lines from text, such as underlines and overlines.</p>
+
+        ${createCssExample(
+            "Example 3: Text Decoration",
+            "This example demonstrates different text decorations.",
+            `h1 {
+    text-decoration: underline;
+}
+
+p {
+    text-decoration: overline;
+}
+
+h2 {
+    text-decoration: line-through;
+}`
+        )}
+
+        <h2>CSS Text Transformation</h2>
+        <p>The text-transform property controls the capitalization of text. It can convert text to uppercase, lowercase, or capitalize each word.</p>
+
+        ${createCssExample(
+            "Example 4: Text Transformation",
+            "This example demonstrates different text transformations.",
+            `h1 {
+    text-transform: uppercase;
+}
+
+p {
+    text-transform: lowercase;
+}
+
+h2 {
+    text-transform: capitalize;
+}`
+        )}
+
+        <h2>CSS Text Spacing</h2>
+        <p>CSS provides properties such as letter-spacing, word-spacing, and line-height to control the spacing between letters, words, and lines.</p>
+
+        ${createCssExample(
+            "Example 5: Text Spacing",
+            "This example demonstrates different text spacing properties.",
+            `h1 {
+    letter-spacing: 5px;
+}
+
+p {
+    word-spacing: 10px;
+}
+
+h2 {
+    line-height: 2;
+}`
+        )}
+
+        <div class="tutorial-navigation">
+            <button onclick="renderOutline()">❮ Previous</button>
         </div>
     `;
 }
@@ -1819,6 +2021,16 @@ document.getElementById("heightWidthLink").addEventListener("click", function(ev
 document.getElementById("boxModelLink").addEventListener("click", function(event) {
     event.preventDefault();
     renderBoxModel();
+});
+
+document.getElementById("outlineLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderOutline();
+});
+
+document.getElementById("textLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderText();
 });
 
 // LOAD HOME PAGE INITIALLY
