@@ -99,75 +99,466 @@ function renderHome(content) {
 }
 
 
-function renderIntro(content){
+function renderIntro(content) {
     content.innerHTML = 
     `
-    <h1>Introduction to HTML</h1><br>
-    
-    <p>HTML stands for HyperText Markup Language. It is the standard language used to create and structure content on websites.</p><br>
-    
-    <p>Every website you visit uses HTML to define its basic structure. HTML tells the browser what each part of a webpage is, such as headings, paragraphs, images, links, lists, tables, and forms.</p><br>
-    
-    <h3>Why Learn HTML?</h3>
-    
-    <p>HTML is the first step in learning web development. It is simple to learn and provides the foundation for creating websites.</p>
-    
-    <p>By learning HTML, you will be able to:</p>
-    
-    <ul>
-        <li>Create your own webpages</li>
-        <li>Add text, images, and links</li>
-        <li>Create lists and tables</li>
-        <li>Build forms</li>
-        <li>Structure webpage content</li>
-        <li>Understand how websites are built</li>
-    </ul><br>
-    
-    <h4>HTML creates the structure of a webpage.</h4>
-    
-    <h4>Your First HTML Page</h4>
-    
-    <p>Let's start with the basic structure of an HTML document and learn how each part works step by step.</p>
+        <h1>Introduction to HTML</h1>
+
+            <p>HTML stands for HyperText Markup Language. It is the standard markup language used to create and structure webpages.</p>
+
+            <p>HTML tells the web browser how to organize and display content such as headings, paragraphs, images, links, tables and forms.</p>
+
+            <hr>
+
+            <h3>1. What Is HTML?</h3>
+
+            <p>HTML is a markup language, not a programming language. It uses predefined elements and tags to describe the structure of a webpage.</p>
+
+            <p>A browser reads HTML documents and converts their elements into the visual webpage that users see.</p>
+
+            <strong>Important:</strong>
+            HTML does not perform programming logic like calculations, loops or conditions by itself. JavaScript is used for those tasks.
+
+            <hr>
+
+            <h3>2. Meaning of HyperText Markup Language</h3>
+
+            <h4>HyperText</h4>
+            <p>HyperText refers to text that contains links to other pages or resources. These links allow users to navigate between webpages.</p>
+
+            <h4>Markup</h4>
+            <p>Markup means using tags to identify and organize different parts of a document.</p>
+
+            <h4>Language</h4>
+            <p>HTML provides a standard set of elements and rules that browsers understand.</p>
+
+            <hr>
+
+            <h3>3. Basic HTML Example</h3>
+
+            <p>Here is a simple HTML document:</p>
+
+            <pre>
+                &lt;!DOCTYPE html&gt;
+                &lt;html&gt;
+                    &lt;head&gt;
+                        &lt;title&gt;My First Webpage&lt;/title&gt;
+                    &lt;/head&gt;
+                    &lt;body&gt;
+                        &lt;h1&gt;Hello World!&lt;/h1&gt;
+                        &lt;p&gt;This is my first webpage.&lt;/p&gt;
+                    &lt;/body&gt;
+                &lt;/html&gt;
+            </pre>
+
+            <h4>Output:</h4>
+
+            <h1>Hello World!</h1>
+            <p>This is my first webpage.</p>
+
+            <p>Explanation of the elements:</p>
+
+            <table border="1">
+                <tr>
+                    <th>Element</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td>&lt;!DOCTYPE html&gt;</td>
+                    <td>Declares the document as HTML5.</td>
+                </tr>
+                <tr>
+                    <td>&lt;html&gt;</td>
+                    <td>Root element of the HTML document.</td>
+                </tr>
+                <tr>
+                    <td>&lt;head&gt;</td>
+                    <td>Contains document information and resources.</td>
+                </tr>
+                <tr>
+                    <td>&lt;title&gt;</td>
+                    <td>Defines the browser tab title.</td>
+                </tr>
+                <tr>
+                    <td>&lt;body&gt;</td>
+                    <td>Contains visible webpage content.</td>
+                </tr>
+                <tr>
+                    <td>&lt;h1&gt;</td>
+                    <td>Defines a main heading.</td>
+                </tr>
+                <tr>
+                    <td>&lt;p&gt;</td>
+                    <td>Defines a paragraph.</td>
+                </tr>
+            </table>
+
+            <hr>
+
+            <h3>4. What Are HTML Tags?</h3>
+
+            <p>HTML tags are keywords written inside angle brackets. They tell the browser what type of content an element represents.</p>
+
+            <p>Most HTML elements have an opening tag and a closing tag.</p>
+
+            <pre>
+                &lt;p&gt;This is a paragraph.&lt;/p&gt;
+            </pre>
+
+            <ul>
+                <li><code>&lt;p&gt;</code> is the opening tag.</li>
+                <li><code>This is a paragraph.</code> is the content.</li>
+                <li><code>&lt;/p&gt;</code> is the closing tag.</li>
+            </ul>
+
+            <hr>
+
+            <h3>5. What Are HTML Elements?</h3>
+
+            <p>An HTML element usually consists of an opening tag, content and a closing tag.</p>
+
+            <pre>&lt;h2&gt;About HTML&lt;/h2&gt;</pre>
+
+            <p>However, some HTML elements are empty elements and do not require closing tags.</p>
+
+            <pre>
+                &lt;br&gt;
+                &lt;hr&gt;
+                &lt;img src="photo.jpg" alt="A photo"&gt;
+            </pre>
+
+            <hr>
+
+            <h3>6. HTML Is Not Case-Sensitive</h3>
+
+            <p>HTML tag names are not case-sensitive. This means browsers recognize uppercase and lowercase tag names.</p>
+
+            <pre>
+                &lt;P&gt;Hello World&lt;/P&gt;
+
+                &lt;p&gt;Hello World&lt;/p&gt;
+            </pre>
+
+            <p>Both examples are interpreted as paragraph elements. However, lowercase tags are the recommended convention.</p>
+
+            <hr>
+
+            <h3>7. What Is an HTML File?</h3>
+
+            <p>An HTML document is saved using the .html or .htm file extension.</p>
+
+            <pre>
+                index.html
+                about.html
+                contact.html
+            </pre>
+
+            <p>The browser opens these files and displays their webpage content.</p>
+
+            <hr>
+
+            <h3>8. Advantages of HTML</h3>
+
+            <ul>
+                <li>Easy to learn and understand.</li>
+                <li>Free and supported by all modern browsers.</li>
+                <li>Provides a standard structure for webpages.</li>
+                <li>Works with CSS and JavaScript.</li>
+                <li>Supports images, audio, video and hyperlinks.</li>
+            </ul>
+
+            <h3>9. HTML Limitations</h3>
+
+            <ul>
+                <li>HTML alone cannot create advanced interactive applications.</li>
+                <li>It does not control the complete visual design.</li>
+                <li>It cannot independently store or process database information.</li>
+            </ul>
+
+            <hr>
+
+            <h3>10. Try It Yourself</h3>
+
+            <p>Create a simple webpage with a heading, paragraph and a link.</p>
+
+            <form action="../output.php" method="post" target="_blank">
+                <textarea name="mcg" id="mcg" rows="13" cols="50">
+                    <!DOCTYPE html>
+                    <html>
+                        <head>
+                            <title>My First Webpage</title>
+                        </head>
+                        <body>
+                            <h1>Welcome to HTML</h1>
+
+                            <p>HTML is used to create webpages.</p>
+
+                            <a href="https://www.w3schools.com">
+                                Learn More
+                            </a>
+                        </body>
+                    </html>
+                </textarea>
+                <br>
+                <button type="submit" name="runHtml">Run</button>
+            </form>
+
+            <hr>
+
+            <h3>11. Practice Questions</h3>
+
+            <ol>
+                <li>What does HTML stand for?</li>
+                <li>Why is HTML called a markup language?</li>
+                <li>Is HTML a programming language? Explain.</li>
+                <li>What is the purpose of an HTML tag?</li>
+                <li>What is the difference between an HTML tag and an element?</li>
+                <li>What is the purpose of the body element?</li>
+                <li>What is the file extension of an HTML document?</li>
+                <li>Name three technologies used in frontend development.</li>
+            </ol>
+
+            <strong>Remember:</strong>
+            HTML provides the structure of a webpage using predefined tags and elements.
+            <br><br><br>
 
     `;
 }
 
 
-function renderDocument(content){
+function renderDocument(content) {
     content.innerHTML = 
     `
-    <h1>HTML Document Structure</h1><br>
-    
-    <p>Every HTML webpage follows a basic structure. This structure helps the browser understand and display the webpage correctly.</p><br>
+        <h1>HTML Document Structure</h1>
 
-    <form action="../output.php" method="post" target="_blank">
-        <textarea name="mcg" id="mcg" rows="10" cols="50">
-            <!DOCTYPE html>
-                <html>
-                    <head>
-                    <title>SchoolX</title>
-                    </head>
-                    <body>
-                        <h1>Hello World</h1>
-                        <p>Welcome to my webpage.</p>
-                    </body>
-                </html>
-        </textarea>
-        <br>
-        <button type="submit" name="runHtml">Run</button>
-    </form><br>
+            <p>Every HTML webpage follows a basic document structure. This structure helps browsers understand how the webpage should be organized and displayed.</p>
 
-    <h3>Understanding the Structure</h3>
-    
-    <ul>
-        <li>&lt;!DOCTYPE html&gt; tells the browser that the document uses HTML5.</li>
-        <li>&lt;html&gt; is the root element of the webpage.</li>
-        <li>&lt;head&gt; contains information about the webpage.</li>
-        <li>&lt;title&gt; defines the title shown in the browser tab.</li>
-        <li>&lt;body&gt; contains the visible content of the webpage.</li>
-    </ul>
+            <hr>
 
-    <p>The &lt;body&gt; is where you will add headings, paragraphs, images, links, and other webpage content.</p>
+            <h3>1. Basic Structure of an HTML Document</h3>
+
+            <p>A standard HTML5 document contains a DOCTYPE declaration, an HTML root element, a head section and a body section.</p>
+
+            <pre>
+                &lt;!DOCTYPE html&gt;
+                &lt;html lang="en"&gt;
+
+                    &lt;head&gt;
+                        &lt;meta charset="UTF-8"&gt;
+                        &lt;meta name="viewport"
+                        content="width=device-width, initial-scale=1.0"&gt;
+                        &lt;title&gt;My Webpage&lt;/title&gt;
+                    &lt;/head&gt;
+
+                    &lt;body&gt;
+                        &lt;h1&gt;Welcome to My Website&lt;/h1&gt;
+                        &lt;p&gt;This is my first webpage.&lt;/p&gt;
+                    &lt;/body&gt;
+
+                &lt;/html&gt;
+            </pre>
+
+            <hr>
+
+            <h3>2. Understanding Each Part</h3>
+
+            <h4>DOCTYPE Declaration</h4>
+
+            <pre>&lt;!DOCTYPE html&gt;</pre>
+
+            <p>The DOCTYPE declaration tells the browser that the document uses HTML5.</p>
+
+            <ul>
+                <li>It is written at the beginning of the document.</li>
+                <li>It is not an HTML element.</li>
+                <li>It helps the browser render the document in standards mode.</li>
+            </ul>
+
+            <h4>HTML Root Element</h4>
+
+            <pre>
+                &lt;html lang="en"&gt;
+                    ...
+                &lt;/html&gt;
+            </pre>
+
+            <p>The HTML element is the root element of the entire document. All other HTML elements are placed inside it.</p>
+
+            <p>The lang attribute specifies the primary language of the webpage. Here, "en" represents English.</p>
+
+            <h4>Head Section</h4>
+
+            <pre>
+                &lt;head&gt;
+                    &lt;title&gt;My Webpage&lt;/title&gt;
+                &lt;/head&gt;
+            </pre>
+
+            <p>The head element contains metadata and resources about the webpage. Most of its content is not displayed directly inside the webpage.</p>
+
+            <p>It commonly contains:</p>
+
+            <ul>
+                <li>Page title.</li>
+                <li>Character encoding information.</li>
+                <li>Viewport settings.</li>
+                <li>CSS stylesheet links.</li>
+                <li>Metadata for search engines.</li>
+            </ul>
+
+            <h4>Body Section</h4>
+
+            <pre>
+                &lt;body&gt;
+                    &lt;h1&gt;Welcome&lt;/h1&gt;
+                    &lt;p&gt;This is a webpage.&lt;/p&gt;
+                &lt;/body&gt;
+            </pre>
+
+            <p>The body element contains the visible content of a webpage, including headings, paragraphs, images, links, tables and forms.</p>
+
+            <hr>
+
+            <h3>3. Important Elements Inside the Head</h3>
+
+            <h4>Character Encoding</h4>
+
+            <pre>
+                &lt;meta charset="UTF-8"&gt;
+            </pre>
+
+            <p>This specifies the character encoding used by the document. UTF-8 supports many characters from different languages and symbols.</p>
+
+            <h4>Viewport Meta Tag</h4>
+
+            <pre>
+                &lt;meta name="viewport"
+                    content="width=device-width, initial-scale=1.0"&gt;
+            </pre>
+
+            <p>This helps webpages display correctly on different screen sizes, especially mobile devices.</p>
+
+            <h4>Title Element</h4>
+
+            <pre>&lt;title&gt;My First Website&lt;/title&gt;</pre>
+
+            <p>The title element defines the title displayed in the browser tab.</p>
+
+            <hr>
+
+            <h3>4. Difference Between Head and Body</h3>
+
+            <table border="1">
+                <tr>
+                    <th>Head</th>
+                    <th>Body</th>
+                </tr>
+                <tr>
+                    <td>Contains metadata and resource references.</td>
+                    <td>Contains webpage content.</td>
+                </tr>
+                <tr>
+                    <td>Usually not displayed as page content.</td>
+                    <td>Displayed in the browser window.</td>
+                </tr>
+                <tr>
+                    <td>Contains title and meta elements.</td>
+                    <td>Contains headings, paragraphs and images.</td>
+                </tr>
+            </table>
+
+            <hr>
+
+            <h3>5. Nested HTML Elements</h3>
+
+            <p>HTML elements can be placed inside other elements. This is called nesting.</p>
+
+            <pre>
+                &lt;div&gt;
+                    &lt;h2&gt;About Us&lt;/h2&gt;
+                    &lt;p&gt;We are learning HTML.&lt;/p&gt;
+                &lt;/div&gt;
+            </pre>
+
+            <p>In this example, the heading and paragraph are nested inside the div element.</p>
+
+            <strong>Important:</strong>
+            Always close elements in the correct order when nesting HTML elements.
+
+            <hr>
+
+            <h3>6. HTML Indentation</h3>
+
+            <p>Indentation means adding spaces at the beginning of lines to make code easier to read.</p>
+
+            <h4>Without Proper Indentation</h4>
+
+            <pre>
+                &lt;html&gt;
+                    &lt;body&gt;
+                        &lt;h1&gt;Hello&lt;/h1&gt;
+                        &lt;p&gt;Welcome&lt;/p&gt;
+                    &lt;/body&gt;
+                &lt;/html&gt;
+            </pre>
+
+            <h4>With Proper Indentation</h4>
+
+            <pre>
+                &lt;html&gt;
+                    &lt;body&gt;
+                        &lt;h1&gt;Hello&lt;/h1&gt;
+                        &lt;p&gt;Welcome&lt;/p&gt;
+                    &lt;/body&gt;
+                &lt;/html&gt;
+            </pre>
+
+            <p>Both examples work the same way, but proper indentation makes the code easier to understand and maintain.</p>
+
+            <hr>
+
+            <h3>7. Common Mistakes</h3>
+
+            <ul>
+                <li>Forgetting the DOCTYPE declaration.</li>
+                <li>Forgetting to close HTML elements.</li>
+                <li>Placing visible webpage content inside the head element.</li>
+                <li>Using incorrect nesting of elements.</li>
+                <li>Forgetting important metadata such as character encoding.</li>
+            </ul>
+
+            <hr>
+
+            <h3>8. Try It Yourself</h3>
+
+            <p>Create a complete HTML document using the correct structure. Add a title, heading and paragraph.</p>
+
+            <form action="../output.php" method="post" target="_blank">
+                <textarea name="mcg" id="mcg" rows="16" cols="50">
+                    <!DOCTYPE html>
+                    <html lang="en">
+                        <head>
+                            <meta charset="UTF-8">
+                            <meta name="viewport"
+                            content="width=device-width, initial-scale=1.0">
+                            <title>My HTML Document</title>
+                        </head>
+                        <body>
+
+                            <h1>My First Website</h1>
+
+                            <p>I am learning HTML document structure.</p>
+
+                        </body>
+                    </html>
+                </textarea>
+
+                <br>
+
+                <button type="submit" name="runHtml">Run</button>
+            </form>
+
+            <br><br><br>
     `;
 }
 
