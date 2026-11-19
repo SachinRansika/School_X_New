@@ -671,7 +671,7 @@ p {
             </button>
 
             <button onclick="renderHowTo()">
-                CSS How To
+               Next ❯
             </button>
 
         </div>
@@ -2382,6 +2382,985 @@ tr:hover {
     `;
 }
 
+function renderDisplay() {
+    content.innerHTML = `
+        <h1>CSS Display</h1>
+
+        <p>
+            The CSS display property is used to specify how an HTML element
+            should be displayed on a webpage.
+        </p>
+
+        <h2>The display Property</h2>
+
+        <p>
+            Different display values change how elements occupy space and
+            interact with other elements.
+        </p>
+
+        <h2>1. Display: Block</h2>
+
+        <p>
+            Block elements start on a new line and take up the available width.
+        </p>
+
+        ${createCssExample(
+            "Block Display",
+            "The div elements are displayed as block elements.",
+            `div {
+    display: block;
+    background-color: lightblue;
+    padding: 10px;
+}`
+        )}
+
+        <h2>2. Display: Inline</h2>
+
+        <p>
+            Inline elements do not start on a new line. They only take up
+            the space required by their content.
+        </p>
+
+        ${createCssExample(
+            "Inline Display",
+            "The span elements are displayed inline.",
+            `span {
+    display: inline;
+    background-color: lightgreen;
+    padding: 5px;
+}`
+        )}
+
+        <h2>3. Display: Inline-Block</h2>
+
+        <p>
+            Inline-block elements stay on the same line while allowing
+            width and height to be set.
+        </p>
+
+        ${createCssExample(
+            "Inline-Block Display",
+            "Inline-block elements can have their own dimensions.",
+            `.box {
+    display: inline-block;
+    width: 120px;
+    height: 80px;
+    background-color: orange;
+    margin: 5px;
+}`
+        )}
+
+        <h2>4. Display: None</h2>
+
+        <p>
+            The display: none property completely hides an element.
+            It also removes the element from the page layout.
+        </p>
+
+        ${createCssExample(
+            "Hide an Element",
+            "The element will not be displayed.",
+            `.hidden {
+    display: none;
+}`
+        )}
+
+        <h2>5. Visibility: Hidden</h2>
+
+        <p>
+            The visibility: hidden property hides an element but keeps
+            its original space in the layout.
+        </p>
+
+        ${createCssExample(
+            "Hidden Visibility",
+            "The element becomes invisible but its space remains.",
+            `.hidden {
+    visibility: hidden;
+}`
+        )}
+
+        <h2>Difference Between display: none and visibility: hidden</h2>
+
+        <ul>
+            <li><b>display: none:</b> Hides the element and removes its space.</li>
+            <li><b>visibility: hidden:</b> Hides the element but keeps its space.</li>
+        </ul>
+
+        <div class="page-navigation">
+            <button onclick="renderTables()">Previous</button>
+            <button onclick="renderMaxWidth()">Next</button>
+        </div>
+    `;
+}
+
+function renderMaxWidth() {
+    content.innerHTML = `
+        <h1>CSS Max-Width</h1>
+
+        <p>
+            The CSS max-width property defines the maximum width of an element.
+            It prevents an element from becoming wider than a specified value.
+        </p>
+
+        <h2>1. Setting a Maximum Width</h2>
+
+        <p>
+            The element can become smaller when necessary, but it cannot
+            become wider than the maximum width.
+        </p>
+
+        ${createCssExample(
+            "Maximum Width",
+            "The container cannot become wider than 500 pixels.",
+            `.container {
+    max-width: 500px;
+    background-color: lightblue;
+    padding: 20px;
+}`
+        )}
+
+        <h2>2. Difference Between Width and Max-Width</h2>
+
+        <p>
+            The width property sets the element's width. The max-width property
+            sets its maximum allowed width.
+        </p>
+
+        ${createCssExample(
+            "Width and Max-Width",
+            "Compare a fixed width with a maximum width.",
+            `.fixed {
+    width: 500px;
+    background-color: lightcoral;
+}
+
+.responsive {
+    max-width: 500px;
+    background-color: lightgreen;
+}`
+        )}
+
+        <h2>3. Centering an Element</h2>
+
+        <p>
+            You can use margin: auto to horizontally center a block element
+            that has a specified width or maximum width.
+        </p>
+
+        ${createCssExample(
+            "Center an Element",
+            "The container is centered horizontally.",
+            `.container {
+    max-width: 600px;
+    margin: auto;
+    background-color: lightblue;
+    padding: 20px;
+}`
+        )}
+
+        <h2>4. Responsive Images</h2>
+
+        <p>
+            Setting max-width: 100% prevents an image from becoming wider
+            than its containing element.
+        </p>
+
+        ${createCssExample(
+            "Responsive Image",
+            "The image can shrink to fit its container.",
+            `img {
+    max-width: 100%;
+    height: auto;
+}`
+        )}
+
+        <h2>5. Using Box-Sizing</h2>
+
+        <p>
+            The box-sizing property helps control how the total width
+            of an element is calculated.
+        </p>
+
+        ${createCssExample(
+            "Max-Width with Box-Sizing",
+            "Using border-box includes padding and borders in the element's width.",
+            `.container {
+    max-width: 500px;
+    box-sizing: border-box;
+    padding: 20px;
+    border: 2px solid black;
+}`
+        )}
+
+        <h2>Why Use Max-Width?</h2>
+
+        <ul>
+            <li>It helps create responsive layouts.</li>
+            <li>It prevents elements from becoming too wide.</li>
+            <li>It improves webpage readability.</li>
+            <li>It is useful when designing layouts for different screen sizes.</li>
+        </ul>
+
+        <div class="page-navigation">
+            <button onclick="renderDisplay()">Previous</button>
+            <button onclick="renderPosition()">Next</button>
+        </div>
+    `;
+}
+
+function renderPosition() {
+    content.innerHTML = `
+        <h1>CSS Position</h1>
+
+        <p>
+            The CSS position property specifies how an element is positioned
+            on a webpage.
+        </p>
+
+        <h2>The position Property</h2>
+
+        <p>
+            There are five main position values:
+        </p>
+
+        <ul>
+            <li>static</li>
+            <li>relative</li>
+            <li>absolute</li>
+            <li>fixed</li>
+            <li>sticky</li>
+        </ul>
+
+        <h2>1. Static Position</h2>
+
+        <p>
+            Static is the default position value. Elements appear in their
+            normal document flow.
+        </p>
+
+        ${createCssExample(
+            "Static Position",
+            "The element stays in its normal position.",
+            `.box {
+    position: static;
+    background-color: lightblue;
+}`
+        )}
+
+        <h2>2. Relative Position</h2>
+
+        <p>
+            A relatively positioned element can be moved from its normal
+            position using top, right, bottom, or left.
+        </p>
+
+        ${createCssExample(
+            "Relative Position",
+            "The element moves 20 pixels down and 30 pixels to the right.",
+            `.box {
+    position: relative;
+    top: 20px;
+    left: 30px;
+    background-color: lightgreen;
+}`
+        )}
+
+        <h2>3. Absolute Position</h2>
+
+        <p>
+            An absolutely positioned element is positioned relative to its
+            nearest positioned ancestor. If there is no positioned ancestor,
+            it uses the initial containing block.
+        </p>
+
+        ${createCssExample(
+            "Absolute Position",
+            "The element is positioned using top and right values.",
+            `.box {
+    position: absolute;
+    top: 50px;
+    right: 30px;
+    background-color: orange;
+}`
+        )}
+
+        <h2>4. Fixed Position</h2>
+
+        <p>
+            A fixed element stays in the same position relative to the
+            browser viewport, even when the page is scrolled.
+        </p>
+
+        ${createCssExample(
+            "Fixed Position",
+            "The element stays at the top-right corner of the viewport.",
+            `.box {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background-color: lightcoral;
+    padding: 10px;
+}`
+        )}
+
+        <h2>5. Sticky Position</h2>
+
+        <p>
+            A sticky element behaves like a relatively positioned element
+            until it reaches a specified scrolling position. It then sticks
+            within its scrolling container.
+        </p>
+
+        ${createCssExample(
+            "Sticky Position",
+            "The element sticks to the top when the scrolling position reaches it.",
+            `.box {
+    position: sticky;
+    top: 0;
+    background-color: lightyellow;
+    padding: 10px;
+}`
+        )}
+
+        <h2>Positioning Properties</h2>
+
+        <p>
+            The top, right, bottom, and left properties are used to control
+            the position of positioned elements.
+        </p>
+
+        <div class="page-navigation">
+            <button onclick="renderMaxWidth()">Previous</button>
+            <button onclick="renderZIndex()">Next</button>
+        </div>
+    `;
+}
+
+function renderZIndex() {
+    content.innerHTML = `
+        <h1>CSS Z-Index</h1>
+
+        <p>
+            The CSS z-index property controls the stacking order of
+            positioned elements. It determines which element appears
+            in front of or behind another element.
+        </p>
+
+        <h2>1. Understanding Z-Index</h2>
+
+        <p>
+            An element with a higher z-index value generally appears
+            in front of an element with a lower value when they overlap.
+        </p>
+
+        ${createCssExample(
+            "Basic Z-Index",
+            "The blue box has a higher z-index value.",
+            `.box1 {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    width: 120px;
+    height: 100px;
+    background-color: red;
+    z-index: 1;
+}
+
+.box2 {
+    position: absolute;
+    left: 60px;
+    top: 50px;
+    width: 120px;
+    height: 100px;
+    background-color: blue;
+    z-index: 2;
+}`
+        )}
+
+        <h2>2. Positive Z-Index Values</h2>
+
+        <p>
+            Positive z-index values can bring an element in front
+            of other overlapping elements.
+        </p>
+
+        ${createCssExample(
+            "Positive Z-Index",
+            "The second element has a higher stacking priority.",
+            `.front {
+    position: relative;
+    z-index: 10;
+    background-color: lightgreen;
+}
+
+.back {
+    position: relative;
+    z-index: 1;
+    background-color: lightblue;
+}`
+        )}
+
+        <h2>3. Negative Z-Index Values</h2>
+
+        <p>
+            A negative z-index value can place an element behind
+            other elements in the same stacking context.
+        </p>
+
+        ${createCssExample(
+            "Negative Z-Index",
+            "The background element has a negative z-index.",
+            `.background {
+    position: relative;
+    z-index: -1;
+    background-color: lightcoral;
+}`
+        )}
+
+        <h2>4. Z-Index with Relative Position</h2>
+
+        <p>
+            The z-index property works on positioned elements,
+            such as elements with relative positioning.
+        </p>
+
+        ${createCssExample(
+            "Relative Position and Z-Index",
+            "The element is positioned relatively and given a z-index.",
+            `.box {
+    position: relative;
+    top: 20px;
+    z-index: 5;
+    background-color: orange;
+}`
+        )}
+
+        <h2>5. Auto Z-Index</h2>
+
+        <p>
+            The auto value gives an element the default stacking
+            behavior within its stacking context.
+        </p>
+
+        ${createCssExample(
+            "Auto Z-Index",
+            "The element uses the default stacking behavior.",
+            `.box {
+    position: relative;
+    z-index: auto;
+    background-color: lightblue;
+}`
+        )}
+
+        <h2>Important Notes</h2>
+        <ul>
+            <li>A higher z-index usually places an element in front.</li>
+            <li>Positioned elements can use z-index.</li>
+            <li>Stacking contexts can affect how z-index values interact.</li>
+        </ul>
+
+        <div class="page-navigation">
+            <button onclick="renderPosition()">Previous</button>
+            <button onclick="renderOverflow()">Next</button>
+        </div>
+    `;
+}
+
+function renderOverflow() {
+    content.innerHTML = `
+        <h1>CSS Overflow</h1>
+
+        <p>
+            The CSS overflow property controls what happens when
+            content is too large to fit inside an element's box.
+        </p>
+
+        <h2>1. Overflow: Visible</h2>
+
+        <p>
+            Visible is the default overflow value. Content can appear
+            outside the element's box.
+        </p>
+
+        ${createCssExample(
+            "Visible Overflow",
+            "The extra content can extend outside the container.",
+            `.container {
+    width: 200px;
+    height: 80px;
+    overflow: visible;
+    border: 2px solid black;
+}`
+        )}
+
+        <h2>2. Overflow: Hidden</h2>
+
+        <p>
+            Hidden clips content that extends outside the element's box.
+            The extra content is not visible.
+        </p>
+
+        ${createCssExample(
+            "Hidden Overflow",
+            "Extra content is clipped.",
+            `.container {
+    width: 200px;
+    height: 80px;
+    overflow: hidden;
+    border: 2px solid black;
+}`
+        )}
+
+        <h2>3. Overflow: Scroll</h2>
+
+        <p>
+            Scroll adds scrolling mechanisms so users can access
+            content that does not fit inside the container.
+        </p>
+
+        ${createCssExample(
+            "Scroll Overflow",
+            "The container can be scrolled to see additional content.",
+            `.container {
+    width: 200px;
+    height: 100px;
+    overflow: scroll;
+    border: 2px solid black;
+}`
+        )}
+
+        <h2>4. Overflow: Auto</h2>
+
+        <p>
+            Auto adds scrolling only when the content needs it.
+        </p>
+
+        ${createCssExample(
+            "Auto Overflow",
+            "Scrolling is available when the content exceeds the container.",
+            `.container {
+    width: 200px;
+    height: 100px;
+    overflow: auto;
+    border: 2px solid black;
+}`
+        )}
+
+        <h2>5. Overflow-X and Overflow-Y</h2>
+
+        <p>
+            You can control horizontal and vertical overflow separately.
+        </p>
+
+        ${createCssExample(
+            "Overflow X and Y",
+            "Horizontal and vertical overflow can have different values.",
+            `.container {
+    width: 200px;
+    height: 100px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border: 2px solid black;
+}`
+        )}
+
+        <h2>Overflow Values</h2>
+
+        <ul>
+            <li><b>visible:</b> Content can extend outside the box.</li>
+            <li><b>hidden:</b> Extra content is clipped.</li>
+            <li><b>scroll:</b> Scrolling mechanisms are provided.</li>
+            <li><b>auto:</b> Scrolling is provided when necessary.</li>
+        </ul>
+
+        <div class="page-navigation">
+            <button onclick="renderZIndex()">Previous</button>
+            <button onclick="renderFloat()">Next</button>
+        </div>
+    `;
+}
+
+function renderFloat() {
+    content.innerHTML = `
+        <h1>CSS Float</h1>
+
+        <p>
+            The CSS float property is used to position an element
+            to the left or right side of its container. Text and
+            inline content can wrap around a floated element.
+        </p>
+
+        <h2>1. Float: Left</h2>
+
+        <p>
+            The float: left property places an element on the left
+            side of its container.
+        </p>
+
+        ${createCssExample(
+            "Float Left",
+            "The element floats to the left.",
+            `.box {
+    float: left;
+    width: 120px;
+    height: 100px;
+    background-color: lightblue;
+    margin-right: 15px;
+}`
+        )}
+
+        <h2>2. Float: Right</h2>
+
+        <p>
+            The float: right property places an element on the
+            right side of its container.
+        </p>
+
+        ${createCssExample(
+            "Float Right",
+            "The element floats to the right.",
+            `.box {
+    float: right;
+    width: 120px;
+    height: 100px;
+    background-color: lightgreen;
+    margin-left: 15px;
+}`
+        )}
+
+        <h2>3. Float: None</h2>
+
+        <p>
+            The float: none property prevents an element from floating.
+            It is the default value.
+        </p>
+
+        ${createCssExample(
+            "Float None",
+            "The element stays in its normal document flow.",
+            `.box {
+    float: none;
+    background-color: orange;
+    padding: 15px;
+}`
+        )}
+
+        <h2>4. Clear Property</h2>
+
+        <p>
+            The clear property controls whether an element can appear
+            next to floated elements.
+        </p>
+
+        ${createCssExample(
+            "Clear Both",
+            "The paragraph moves below floated elements.",
+            `.image {
+    float: left;
+    width: 100px;
+    height: 80px;
+    background-color: lightblue;
+}
+
+.text {
+    clear: both;
+}`
+        )}
+
+        <h2>5. Clearfix Technique</h2>
+
+        <p>
+            A clearfix can help a parent container contain its floated
+            child elements.
+        </p>
+
+        ${createCssExample(
+            "Clearfix",
+            "The clearfix creates a pseudo-element after the floated content.",
+            `.container::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.box {
+    float: left;
+    width: 100px;
+    height: 80px;
+    background-color: lightcoral;
+}`
+        )}
+
+        <h2>Common Float Values</h2>
+
+        <ul>
+            <li><b>left:</b> Floats an element to the left.</li>
+            <li><b>right:</b> Floats an element to the right.</li>
+            <li><b>none:</b> Prevents floating.</li>
+        </ul>
+
+        <div class="page-navigation">
+            <button onclick="renderOverflow()">Previous</button>
+            <button onclick="renderAlign()">Next</button>
+        </div>
+    `;
+}
+
+
+function renderAlign() {
+    content.innerHTML = `
+        <h1>CSS Align</h1>
+
+        <p>
+            CSS alignment properties are used to position and align
+            elements horizontally and vertically on a webpage.
+        </p>
+
+        <h2>1. Center Align Text</h2>
+
+        <p>
+            The text-align property can be used to center text
+            inside an element.
+        </p>
+
+        ${createCssExample(
+            "Center Text",
+            "The text is horizontally centered.",
+            `.container {
+    text-align: center;
+    background-color: lightblue;
+    padding: 20px;
+}`
+        )}
+
+        <h2>2. Center a Block Element</h2>
+
+        <p>
+            You can use margin: auto to horizontally center a block
+            element with a defined width.
+        </p>
+
+        ${createCssExample(
+            "Center a Block",
+            "The block element is centered horizontally.",
+            `.box {
+    width: 300px;
+    margin: auto;
+    background-color: lightgreen;
+    padding: 20px;
+}`
+        )}
+
+        <h2>3. Align an Element Using Position</h2>
+
+        <p>
+            Positioning properties can be used to place an element
+            on the right side of its positioned container.
+        </p>
+
+        ${createCssExample(
+            "Position Alignment",
+            "The box is placed at the top-right of its positioned parent.",
+            `.container {
+    position: relative;
+    height: 150px;
+}
+
+.box {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: orange;
+    padding: 15px;
+}`
+        )}
+
+        <h2>4. Center Using Flexbox</h2>
+
+        <p>
+            Flexbox can center items horizontally and vertically
+            inside a container.
+        </p>
+
+        ${createCssExample(
+            "Flexbox Center",
+            "The child element is centered in both directions.",
+            `.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    background-color: lightblue;
+}
+
+.box {
+    background-color: lightcoral;
+    padding: 20px;
+}`
+        )}
+
+        <h2>5. Align Using CSS Grid</h2>
+
+        <p>
+            CSS Grid can center an item inside a grid container
+            using place-items.
+        </p>
+
+        ${createCssExample(
+            "Grid Center",
+            "The grid item is centered horizontally and vertically.",
+            `.container {
+    display: grid;
+    place-items: center;
+    height: 200px;
+    background-color: lightgreen;
+}
+
+.box {
+    background-color: orange;
+    padding: 20px;
+}`
+        )}
+
+        <h2>Common Alignment Properties</h2>
+
+        <ul>
+            <li><b>text-align:</b> Aligns inline content horizontally.</li>
+            <li><b>margin: auto:</b> Can center a block element horizontally.</li>
+            <li><b>justify-content:</b> Aligns items along the main axis in Flexbox.</li>
+            <li><b>align-items:</b> Aligns items along the cross axis in Flexbox.</li>
+            <li><b>place-items:</b> Aligns items in a CSS Grid container.</li>
+        </ul>
+
+        <div class="page-navigation">
+            <button onclick="renderFloat() ">Previous</button>
+            <button onclick="renderInlineBlock()">Next</button>
+        </div>
+    `;
+}
+
+function renderInlineBlock() {
+    content.innerHTML = `
+        <h1>CSS Inline-Block</h1>
+
+        <p>
+            The display: inline-block property allows elements
+            to appear next to each other while also allowing
+            width and height to be set.
+        </p>
+
+        <h2>1. Basic Inline-Block</h2>
+
+        <p>
+            Inline-block elements appear on the same line when
+            enough horizontal space is available.
+        </p>
+
+        ${createCssExample(
+            "Basic Inline-Block",
+            "The boxes can appear next to each other.",
+            `.box {
+    display: inline-block;
+    background-color: lightblue;
+    padding: 20px;
+    margin: 5px;
+}`
+        )}
+
+        <h2>2. Setting Width and Height</h2>
+
+        <p>
+            Unlike normal inline elements, inline-block elements
+            allow you to set width and height.
+        </p>
+
+        ${createCssExample(
+            "Width and Height",
+            "Each inline-block element has a specific size.",
+            `.box {
+    display: inline-block;
+    width: 120px;
+    height: 100px;
+    background-color: lightgreen;
+    margin: 5px;
+}`
+        )}
+
+        <h2>3. Creating Navigation Links</h2>
+
+        <p>
+            Inline-block is useful when creating horizontal navigation
+            links.
+        </p>
+
+        ${createCssExample(
+            "Navigation Links",
+            "Navigation links can be displayed next to each other.",
+            `a {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: lightblue;
+    text-decoration: none;
+    margin-right: 5px;
+}`
+        )}
+
+        <h2>4. Inline-Block Alignment</h2>
+
+        <p>
+            The vertical-align property can control the vertical
+            alignment of inline-block elements.
+        </p>
+
+        ${createCssExample(
+            "Vertical Alignment",
+            "The elements are aligned vertically.",
+            `.box {
+    display: inline-block;
+    width: 100px;
+    height: 60px;
+    background-color: orange;
+    vertical-align: middle;
+}`
+        )}
+
+        <h2>5. Hiding Elements with Display</h2>
+
+        <p>
+            You can use display: none to completely remove an
+            element from the page layout.
+        </p>
+
+        ${createCssExample(
+            "Display None",
+            "The hidden element does not occupy space.",
+            `.hidden {
+    display: none;
+}
+
+.visible {
+    display: inline-block;
+    background-color: lightcoral;
+    padding: 15px;
+}`
+        )}
+
+        <h2>Display: Inline vs Inline-Block</h2>
+
+        <ul>
+            <li><b>Inline:</b> Does not allow width and height to be set normally.</li>
+            <li><b>Inline-block:</b> Allows width and height while staying inline.</li>
+        </ul>
+
+        <div class="page-navigation">
+            <button onclick="renderAlign()">Previous</button>
+        </div>
+    `;
+}
+
+
+
 
 
 
@@ -2534,6 +3513,47 @@ document.getElementById("tablesLink").addEventListener("click", function(event) 
     event.preventDefault();
     renderTables();
 });
+
+document.getElementById("displayLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderDisplay();
+});
+
+document.getElementById("maxWidthLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderMaxWidth();
+});
+
+document.getElementById("positionLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderPosition();
+});
+
+document.getElementById("zIndexLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderZIndex();
+});
+
+document.getElementById("overflowLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderOverflow();
+});
+
+document.getElementById("floatLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderFloat();
+});
+
+document.getElementById("alignLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderAlign();
+});
+
+document.getElementById("inlineBlockLink").addEventListener("click", function(event) {
+    event.preventDefault();
+    renderInlineBlock();
+});
+
 
 // LOAD HOME PAGE INITIALLY
 renderHome();

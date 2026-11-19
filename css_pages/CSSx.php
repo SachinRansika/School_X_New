@@ -97,6 +97,22 @@
 
         <a href="#" id="tablesLink">CSS Tables</a>
 
+        <a href="#" id="displayLink">CSS Display</a>
+
+        <a href="#" id="maxWidthLink">CSS Max-Width</a>
+
+        <a href="#" id="positionLink">CSS Position</a>
+
+        <a href="#" id="zIndexLink">CSS Z-Index</a>
+
+        <a href="#" id="overflowLink">CSS Overflow</a>
+
+        <a href="#" id="floatLink">CSS Float</a>
+
+        <a href="#" id="alignLink">CSS Align</a>
+
+        <a href="#" id="inlineBlockLink">CSS Inline-Block</a>
+
     </div>
 
 
