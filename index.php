@@ -102,10 +102,27 @@
         <div class="whyw">
             <h2>About SchoolX</h2>
             <p>SchoolX is a learning website built by our group for beginners who want to learn web development step by step.</p>
-            <p>We started this project to make learning simple: short lessons, clear examples, and a place to practise what you learn.</p>
+            <h3>Our Goal</h3>
+            <p>We want learning to be simple: short lessons, clear examples, and a place to practise what you learn.</p>
 
-            <h3>What we offer</h3>
-            <p>Lessons in HTML, CSS, JavaScript and PHP, with quizzes and code outputs so you can check your understanding as you go.</p>
+            <h3>What You Can Do Here</h3>
+            <ul>
+                <li>Learn HTML, CSS, JavaScript and PHP</li>
+                <li>Test yourself with quizzes</li>
+                <li>See your code output on the page</li>
+                
+            </ul>
+
+            <h3>How It Works</h3>
+            <p>Choose a language, read the lesson, try the quiz, and check the output. Repeat until you are ready to build your own website.</p>
+
+
+            <h3>Our Team</h3>
+            <p>SchoolX was built by a group of university students. Each member worked on a different part: the home page, login and sign up, lesson pages, quizzes, page outputs and styles.</p>
+
+
+
+            
 
            
         </div>
