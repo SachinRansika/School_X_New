@@ -108,13 +108,13 @@
             <h3>What You Can Do Here</h3>
             <ul>
                 <li>Learn HTML, CSS, JavaScript and PHP</li>
-                <li>Test yourself with quizzes</li>
-                <li>See your code output on the page</li>
+                <li>Test yourself with examples</li>
+                <li>See your code output </li>
                 
             </ul>
 
             <h3>How It Works</h3>
-            <p>Choose a language, read the lesson, try the quiz, and check the output. Repeat until you are ready to build your own website.</p>
+            <p>Choose a language, read the lesson, try the examples, and check the output. Repeat until you are ready to build your own website.</p>
 
 
             <h3>Our Team</h3>
