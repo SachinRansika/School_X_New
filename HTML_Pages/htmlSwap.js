@@ -496,8 +496,8 @@ function renderDocument(content) {
             <pre>
                 &lt;html&gt;
                     &lt;body&gt;
-                        &lt;h1&gt;Hello&lt;/h1&gt;
-                        &lt;p&gt;Welcome&lt;/p&gt;
+                    &lt;h1&gt;Hello&lt;/h1&gt;
+                    &lt;p&gt;Welcome&lt;/p&gt;
                     &lt;/body&gt;
                 &lt;/html&gt;
             </pre>
@@ -824,7 +824,7 @@ function renderParagraphs(content){
             My name is John.&lt;br&gt;
             I am learning HTML.&lt;br&gt;
             Welcome to my webpage!
-            &lt;/p&gt;
+        &lt;/p&gt;
     </pre>
 
     <h4>Output:</h4>
@@ -1276,44 +1276,164 @@ function renderLinks(content){
 function renderImages(content){
     content.innerHTML = 
     `
-    <h1>HTML Images</h1><br>
+    <h1>HTML Images</h1>
 
-    <p>Images make webpages more attractive and help users understand content visually.</p><br>
+    <p>HTML images allow us to display pictures, graphics, illustrations and other visual content on webpages. Images make websites more attractive and help users understand information visually.</p>
 
-    <p>The &lt;img&gt; element is used to display an image.</p><br>
+    <hr>
+
+    <h3>1. What Are HTML Images?</h3>
+
+    <p>Images are added using the &lt;img&gt; element. It is an empty element, meaning it does not require a closing tag.</p>
+
+    <pre>
+        &lt;img src="flower.jpg" alt="A beautiful flower"&gt;
+    </pre>
+
+    <ul>
+        <li><strong>img:</strong> Defines an image.</li>
+        <li><strong>src:</strong> Specifies the image location.</li>
+        <li><strong>alt:</strong> Provides alternative text.</li>
+    </ul>
+
+    <hr>
+
+    <h3>2. The src Attribute</h3>
+
+    <p>The src attribute specifies the path or URL of the image that should be displayed.</p>
+
+    <pre>
+        &lt;img src="images/nature.jpg" alt="Green nature"&gt;
+    </pre>
+
+    <p>The image can be stored in the same folder, another folder or an external website.</p>
+
+    <hr>
+
+    <h3>3. The alt Attribute</h3>
+
+    <p>The alt attribute provides alternative text describing an image. It is useful for screen reader users and when an image cannot be displayed.</p>
+
+    <pre>
+        &lt;img src="cat.jpg" alt="A cat sitting on a chair"&gt;
+    </pre>
+
+    <p>If an image is purely decorative and does not provide meaningful information, an empty alt attribute can be used: alt="".</p>
+
+    <strong>Remember:</strong>
+    Always provide appropriate alt text for meaningful images. Do not use filenames as descriptions.
+
+    <hr>
+
+    <h3>4. Setting Image Width and Height</h3>
+
+    <p>The width and height attributes specify the dimensions of an image.</p>
+
+    <pre>
+        &lt;img src="flower.jpg" alt="Flower" width="300" height="200"&gt;
+    </pre>
+
+    <p>You can also use CSS to control image dimensions. Keeping the correct aspect ratio prevents images from looking stretched.</p>
+
+    <hr>
+
+    <h3>5. Common Image Formats</h3>
+
+            <table border="1">
+                <tr>
+                    <th>Format</th>
+                    <th>Common Use</th>
+                </tr>
+                <tr>
+                    <td>JPEG / JPG</td>
+                    <td>Photographs and complex images.</td>
+                </tr>
+                <tr>
+                    <td>PNG</td>
+                    <td>Images requiring transparency or lossless quality.</td>
+                </tr>
+                <tr>
+                    <td>GIF</td>
+                    <td>Simple animations.</td>
+                </tr>
+                <tr>
+                    <td>SVG</td>
+                    <td>Scalable logos and vector graphics.</td>
+                </tr>
+                <tr>
+                    <td>WebP</td>
+                    <td>Web images with efficient compression.</td>
+                </tr>
+                <tr>
+                    <td>AVIF</td>
+                    <td>Modern compressed images.</td>
+                </tr>
+            </table>
+
+    <hr>
+
+    <h3>6. Using an Image as a Link</h3>
+
+    <p>Place an img element inside an anchor element to make the image clickable.</p>
+
+    <pre>
+        &lt;a href="https://www.example.com"&gt;
+            &lt;img src="logo.png" alt="Website logo"&gt;
+        &lt;/a&gt;
+    </pre>
+
+    <hr>
+
+    <h3>7. Common Mistakes</h3>
+
+        <ul>
+            <li>Using an incorrect image file path.</li>
+            <li>Forgetting the src attribute.</li>
+            <li>Leaving out useful alternative text.</li>
+            <li>Using very large images without optimization.</li>
+            <li>Stretching images by setting unsuitable width and height values.</li>
+        </ul>
+
+    <hr>
+
+    <h3>8. Best Practices</h3>
+
+            <ul>
+                <li>Use descriptive alt text.</li>
+                <li>Choose suitable image formats.</li>
+                <li>Compress images to improve loading speed.</li>
+                <li>Use responsive CSS such as max-width: 100%.</li>
+                <li>Organize images in a dedicated folder.</li>
+            </ul>
+
+    <hr>
+
+    <p>Add an image to your webpage and experiment with different dimensions and alternative text.</p>
 
     <form action="../output.php" method="post" target="_blank">
         <textarea name="mcg" id="mcg" rows="10" cols="50">
+            <!DOCTYPE html>
+            <html>
+                <head>
+                    <title>HTML Images</title>
+                </head>
+                <body>
 
-            <img src="school.png" alt="School">
-               
+                    <h1>My Image Gallery</h1>
+
+                    <img src="https://placehold.co/300x180" alt="Sample placeholder image" width="300" height="180">
+
+                    <p>This is an example image.</p>
+
+                    <img src="https://placehold.co/200x100" alt="Another sample image" style="max-width:100%;height:auto;">
+
+                </body>
+            </html>
         </textarea>
         <br>
         <button type="submit" name="runHtml">Run</button>
-    </form><br>
-
-    <h3>Important Attributes</h3><br>
-
-    <p>The src attribute specifies the location of the image.</p>
-
-    <p>The alt attribute provides alternative text for the image.</p><br>
-
-    <p>You can also specify the width and height.</p><br>
-
-
-    <form action="../output.php" method="post" target="_blank">
-        <textarea name="mcg" id="mcg" rows="10" cols="50">
-
-            <img src="school.png" alt="School" width="400" height="250">
-               
-        </textarea>
-        <br>
-        <button type="submit" name="runHtml">Run</button>
-    </form><br>
-
-    <p>The &lt;img&gt; element does not need a closing tag.</p>
-
-    <p>Tip: Always use an alt attribute to describe your images.</p><br><br><br>
+    </form>
+    <br><br><br>
 
     `;
 
@@ -1323,47 +1443,301 @@ function renderImages(content){
 function renderLists(content){
     content.innerHTML = 
     `
-    <h1>HTML Lists</h1><br>
+    <h1>HTML Lists</h1>
 
-    <p>Lists are useful for displaying a group of related items.</p><br>
+    <p>HTML lists are used to group related information into an organized format. They make information easier to read and understand.</p>
 
-    <p>HTML provides different types of lists.</p><br>
+    <p> HTML provides three main types of lists: ordered lists, unordered lists and description lists.</p>
 
-    <h3>Unordered List</h3>
+    <hr>
 
-    <p>An unordered list displays items using bullets.</p><br>
+    <h3>1. What Are HTML Lists?</h3>
 
-    <form action="../output.php" method="post" target="_blank">
-        <textarea name="mcg" id="mcg" rows="10" cols="50">
+    <p>A list contains multiple items grouped together. Each list item is represented using the &lt;li&gt; element in ordered and unordered lists.</p>
+
+    <hr>
+
+    <h3>2. Unordered Lists</h3>
+
+    <p>An unordered list displays items using bullet points. It is useful when the order of items is not important.</p>
+
+    <pre>
+        &lt;ul&gt;
+            &lt;li&gt;HTML&lt;/li&gt;
+            &lt;li&gt;CSS&lt;/li&gt;
+            &lt;li&gt;JavaScript&lt;/li&gt;
+        &lt;/ul&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <p>The ul element creates the list, while each li element represents an individual list item.</p>
+
+    <hr>
+
+    <h3>3. Ordered Lists</h3>
+
+    <p>An ordered list displays items in a specific sequence. Browsers normally number the list items automatically.</p>
+
+    <pre>
+        &lt;ol&gt;
+            &lt;li&gt;Open your editor&lt;/li&gt;
+            &lt;li&gt;Write HTML code&lt;/li&gt;
+            &lt;li&gt;Save the file&lt;/li&gt;
+        &lt;/ol&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <ol>
+        <li>Open your editor</li>
+        <li>Write HTML code</li>
+        <li>Save the file</li>
+    </ol>
+
+    <hr>
+
+    <h3>4. Ordered List Types</h3>
+
+    <p>The type attribute changes the numbering style of an ordered list.</p>
+
+            <table border="1>
+                <tr>
+                    <th>Value</th>
+                    <th>Numbering Style</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Numbers: 1, 2, 3</td>
+                </tr>
+                <tr>
+                    <td>A</td>
+                    <td>Uppercase letters: A, B, C</td>
+                </tr>
+                <tr>
+                    <td>a</td>
+                    <td>Lowercase letters: a, b, c</td>
+                </tr>
+                <tr>
+                    <td>I</td>
+                    <td>Uppercase Roman numerals: I, II, III</td>
+                </tr>
+                <tr>
+                    <td>i</td>
+                    <td>Lowercase Roman numerals: i, ii, iii</td>
+                </tr>
+            </table>
+
+    <pre>
+        &lt;ol type="A"&gt;
+            &lt;li&gt;Apple&lt;/li&gt;
+            &lt;li&gt;Banana&lt;/li&gt;
+            &lt;li&gt;Orange&lt;/li&gt;
+        &lt;/ol&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <ol type="A">
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Orange</li>
+    </ol>
+
+    <hr>
+
+    <h3>5. Start and Reversed Attributes</h3>
+
+    <p>The start attribute specifies the starting number of an ordered list.</p>
+
+    <pre>
+        &lt;ol start="5"&gt;
+            &lt;li&gt;Five&lt;/li&gt;
+            &lt;li&gt;Six&lt;/li&gt;
+            &lt;li&gt;Seven&lt;/li&gt;
+        &lt;/ol&gt;
+    </pre>
+
+    <p>The reversed attribute displays the list numbering in descending order.</p>
+
+    <pre>
+        &lt;ol reversed&gt;
+            &lt;li&gt;Three&lt;/li&gt;
+            &lt;li&gt;Two&lt;/li&gt;
+            &lt;li&gt;One&lt;/li&gt;
+        &lt;/ol&gt;
+    </pre>
+
+    <hr>
+
+    <h3>6. Description Lists</h3>
+
+    <p>A description list is used to display terms and their explanations.</p>
+
+    <p>It uses three elements:</p>
+
+    <ul>
+        <li><strong>dl:</strong> Defines the description list.</li>
+        <li><strong>dt:</strong> Defines a term.</li>
+        <li><strong>dd:</strong> Describes the term.</li>
+    </ul>
+
+    <pre>
+        &lt;dl&gt;
+            &lt;dt&gt;HTML&lt;/dt&gt;
+                &lt;dd&gt;Structures webpages.&lt;/dd&gt;
+
+            &lt;dt&gt;CSS&lt;/dt&gt;
+                &lt;dd&gt;Styles webpages.&lt;/dd&gt;
+        &lt;/dl&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>Structures webpages.</dd>
+        <dt>CSS</dt>
+        <dd>Styles webpages.</dd>
+    </dl>
+
+    <hr>
+
+    <h3>7. Nested Lists</h3>
+
+    <p>A nested list is a list placed inside another list item. It is useful for organizing main topics and their subtopics.</p>
+
+    <pre>
+        &lt;ul&gt;
+            &lt;li&gt;Frontend
+                &lt;ul&gt;
+                    &lt;li&gt;HTML&lt;/li&gt;
+                    &lt;li&gt;CSS&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/li&gt;
+
+            &lt;li&gt;Backend
+                &lt;ul&gt;
+                    &lt;li&gt;PHP&lt;/li&gt;
+                    &lt;li&gt;Java&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/li&gt;
+        &lt;/ul&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <ul>
+        <li>Frontend
             <ul>
                 <li>HTML</li>
                 <li>CSS</li>
-                <li>JavaScript</li>
-                <li>PHP</li>
             </ul>
-        </textarea>
-        <br>
-        <button type="submit" name="runHtml">Run</button>
-    </form><br>
+        </li>
+        <li>Backend
+            <ul>
+                <li>PHP</li>
+                <li>Java</li>
+            </ul>
+        </li>
+    </ul>
 
-    <h3>Ordered List</h3>
+    <hr>
 
-    <p>An ordered list displays items using numbers.</p><br>
+    <h2>9. Difference Between List Types</h2>
+
+    <table border="1">
+        <tr>
+            <th>List</th>
+            <th>Element</th>
+            <th>Purpose</th>
+        </tr>
+        <tr>
+            <td>Unordered</td>
+            <td>ul</td>
+            <td>Items without a required sequence.</td>
+        </tr>
+        <tr>
+            <td>Ordered</td>
+            <td>ol</td>
+            <td>Items in a meaningful sequence.</td>
+        </tr>
+        <tr>
+            <td>Description</td>
+            <td>dl</td>
+            <td>Terms and their descriptions.</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h3>10. Common Mistakes</h3>
+
+    <ul>
+        <li>Using ul when a numbered sequence is required.</li>
+        <li>Forgetting to place list items inside the correct list element.</li>
+        <li>Using dt and dd outside a description list.</li>
+        <li>Incorrectly nesting list elements.</li>
+        <li>Using headings instead of list elements to organize list items.</li>
+    </ul>
+
+    <hr>
+
+    <p>Create an unordered list of your favorite subjects, an ordered list of daily activities and a description list of web technologies.</p>
 
     <form action="../output.php" method="post" target="_blank">
         <textarea name="mcg" id="mcg" rows="10" cols="50">
-            <ol>
-                <li>Learn HTML</li>
-                <li>Learn CSS</li>
-                <li>Learn JavaScript</li>
-                <li>Learn PHP</li>
-            </ol>
+            <!DOCTYPE html>
+            <html>
+                <head>
+                    <title>HTML Lists</title>
+                </head>
+                <body>
+
+                    <h1>My Favorite Subjects</h1>
+
+                    <ul>
+                        <li>Programming</li>
+                        <li>Mathematics</li>
+                        <li>Networking</li>
+                    </ul>
+
+                    <h2>My Daily Activities</h2>
+
+                    <ol>
+                        <li>Wake up</li>
+                        <li>Attend lectures</li>
+                        <li>Study HTML</li>
+                    </ol>
+
+                    <h2>Web Technologies</h2>
+
+                    <dl>
+                        <dt>HTML</dt>
+                        <dd>Structures webpages.</dd>
+
+                        <dt>CSS</dt>
+                        <dd>Styles webpages.</dd>
+                    </dl>
+
+                </body>
+            </html>
         </textarea>
         <br>
         <button type="submit" name="runHtml">Run</button>
-    </form><br>
+    </form>
 
-    <p>The &lt;li&gt; element is used for each item in both types of lists.</p><br><br><br>
+    <hr>
+
+    <strong>Remember:</strong>
+    Use ul for unordered lists, ol for ordered lists, and dl for description lists.
+    <br><br><br>
 
     `;
 
@@ -1373,41 +1747,215 @@ function renderLists(content){
 function renderTables(content){
     content.innerHTML = 
     `
-    <h1>HTML Tables</h1><br>
+    <h1>HTML Tables</h1>
 
-    <p>HTML tables are used to display information in rows and columns.</p><br>
+    <p>HTML tables are used to organize information into rows and columns. They are useful for displaying structured data such as student marks, schedules, prices and reports.</p>
 
-    <p>A basic table uses &lt;table&gt;, &lt;tr&gt;, &lt;th&gt;, and &lt;td&gt; elements.</p>
-    <br>
+    <hr>
+
+    <h3>1. What Are HTML Tables?</h3>
+
+    <p>An HTML table is created using the table element. It contains rows, and each row contains cells.</p>
+
+    <p>Main table elements:</p>
+
+        <ul>
+            <li><strong>table:</strong> Creates a table.</li>
+            <li><strong>tr:</strong> Creates a table row.</li>
+            <li><strong>th:</strong> Defines a header cell.</li>
+            <li><strong>td:</strong> Defines a normal data cell.</li>
+        </ul>
+
+    <hr>
+
+    <h3>2. Creating a Simple Table</h3>
+
+    <pre>
+        &lt;table&gt;
+            &lt;tr&gt;
+                &lt;th&gt;Name&lt;/th&gt;
+                &lt;th&gt;Age&lt;/th&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;John&lt;/td&gt;
+                &lt;td&gt;20&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Mary&lt;/td&gt;
+                &lt;td&gt;21&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <table>
+        <tr><th>Name</th><th>Age</th></tr>
+        <tr><td>John</td><td>20</td></tr>
+        <tr><td>Mary</td><td>21</td></tr>
+    </table>
+
+    <hr>
+
+    <h3>3. Table Headings and Data Cells</h3>
+
+    <p>The th element defines a header cell, while the td element defines a normal data cell.</p>
+
+            <table border="1">
+                <tr>
+                    <th>Element</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td>th</td>
+                    <td>Identifies a heading cell.</td>
+                </tr>
+                <tr>
+                    <td>td</td>
+                    <td>Stores normal table data.</td>
+                </tr>
+            </table>
+
+    <hr>
+
+    <h3>4. Table Caption</h3>
+
+    <p>The caption element provides a title or description for the table.</p>
+
+    <pre>
+        &lt;table&gt;
+            &lt;caption&gt;Student Details&lt;/caption&gt;
+            &lt;tr&gt;
+                &lt;th&gt;Name&lt;/th&gt;
+                &lt;th&gt;Course&lt;/th&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Alex&lt;/td&gt;
+                &lt;td&gt;Computer Science&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+    </pre>
+
+    <hr>
+
+    <h3>5. Colspan Attribute</h3>
+
+    <p>The colspan attribute allows one cell to span across multiple columns.</p>
+
+    <pre>
+        &lt;table border="1"&gt;
+            &lt;tr&gt;
+                &lt;th colspan="2"&gt;Student Information&lt;/th&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Name&lt;/td&gt;
+                &lt;td&gt;Alex&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <table border="1">
+        <tr><th colspan="2">Student Information</th></tr>
+        <tr><td>Name</td><td>Alex</td></tr>
+    </table>
+
+    <hr>
+
+    <h3>6. Rowspan Attribute</h3>
+
+    <p>The rowspan attribute allows a cell to span across multiple rows.</p>
+
+    <pre>
+        &lt;table border="1"&gt;
+            &lt;tr&gt;
+                &lt;td rowspan="2"&gt;Computer Science&lt;/td&gt;
+                &lt;td&gt;Programming&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Networking&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <table border="1">
+        <tr><td rowspan="2">Computer Science</td><td>Programming</td></tr>
+        <tr><td>Networking</td></tr>
+    </table>
+
+    <hr>
+
+    <h3>7. Common Mistakes</h3>
+
+    <ul>
+        <li>Using td instead of th for table headers.</li>
+        <li>Creating rows with different numbers of cells unintentionally.</li>
+        <li>Using tables to design the entire webpage layout.</li>
+        <li>Forgetting to check colspan and rowspan values.</li>
+        <li>Creating tables without meaningful headings.</li>
+    </ul>
+
+    <strong>Important:</strong>
+    HTML tables should be used for tabular data, not for general webpage layout. Use CSS layout techniques such as Flexbox and Grid for page design.
+
+    <hr>
+
+    <p>Create a student marks table containing three students and their subject marks.</p>
 
     <form action="../output.php" method="post" target="_blank">
         <textarea name="mcg" id="mcg" rows="10" cols="50">
-            <table>
-                <tr>
-                    <th>Name</th>
-                    <th>Age</th>
-                </tr>
-                <tr>
-                    <td>Sachin</td>
-                    <td>22</td>
-                </tr>
-            </table>
+            <!DOCTYPE html>
+            <html>
+                <head>
+                    <title>Student Marks Table</title>
+                </head>
+                <body>
+
+                    <h1>Student Marks</h1>
+
+                    <table border="1">
+                        <caption>Examination Results</caption>
+
+                        <tr>
+                            <th>Name</th>
+                            <th>Subject</th>
+                            <th>Marks</th>
+                        </tr>
+
+                        <tr>
+                            <td>Alex</td>
+                            <td>HTML</td>
+                            <td>85</td>
+                        </tr>
+
+                        <tr>
+                            <td>Mary</td>
+                            <td>CSS</td>
+                            <td>90</td>
+                        </tr>
+
+                        <tr>
+                            <td>John</td>
+                            <td>JavaScript</td>
+                            <td>78</td>
+                        </tr>
+                    </table>
+
+                </body>
+            </html>
         </textarea>
         <br>
         <button type="submit" name="runHtml">Run</button>
-    </form><br>
+    </form>
 
-    <h3>Table Elements</h3>
+    <hr>
 
-    <ul>
-        <li>&lt;table&gt; - Creates the table</li>
-        <li>&lt;tr&gt; - Creates a table row</li>
-        <li>&lt;th&gt; - Creates a table heading</li>
-        <li>&lt;td&gt; - Creates a table data cell</li>
-    </ul>
-    <br>
-
-    <p>Tables are useful for displaying structured information such as student marks, product details, and schedules.</p><br><br><br>
+    <strong>Remember:</strong>
+    Use table to create a table, tr for rows, th for headings and td for data cells.
+    <br><br><br>
 
     `;
 
@@ -1417,42 +1965,333 @@ function renderTables(content){
 function renderForms(content){
     content.innerHTML = 
     `
-    <h1>HTML Forms</h1><br>
+    <h1>HTML Forms</h1>
 
-    <p>Forms allow users to enter and submit information on a webpage.</p><br>
+    <p>HTML forms are used to collect information from users. They allow users to enter details, select options, upload files and submit information to a server.</p>
 
-    <p>For example, forms can be used for registration, login, contact, and search pages.</p><br>
+    <hr>
 
+    <h3>1. What Are HTML Forms?</h3>
+
+    <p>An HTML form is created using the &lt;form&gt; element. It acts as a container for different input controls.</p>
+
+    <pre>
+        &lt;form&gt;
+            &lt;label&gt;Name:&lt;/label&gt;
+            &lt;input type="text"&gt;
+
+            &lt;button type="submit"&gt;Submit&lt;/button&gt;
+        &lt;/form&gt;
+    </pre>
+
+    <hr>
+
+    <h3>2. The Form Element</h3>
+
+    <p>The form element groups input elements and defines how submitted information is processed.</p>
+
+    <p>Two important form attributes are:</p>
+
+    <ul>
+        <li><strong>action:</strong> Specifies where form data is sent.</li>
+        <li><strong>method:</strong> Specifies how form data is sent.</li>
+    </ul>
+
+    <pre>
+        &lt;form action="process.php" method="post"&gt;
+            ...
+        &lt;/form&gt;
+    </pre>
+
+    <hr>
+
+    <h3>3. Text Input</h3>
+
+    <p>A text input allows users to enter a single line of text, such as a name or city.</p>
+
+    <pre>
+        &lt;label for="name"&gt;Name:&lt;/label&gt;
+        &lt;input type="text" id="name" name="username"&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <label>Name:</label>
+    <input type="text" placeholder="Enter your name"/>
+
+    <hr>
+
+    <h3>4. Password Input</h3>
+
+    <p>Password inputs are used to enter passwords. The browser normally masks the characters on screen.</p>
+
+    <pre>
+        &lt;label for="password"&gt;Password:&lt;/label&gt;
+        &lt;input type="password" id="password" name="password"&gt;
+    </pre>
+
+    <hr>
+
+    <h3>5. Radio Buttons</h3>
+
+    <p>Radio buttons allow users to select one option from a group. Options in the same group should share the same name attribute.</p>
+
+    <pre>
+        &lt;input type="radio" name="gender" value="male"&gt;
+            Male
+
+        &lt;input type="radio" name="gender" value="female"&gt;
+            Female
+    </pre>
+
+    <h4>Output:</h4>
+
+    <label><input type="radio" name="demoGender"/> Male</label>
+    <label><input type="radio" name="demoGender"/> Female</label>
+
+    <hr>
+
+    <h3>6. Checkboxes</h3>
+
+    <p>Checkboxes allow users to select one or more options independently.</p>
+
+    <pre>
+        &lt;input type="checkbox" name="skill" value="html"&gt;
+            HTML
+
+        &lt;input type="checkbox" name="skill" value="css"&gt;
+            CSS
+    </pre>
+
+    <h4>Output:</h4>
+
+    <label><input type="checkbox"/> HTML</label>
+    <label><input type="checkbox"/> CSS</label>
+    <label><input type="checkbox"/> JavaScript</label>
+
+    <hr>
+
+    <h3>7. Dropdown Lists</h3>
+
+    <p>The select element creates a dropdown list. Each available option is defined using the option element.</p>
+
+    <pre>
+        &lt;select name="city"&gt;
+            &lt;option value="galle"&gt;Galle&lt;/option&gt;
+            &lt;option value="colombo"&gt;Colombo&lt;/option&gt;
+            &lt;option value="kandy"&gt;Kandy&lt;/option&gt;
+        &lt;/select&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <select>
+        <option>Galle</option>
+        <option>Colombo</option>
+        <option>Kandy</option>
+    </select>
+
+    <hr>
+
+    <h3>8. Textarea</h3>
+
+    <p>A textarea allows users to enter multiple lines of text. It is commonly used for messages and comments.</p>
+
+    <pre>
+        &lt;textarea name="message"
+          rows="4"
+          cols="30"&gt;
+        &lt;/textarea&gt;
+    </pre>
+
+    <hr>
+
+    <h3>9. Form Buttons</h3>
+
+    <p>HTML forms commonly use three button types:</p>
+
+            <table border="1">
+                <tr>
+                    <th>Button Type</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td>submit</td>
+                    <td>Submits the form.</td>
+                </tr>
+                <tr>
+                    <td>reset</td>
+                    <td>Resets form controls to their initial values.</td>
+                </tr>
+                <tr>
+                    <td>button</td>
+                    <td>Creates a general button without automatic form submission.</td>
+                </tr>
+            </table>
+
+    <pre>
+        &lt;button type="submit"&gt;Submit&lt;/button&gt;
+        &lt;button type="reset"&gt;Reset&lt;/button&gt;
+        &lt;button type="button"&gt;Click Me&lt;/button&gt;
+    </pre>
+    
+    <hr>
+
+    <h3>10. GET and POST Methods</h3>
+
+    <p>The method attribute controls how form information is sent to the server.</p>
+
+    <h3>GET Method</h3>
+
+    <p>GET sends form data as part of the URL query string. It is useful for searches and requests that retrieve data.</p>
+
+    <pre>
+        &lt;form action="search.php" method="get"&gt;
+            &lt;input type="text" name="query"&gt;
+            &lt;button type="submit"&gt;Search&lt;/button&gt;
+        &lt;/form&gt;
+    </pre>
+
+    <h3>POST Method</h3>
+
+    <p>POST sends form data in the request body. It is commonly used when submitting or changing information on a server.</p>
+
+    <pre>
+        &lt;form action="register.php" method="post"&gt;
+            &lt;input type="text" name="username"&gt;
+            &lt;button type="submit"&gt;Register&lt;/button&gt;
+        &lt;/form&gt;
+    </pre>
+
+            <table border="1">
+                <tr>
+                    <th>GET</th>
+                    <th>POST</th>
+                </tr>
+                <tr>
+                    <td>Data is included in the URL.</td>
+                    <td>Data is sent in the request body.</td>
+                </tr>
+                <tr>
+                    <td>Useful for retrieving or searching data.</td>
+                    <td>Commonly used to submit or change data.</td>
+                </tr>
+                <tr>
+                    <td>Not suitable for sensitive information.</td>
+                    <td>Does not automatically encrypt data.</td>
+                </tr>
+            </table>
+            <br><br>
+
+    <strong>Security reminder:</strong>
+    POST does not encrypt information. Use HTTPS and appropriate server-side validation to protect submitted data.
+
+    <hr>
+
+    <h3>11. Labels and Form Accessibility</h3>
+
+    <p>Labels describe the purpose of form controls. The for attribute of a label should match the id of its related input.</p>
+
+    <pre>
+        &lt;label for="email"&gt;Email Address:&lt;/label&gt;
+        &lt;input type="email"
+            id="email"
+            name="email"&gt;
+    </pre>
+
+    <hr>
+
+    <h3>12. Common Mistakes</h3>
+
+    <ul>
+        <li>Forgetting the name attribute on controls that must submit data.</li>
+        <li>Using different names for radio buttons in the same group.</li>
+        <li>Forgetting to connect labels to their inputs.</li>
+        <li>Using the wrong form method.</li>
+        <li>Assuming browser validation replaces server-side validation.</li>
+    </ul>
+
+    <hr>
+
+    <h3>13. Best Practices</h3>
+
+            <ul>
+                <li>Use labels for all form controls.</li>
+                <li>Choose suitable input types.</li>
+                <li>Use required when a field must be completed.</li>
+                <li>Use meaningful name attributes.</li>
+                <li>Validate submitted information on the server.</li>
+                <li>Provide clear instructions and error messages.</li>
+            </ul>
+
+    <hr>
+
+    <p>Create a student registration form containing name, email, password, gender, course and a message.</p>
 
     <form action="../output.php" method="post" target="_blank">
         <textarea name="mcg" id="mcg" rows="10" cols="50">
-            <form>
-                <label>Name: </label>
-                <input type="text">
+            <!DOCTYPE html>
+            <html>
+                <head>
+                    <title>Student Registration</title>
+                </head>
+                <body>
 
-                <label>Email: </label>
-                <input type="email">
+                    <h1>Student Registration Form</h1>
 
-                <button type="submit">Submit</button>
-             </form>
+                    <form action="#" method="post">
+
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <br><br>
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <br><br>
+
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password">
+
+                        <br><br>
+
+                        <p>Gender:</p>
+                        <input type="radio" name="gender" value="male"> Male
+                        <input type="radio" name="gender" value="female"> Female
+
+                        <br><br>
+
+                        <label for="course">Course:</label>
+                        <select id="course" name="course">
+                            <option>Computer Science</option>
+                            <option>Information Technology</option>
+                        </select>
+
+                        <br><br>
+
+                        <label for="message">About Me:</label>
+                        <textarea id="message" name="message"></textarea>
+
+                        <br><br>
+
+                        <button type="submit">Register</button>
+                        <button type="reset">Clear</button>
+
+                    </form>
+
+                </body>
+            </html>
         </textarea>
         <br>
         <button type="submit" name="runHtml">Run</button>
-    </form><br>
+    </form>
 
-    <h3>Common Form Elements</h3>
+    <hr>
 
-    <ul>
-        <li>&lt;form&gt; - Creates a form</li>
-        <li>&lt;label&gt; - Adds a label</li>
-        <li>&lt;input&gt; - Creates an input field</li>
-        <li>&lt;textarea&gt; - Creates a larger text area</li>
-        <li>&lt;select&gt; - Creates a dropdown list</li>
-        <li>&lt;button&gt; - Creates a button</li>
-    </ul>
-    <br>
-
-    <p>Forms are an important part of interactive websites.</p><br><br><br>
+    <strong>Remember:</strong>
+    HTML forms collect user information. The form element groups controls, and the action and method attributes determine how the data is submitted.
+    <br><br><br>
 
     `;
 
@@ -1468,6 +2307,8 @@ function renderFormAttributes(content) {
 
         <p>They help specify where the data should go and how it should be sent.</p>
 
+        <hr>
+
         <h3>Example</h3>
 
         <pre>
@@ -1477,6 +2318,8 @@ function renderFormAttributes(content) {
                 &lt;button type="submit"&gt;Submit&lt;/button&gt;
             &lt;/form&gt;
         </pre>
+
+        <hr>
 
         <h3>Common Form Attributes</h3>
 
@@ -1510,7 +2353,8 @@ function renderFormAttributes(content) {
                 <td>Disables built-in form validation.</td>
             </tr>
         </table>
-        <br><br>
+
+        <hr>
         
         <form action="../output.php" method="post" target="_blank">
             <textarea name="mcg" id="mcg" rows="10" cols="50">
@@ -1523,6 +2367,8 @@ function renderFormAttributes(content) {
             <br>
             <button type="submit" name="runHtml">Run</button>
         </form>
+
+        <hr>
 
         <h3>Important Points</h3>
 
@@ -1548,6 +2394,8 @@ function renderInputTypes(content) {
 
         <p>The type attribute specifies what kind of input field should be displayed.</p>
 
+        <hr>
+        
         <h3>Example</h3>
 
         <pre>
@@ -1562,6 +2410,8 @@ function renderInputTypes(content) {
                 &lt;input type="password"&gt;
             &lt;/form&gt;
         </pre>
+
+        <hr>
 
         <h3>Common Input Types</h3>
 
@@ -1615,7 +2465,8 @@ function renderInputTypes(content) {
                 <td>Reset form values</td>
             </tr>
         </table>
-        <br><br>
+
+        <hr>
 
         <form action="../output.php" method="post" target="_blank">
             <textarea name="mcg" id="mcg" rows="10" cols="50">
@@ -1652,6 +2503,8 @@ function renderInputTypes(content) {
             <button type="submit" name="runHtml">Run</button>
         </form>
 
+        <hr>
+
         <h3>Important Points</h3>
 
         <ul>
@@ -1672,6 +2525,8 @@ function renderInputAttributes(content) {
 
         <p>HTML input attributes provide additional information and control the behavior of input elements.</p>
 
+        <hr>
+        
         <h3>Example</h3>
 
         <pre>
@@ -1681,6 +2536,8 @@ function renderInputAttributes(content) {
                 &lt;button type="submit"&gt;Submit&lt;/button&gt;
             &lt;/form&gt;
         </pre>
+
+        <hr>
 
         <h3>Common Input Attributes</h3>
 
@@ -1726,7 +2583,8 @@ function renderInputAttributes(content) {
                 <td>Allows multiple values where supported.</td>
             </tr>
         </table>
-        <br><br>
+
+        <hr>
 
         <form action="../output.php" method="post" target="_blank">
             <textarea name="mcg" id="mcg" rows="10" cols="50">
@@ -1742,6 +2600,8 @@ function renderInputAttributes(content) {
             <br>
             <button type="submit" name="runHtml">Run</button>
         </form>
+
+        <hr>
 
         <h3>Important Points</h3>
 
@@ -1766,6 +2626,8 @@ function renderInputFormAttributes(content) {
 
         <p>They can also connect input elements to forms even when the inputs are outside the form element.</p>
 
+        <hr>
+        
         <h3>Example</h3>
 
         <pre>
@@ -1775,6 +2637,8 @@ function renderInputFormAttributes(content) {
 
             &lt;input type="submit" form="studentForm" value="Submit"&gt;
         </pre>
+
+        <hr>
 
         <h3>Common Input Form Attributes</h3>
 
@@ -1808,7 +2672,8 @@ function renderInputFormAttributes(content) {
                 <td>Disables validation for that submission.</td>
             </tr>
         </table>
-        <br><br>
+
+        <hr>
 
         <form action="../output.php" method="post" target="_blank">
             <textarea name="mcg" id="mcg" rows="10" cols="50">
@@ -1822,6 +2687,8 @@ function renderInputFormAttributes(content) {
             <br>
             <button type="submit" name="runHtml">Run</button>
         </form>
+
+        <hr>
 
         <h3>Important Points</h3>
 
@@ -1839,32 +2706,171 @@ function renderInputFormAttributes(content) {
 function renderAttributes(content){
     content.innerHTML = 
     `
-    <h1>HTML Attributes</h1><br>
+    <h1>HTML Attributes</h1>
 
-    <p>Attributes provide additional information about HTML elements.</p><br>
+    <p>HTML attributes provide additional information about HTML elements. They can control an element's behavior, identify it, define its destination or provide extra details.</p>
 
-    <p>Attributes are written inside the opening tag.</p><br>
+    <hr>
 
-    <p>&lt;a href="https://www.google.com"&gt; Google &lt;/a&gt;</p>
+    <h3>1. What Are HTML Attributes?</h3>
 
-    <p>Here, href is an attribute of the &lt;a&gt; element.</p><br>
+    <p>Attributes are written inside the opening tag of an HTML element. They usually consist of a name and a value.</p>
 
-    <h3>Common Attributes</h3>
+    <pre>
+        &lt;a href="https://www.google.com"&gt;
+            Visit Google
+        &lt;/a&gt;
+    </pre>
 
-    <p>Some commonly used HTML attributes are:</p>
+    <p>In this example, href is the attribute name, and the website address is its value.</p>
 
-    <ul>
-        <li>href - Specifies a link destination</li>
-        <li>src - Specifies an image or other resource</li>
-        <li>alt - Provides alternative text</li>
-        <li>width - Specifies width</li>
-        <li>height - Specifies height</li>
-        <li>id - Gives an element a unique identifier</li>
-        <li>class - Groups elements for styling</li>
-    </ul>
-    <br>
+    <hr>
 
-    <p>Attributes help you control and provide additional information about HTML elements.</p><br><br><br>
+    <h3>2. Basic Attribute Syntax</h3>
+
+    <pre>
+        &lt;element attribute="value"&gt;
+            Content
+        &lt;/element&gt;
+    </pre>
+
+    <p>Important points:</p>
+
+            <ul>
+                <li>Attributes are normally written in the opening tag.</li>
+                <li>Most attributes use a name and a value.</li>
+                <li>Attribute values should normally be enclosed in quotes.</li>
+                <li>An element can contain multiple attributes.</li>
+            </ul>
+
+    <hr>
+
+    <h3>3. The href Attribute</h3>
+
+    <p>The href attribute specifies the destination of a hyperlink.</p>
+
+    <pre>
+        &lt;a href="https://www.wikipedia.org"&gt;
+            Visit Wikipedia
+        &lt;/a&gt;
+    </pre>
+
+    <hr>
+
+    <h3>4. The src Attribute</h3>
+
+    <p>The src attribute specifies the location of an external resource, such as an image.</p>
+
+    <pre>
+        &lt;img src="photo.jpg" alt="A photo"&gt;
+    </pre>
+
+    <hr>
+
+    <h3>5. The alt Attribute</h3>
+
+    <p>The alt attribute provides alternative text for an image. It helps users understand image content when the image cannot be displayed and supports screen reader accessibility.</p>
+
+    <pre>
+        &lt;img src="dog.jpg" alt="A brown dog"&gt;
+    </pre>
+
+    <hr>
+
+    <h3>6. The width and height Attributes</h3>
+
+    <p>These attributes specify the dimensions of an image.</p>
+
+    <pre>
+        &lt;img src="photo.jpg"
+            alt="A photo"
+            width="300"
+            height="200"&gt;
+        </pre>
+
+            <hr>
+
+    <h3>7. The title Attribute</h3>
+
+    <p>The title attribute provides advisory information about an element. Browsers commonly display it as a tooltip when users hover over the element.</p>
+
+    <pre>
+        &lt;p title="This is additional information"&gt;
+            Hover over this text.
+        &lt;/p&gt;
+    </pre>
+
+    <hr>
+
+    <h3>8. The style Attribute</h3>
+
+    <p>The style attribute applies inline CSS directly to an HTML element.</p>
+
+    <pre>
+        &lt;p style="color:blue; font-size:20px;"&gt;
+            Styled paragraph
+        &lt;/p&gt;
+    </pre>
+
+    <hr>
+
+    <h3>9. Common Mistakes</h3>
+
+            <ul>
+                <li>Writing attributes outside the opening tag.</li>
+                <li>Using incorrect attribute names.</li>
+                <li>Forgetting required attribute values.</li>
+                <li>Using the same id on multiple elements.</li>
+                <li>Using an incorrect image or link path.</li>
+                <li>Assuming every attribute works with every element.</li>
+            </ul>
+
+    <hr>
+
+    <p>Create a webpage using href, src, alt, title, id, class and style attributes.</p>
+
+    <form action="../output.php" method="post" target="_blank">
+        <textarea name="mcg" id="mcg" rows="10" cols="50">
+            <!DOCTYPE html>
+            <html lang="en">
+                <head>
+                    <title>HTML Attributes</title>
+                </head>
+                <body>
+
+                    <h1 id="main-title" style="color:blue;">
+                        Learning HTML Attributes
+                    </h1>
+
+                    <p class="info" title="Additional information">
+                        Attributes provide extra information.
+                    </p>
+
+                    <img src="https://placehold.co/200x120"
+                        alt="Sample image"
+                        width="200"
+                        height="120">
+
+                    <br><br>
+
+                    <a href="https://www.google.com"
+                        target="_blank"
+                        rel="noopener">
+                            Visit Google
+                    </a>
+
+                </body>
+            </html>
+        </textarea>
+        <br>
+        <button type="submit" name="runHtml">Run</button>
+    </form>
+
+    <hr>
+
+    <strong>Remember:</strong>
+    Attributes provide additional information or functionality to HTML elements. They are written inside the opening tag.
+    <br><br><br>
 
     `;
 
@@ -1874,39 +2880,313 @@ function renderAttributes(content){
 function renderSemantic(content){
     content.innerHTML = 
     `
-    <h1>HTML Semantic Elements</h1><br>
+    <h1>HTML Semantic Elements</h1>
 
-    <p>Semantic HTML elements clearly describe the purpose of their content.</p><br>
+    <p>Semantic HTML elements clearly describe the meaning and purpose of the content they contain. They help browsers, developers, search engines and assistive technologies understand webpage structure.</p>
 
-    <p>Instead of using &lt;div&gt; for everything, semantic elements help organize a webpage into meaningful sections.</p><br>
+    <hr>
 
-    <p>Common semantic elements include:</p><br>
+    <h3>1. What Are Semantic Elements?</h3>
 
-    <p>&lt;header&gt; Header content &lt;/header&gt;</p><br>
+    <p>Semantic elements are HTML elements that describe the role of their content.</p>
 
-    <p>&lt;nav&gt; Navigation links &lt;/nav&gt;</p><br>
+    <p>For example, the header element represents introductory content, while the footer element represents footer information.</p>
 
-    <p>&lt;main&gt; Main content &lt;/main&gt;</p><br>
+    <hr>
 
-    <p>&lt;section&gt; A section of content &lt;/section&gt;</p><br>
+    <h3>2. What Are Non-Semantic Elements?</h3>
 
-    <p>&lt;article&gt; An article &lt;/article&gt;</p><br>
+    <p>Non-semantic elements do not describe the specific meaning of their content.</p>
 
-    <p>&lt;footer&gt; Footer content &lt;/footer&gt;</p><br><br>
-
-    <h3>Why Use Semantic HTML?</h3>
-
-    <p>Semantic elements make your webpage:</p>
+    <p>Common examples are:</p>
 
     <ul>
-        <li>Easier to understand</li>
-        <li>Easier to maintain</li>
-        <li>More accessible</li>
-        <li>Better organized</li>
+        <li><strong>div:</strong> A general block-level container.</li>
+        <li><strong>span:</strong> A general inline container.</li>
     </ul>
-    <br>
 
-    <p>Using semantic HTML is an important part of writing clean and meaningful webpages.</p> <br><br><br>
+    <pre>
+        &lt;div&gt;
+            &lt;h2&gt;About Us&lt;/h2&gt;
+            &lt;p&gt;Welcome to our website.&lt;/p&gt;
+        &lt;/div&gt;
+    </pre>
+
+    <p>The div groups content but does not describe the specific meaning of that section.</p>
+
+    <hr>
+
+    <h3>3. Header Element</h3>
+
+    <p>The header element represents introductory content for a page or a section. It may contain a logo, heading or navigation-related content.</p>
+
+    <pre>
+        &lt;header&gt;
+            &lt;h1&gt;My Website&lt;/h1&gt;
+            &lt;p&gt;Welcome to my website.&lt;/p&gt;
+        &lt;/header&gt;
+    </pre>
+
+    <hr>
+
+    <h3>4. Navigation Element</h3>
+
+    <p>The nav element represents a section containing major navigation links.</p>
+
+    <pre>
+        &lt;nav&gt;
+            &lt;a href="index.html"&gt;Home&lt;/a&gt;
+            &lt;a href="about.html"&gt;About&lt;/a&gt;
+            &lt;a href="contact.html"&gt;Contact&lt;/a&gt;
+        &lt;/nav&gt;
+    </pre>
+
+    <hr>
+
+    <h3>5. Main Element</h3>
+
+    <p>The main element represents the main content of the document. A page should normally have one main element.</p>
+
+    <pre>
+        &lt;main&gt;
+            &lt;h2&gt;Main Content&lt;/h2&gt;
+            &lt;p&gt;This is the main page content.&lt;/p&gt;
+        &lt;/main&gt;
+    </pre>
+
+    <hr>
+
+    <h3>6. Section Element</h3>
+
+    <p>The section element groups related content into a thematic section. It usually has a heading.</p>
+
+    <pre>
+        &lt;section&gt;
+            &lt;h2&gt;About HTML&lt;/h2&gt;
+            &lt;p&gt;HTML structures webpages.&lt;/p&gt;
+        &lt;/section&gt;
+    </pre>
+
+    <hr>
+
+    <h3>7. Article Element</h3>
+
+    <p>The article element represents independent, self-contained content that could be distributed or reused separately.</p>
+
+    <pre>
+        &lt;article&gt;
+            &lt;h2&gt;Latest Technology News&lt;/h2&gt;
+            &lt;p&gt;Technology is changing rapidly.&lt;/p&gt;
+        &lt;/article&gt;
+    </pre>
+
+    <hr>
+
+    <h3>8. Aside Element</h3>
+
+    <p>The aside element represents content that is indirectly related to the main content, such as a sidebar or related information.</p>
+
+    <pre>
+        &lt;aside&gt;
+            &lt;h3&gt;Related Articles&lt;/h3&gt;
+            &lt;p&gt;Read more about web development.&lt;/p&gt;
+        &lt;/aside&gt;
+    </pre>
+
+    <hr>
+
+    <h3>9. Footer Element</h3>
+
+    <p>The footer element represents footer information for a page or a section. It may contain copyright details, contact information or related links.</p>
+
+    <pre>
+        &lt;footer&gt;
+            &lt;p&gt;Copyright 2026 My Website.&lt;/p&gt;
+        &lt;/footer&gt;
+    </pre>
+
+    <hr>
+
+    <h3>10. Figure and Figcaption</h3>
+
+    <p>The figure element groups self-contained content, such as an image, diagram or illustration. The figcaption element provides a caption for it.</p>
+
+    <pre>
+        &lt;figure&gt;
+            &lt;img src="nature.jpg" alt="Green forest"&gt;
+            &lt;figcaption&gt;
+                A beautiful green forest.
+            &lt;/figcaption&gt;
+        &lt;/figure&gt;
+    </pre>
+
+    <hr>
+
+    <h3>11. Details and Summary Elements</h3>
+
+    <p>The details element creates a disclosure section that users can open or close. The summary element provides its visible heading.</p>
+
+    <pre>
+        &lt;details&gt;
+            &lt;summary&gt;What is HTML?&lt;/summary&gt;
+            &lt;p&gt;HTML structures webpages.&lt;/p&gt;
+        &lt;/details&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <details>
+        <summary>What is HTML?</summary>
+        <p>HTML structures webpages.</p>
+    </details>
+
+    <hr>
+
+    <h3>7. Complete Semantic HTML Layout</h3>
+
+    <p>The following example demonstrates how different semantic elements can work together to organize a webpage.</p>
+
+    <pre>
+        &lt;header&gt;
+            &lt;h1&gt;My Website&lt;/h1&gt;
+        &lt;/header&gt;
+
+        &lt;nav&gt;
+            &lt;a href="#home"&gt;Home&lt;/a&gt;
+            &lt;a href="#about"&gt;About&lt;/a&gt;
+        &lt;/nav&gt;
+
+        &lt;main&gt;
+            &lt;section id="home"&gt;
+                &lt;h2&gt;Welcome&lt;/h2&gt;
+                &lt;p&gt;Welcome to my website.&lt;/p&gt;
+            &lt;/section&gt;
+
+            &lt;article&gt;
+                &lt;h2&gt;Latest News&lt;/h2&gt;
+                &lt;p&gt;This is an article.&lt;/p&gt;
+            &lt;/article&gt;
+
+            &lt;aside&gt;
+                Related information
+            &lt;/aside&gt;
+        &lt;/main&gt;
+
+        &lt;footer&gt;
+            Copyright 2026
+        &lt;/footer&gt;
+    </pre>
+
+    <hr>
+
+    <h3>13. Semantic vs Non-Semantic Elements</h3>
+
+            <table border="1">
+                <tr>
+                    <th>Semantic Elements</th>
+                    <th>Non-Semantic Elements</th>
+                </tr>
+                <tr>
+                    <td>header</td>
+                    <td>div</td>
+                </tr>
+                <tr>
+                    <td>nav</td>
+                    <td>span</td>
+                </tr>
+                <tr>
+                    <td>main</td>
+                    <td>div</td>
+                </tr>
+                <tr>
+                    <td>article</td>
+                    <td>div</td>
+                </tr>
+                <tr>
+                    <td>section</td>
+                    <td>div</td>
+                </tr>
+            </table>
+
+    <hr>
+
+    <h3>14. Advantages of Semantic HTML</h3>
+
+            <ul>
+                <li>Improves webpage structure and organization.</li>
+                <li>Makes HTML easier for developers to understand.</li>
+                <li>Supports accessibility and screen reader navigation.</li>
+                <li>Helps search engines understand webpage content.</li>
+                <li>Makes large websites easier to maintain.</li>
+            </ul>
+
+    <hr>
+
+    <h3>15. Common Mistakes</h3>
+
+            <ul>
+                <li>Using section for every generic container.</li>
+                <li>Using nav for every group of links instead of major navigation sections.</li>
+                <li>Using article for content that is not independent or self-contained.</li>
+                <li>Using main for repeated page content such as site-wide headers and footers.</li>
+                <li>Choosing semantic elements only for their default appearance.</li>
+            </ul>
+
+    <hr>
+
+    <p>Create a simple webpage using header, nav, main, section, article, aside and footer.</p>
+
+    <form action="../output.php" method="post" target="_blank">
+        <textarea name="mcg" id="mcg" rows="10" cols="50">
+            <!DOCTYPE html>
+            <html>
+                <head>
+                    <title>Semantic HTML</title>
+                </head>
+                <body>
+
+                    <header>
+                        <h1>My Website</h1>
+                    </header>
+
+                    <nav>
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                    </nav>
+
+                    <main>
+                        <section id="home">
+                            <h2>Welcome</h2>
+                            <p>Welcome to my website.</p>
+                        </section>
+
+                        <article id="about">
+                            <h2>About Us</h2>
+                            <p>We are learning HTML.</p>
+                        </article>
+
+                        <aside>
+                            <h3>Related Information</h3>
+                            <p>Learn more about web development.</p>
+                        </aside>
+                    </main>
+
+                    <footer>
+                        <p>Copyright 2026</p>
+                    </footer>
+
+                </body>
+            </html>
+        </textarea>
+        <br>
+        <button type="submit" name="runHtml">Run</button>
+    </form>
+
+    <hr>
+
+    <strong>Remember:</strong>
+    Semantic elements describe the meaning and role of webpage content. Use them to create a clear, meaningful HTML structure.
+    <br><br><br>
 
     `;
 
@@ -1916,35 +3196,234 @@ function renderSemantic(content){
 function renderComments(content){
     content.innerHTML = 
     `
-    <h1>HTML Comments</h1><br>
+    <h1>HTML Comments</h1>
 
-    <p>Comments are notes written inside HTML code. They are not displayed on the webpage.</p><br>
+    <p>HTML comments are used to add notes and explanations inside HTML source code. They help developers understand, organize and maintain their code.</p>
 
-    <p>HTML comments are written like this:</p>
+    <hr>
 
-    <p>&lt;!-- This is a comment --&gt;</p><br>
+    <h3>1. What Are HTML Comments?</h3>
 
-    <p>You can also write comments across multiple lines:</p>
+    <p>Comments are text written inside special HTML comment symbols. Browsers do not display comments as normal webpage content.</p>
+
+    <p>Comments are useful for:</p>
+
+    <ul>
+        <li>Explaining sections of code.</li>
+        <li>Providing notes for other developers.</li>
+        <li>Organizing large HTML documents.</li>
+        <li>Temporarily disabling parts of HTML.</li>
+        <li>Making source code easier to understand.</li>
+    </ul>
+
+    <hr>
+
+    <h3>2. HTML Comment Syntax</h3>
+
+    <p>HTML comments begin with &lt;!-- and end with --&gt;.</p>
+
+    <pre>&lt;!-- This is an HTML comment --&gt;</pre>
+
+    <p>Everything between the opening and closing comment symbols is treated as a comment.</p>
+
+    <hr>
+
+    <h3>3. Single-Line Comments</h3>
+
+    <p>A single-line comment contains a short explanation written on one line.</p>
+
+    <pre>
+        &lt;!-- Main heading --&gt;
+        &lt;h1&gt;Welcome to My Website&lt;/h1&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <h1>Welcome to My Website</h1>
+
+    <p>The comment is ignored during normal rendering, so only the heading is displayed.</p>
+
+    <hr>
+
+    <h3>4. Multi-Line Comments</h3>
+
+    <p>Comments can also contain multiple lines. This is useful when writing longer explanations.</p>
 
     <pre>
         &lt;!--
-        This is a
-        multi-line comment.
+            This is a multi-line comment.
+            It explains the main section
+            of this webpage.
         --&gt;
-    </pre><br>
 
-    <h3>Why Use Comments?</h3>
+        &lt;h2&gt;About Us&lt;/h2&gt;
+    </pre>
 
-    <p>Comments can help you:</p>
+    <hr>
+
+    <h3>5. Hiding HTML Elements Using Comments</h3>
+
+    <p>You can temporarily prevent an HTML element from being displayed by placing it inside a comment.</p>
+
+    <pre>
+        &lt;h1&gt;My Website&lt;/h1&gt;
+
+        &lt;!--
+        &lt;p&gt;This paragraph is hidden.&lt;/p&gt;
+        --&gt;
+
+        &lt;p&gt;This paragraph is visible.&lt;/p&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <h1>My Website</h1>
+    <p>This paragraph is visible.</p>
+
+    <p>The first paragraph is not displayed because it is inside the comment.</p>
+
+    <strong>Important:</strong>
+    Comments do not provide security. Users can inspect the page source and read comments. Never store passwords or confidential information inside HTML comments.
+
+    <hr>
+
+    <h3>6. Using Comments to Organize Code</h3>
+
+    <p>Developers often use comments to identify different sections of a webpage.</p>
+
+    <pre>
+        &lt;!-- Website Header --&gt;
+        &lt;header&gt;
+            &lt;h1&gt;My Website&lt;/h1&gt;
+        &lt;/header&gt;
+
+        &lt;!-- Main Content --&gt;
+        &lt;main&gt;
+            &lt;p&gt;Welcome to my website.&lt;/p&gt;
+        &lt;/main&gt;
+
+        &lt;!-- Website Footer --&gt;
+        &lt;footer&gt;
+            &lt;p&gt;Copyright 2026&lt;/p&gt;
+        &lt;/footer&gt;
+    </pre>
+
+    <hr>
+
+    <h3>7. HTML Comments and Whitespace</h3>
+
+    <p>Comments can appear between HTML elements. They do not normally create visible content on the webpage.</p>
+
+    <pre>
+        &lt;p&gt;First paragraph.&lt;/p&gt;
+
+        &lt;!-- This comment explains the next section --&gt;
+
+        &lt;p&gt;Second paragraph.&lt;/p&gt;
+    </pre>
+
+    <hr>
+
+    <h3>8. Important Rules for HTML Comments</h3>
 
     <ul>
-        <li>Explain your code</li>
-        <li>Organize large HTML files</li>
-        <li>Leave notes for yourself</li>
-        <li>Temporarily disable code</li>
-    </ul><br>
+        <li>Start comments with &lt;!--.</li>
+        <li>End comments with --&gt;.</li>
+        <li>Comments can contain multiple lines.</li>
+        <li>Comments are not displayed as normal page content.</li>
+        <li>Avoid placing sensitive information inside comments.</li>
+        <li>Avoid unnecessary comments.</li>
+        <li>Do not use nested HTML comments.</li>
+    </ul>
 
-    <p>Comments are useful when working on larger projects or working with other developers.</p><br><br><br>
+    <hr>
+
+    <h3>9. Common Mistakes</h3>
+
+    <h4>Incorrect Syntax</h4>
+
+    <pre>&lt;! This is not correct comment syntax &gt;</pre>
+
+    <h4>Correct Syntax</h4>
+
+    <pre>&lt;!-- This is a correct comment --&gt;</pre>
+
+    <p>Always use the correct opening and closing comment symbols.</p>
+
+    <hr>
+
+    <h3>10. Comments vs Visible HTML Content</h3>
+
+            <table border="1">
+                <tr>
+                    <th>HTML Comments</th>
+                    <th>Normal HTML Content</th>
+                </tr>
+                <tr>
+                    <td>Not displayed as normal page content.</td>
+                    <td>Displayed on the webpage.</td>
+                </tr>
+                <tr>
+                    <td>Used to explain source code.</td>
+                    <td>Used to show information to users.</td>
+                </tr>
+                <tr>
+                    <td>Written using comment symbols.</td>
+                    <td>Written using HTML elements.</td>
+                </tr>
+            </table>
+
+    <hr>
+
+    <h3>11. Best Practices</h3>
+
+            <ul>
+                <li>Write short and meaningful comments.</li>
+                <li>Explain complex sections when necessary.</li>
+                <li>Use comments to separate major sections.</li>
+                <li>Remove outdated or unnecessary comments.</li>
+                <li>Never use comments to store confidential information.</li>
+            </ul>
+
+    <hr>
+
+     <p>Create an HTML page with a main heading, a visible paragraph and a hidden paragraph using HTML comments.</p>
+
+    <form action="../output.php" method="post" target="_blank">
+        <textarea name="mcg" id="mcg" rows="10" cols="50">
+            <!DOCTYPE html>
+            <html>
+                <head>
+                    <title>HTML Comments</title>
+                </head>
+                <body>
+
+                    <!-- Main heading -->
+                    <h1>Learning HTML Comments</h1>
+
+                    <!-- Visible paragraph -->
+                    <p>Welcome to our HTML tutorial!</p>
+
+                    <!--
+                    This paragraph is hidden
+                    because it is inside a comment.
+                    <p>Hidden paragraph</p>
+                    -->
+
+                    <!-- End of webpage content -->
+
+                </body>
+            </html>
+        </textarea>
+        <br>
+        <button type="submit" name="runHtml">Run</button>
+    </form>
+
+    <hr>
+
+    <strong>Remember:</strong>
+    HTML comments help developers explain and organize source code. They are ignored during normal webpage rendering, but they are not a security feature.
+    <br><br><br>
 
     `;
 
@@ -1960,49 +3439,73 @@ function renderFormatting(content) {
 
     <p>HTML provides different tags to format text. These tags help us make text bold, italic, highlighted, underlined and more.</p>
 
+    <hr>
+    
     <h3>1. Bold Text</h3>
     <p>The &lt;b&gt; tag makes text bold.</p>
     <p><b>This is bold text.</b></p>
+
+    <hr>
 
     <h3>2. Important Text</h3>
     <p>The &lt;strong&gt; tag indicates important content. Browsers usually display it in bold.</p>
     <p><strong>This is important text.</strong></p>
 
+    <hr>
+
     <h3>3. Italic Text</h3>
     <p>The &lt;i&gt; tag displays italic text.</p>
     <p><i>This is italic text.</i></p>
+
+    <hr>
 
     <h3>4. Emphasized Text</h3>
     <p>The &lt;em&gt; tag adds emphasis to text.</p>
     <p><em>This text is emphasized.</em></p>
 
+    <hr>
+
     <h3>5. Underlined Text</h3>
     <p>The &lt;u&gt; tag underlines text.</p>
     <p><u>This text is underlined.</u></p>
+
+    <hr>
 
     <h3>6. Highlighted Text</h3>
     <p>The &lt;mark&gt; tag highlights text.</p>
     <p><mark>This text is highlighted.</mark></p>
 
+    <hr>
+
     <h3>7. Small Text</h3>
     <p>The &lt;small&gt; tag displays smaller text.</p>
     <p><small>This is small text.</small></p>
+
+    <hr>
 
     <h3>8. Deleted Text</h3>
     <p>The &lt;del&gt; tag represents deleted text.</p>
     <p><del>This text is deleted.</del></p>
 
+    <hr>
+
     <h3>9. Inserted Text</h3>
     <p>The &lt;ins&gt; tag represents inserted text.</p>
     <p><ins>This text is inserted.</ins></p>
+
+    <hr>
 
     <h3>10. Subscript Text</h3>
     <p>The &lt;sub&gt; tag displays text below the normal text line.</p>
     <p>Water formula: H<sub>2</sub>O</p>
 
+    <hr>
+
     <h3>11. Superscript Text</h3>
     <p>The &lt;sup&gt; tag displays text above the normal text line.</p>
     <p>Mathematics: 10<sup>2</sup> = 100</p>
+
+    <hr>
 
     <form action="../output.php" method="post" target="_blank">
 
@@ -2037,6 +3540,8 @@ function renderMedia(content) {
 
         <p>HTML allows us to add audio and video content directly to a webpage.</p>
 
+        <hr>
+        
         <h3>1. HTML Audio</h3>
 
         <p>The &lt;audio&gt; tag is used to add audio files to a webpage.</p>
@@ -2050,6 +3555,8 @@ function renderMedia(content) {
             <li>muted - Starts the audio muted.</li>
         </ul>
 
+        <hr>
+
         <h3>Audio Example</h3>
 
         <p>Add an audio file using the source element:</p>
@@ -2057,6 +3564,8 @@ function renderMedia(content) {
         <audio controls>
             Your browser does not support audio.
         </audio>
+
+        <hr>
 
         <h3>2. HTML Video</h3>
 
@@ -2072,13 +3581,19 @@ function renderMedia(content) {
             <li>loop - Repeats the video.</li>
         </ul>
 
+        <hr>
+
         <h3>Video Example</h3>
 
         <video width="320" height="200" controls>Your browser does not support video.</video>
 
+        <hr>
+
         <h3>3. The Source Element</h3>
 
         <p>The &lt;source&gt; tag specifies the media file location and type.</p>
+
+        <hr>
 
         <form action="../output.php" method="post" target="_blank">
 
@@ -2100,6 +3615,8 @@ function renderMedia(content) {
 
         </form>
 
+        <hr>
+
         <p>Note: To play the media, provide valid audio.mp3 and video.mp4 files in the correct location.</p>
         <br><br><br>
     `;
@@ -2114,6 +3631,8 @@ function renderIframes(content) {
 
         <p>An iframe (Inline Frame) is used to display another webpage inside the current webpage.</p>
 
+        <hr>
+        
         <h3>1. Creating an Iframe</h3>
 
         <p>The &lt;iframe&gt; tag is used to create an inline frame.</p>
@@ -2127,6 +3646,8 @@ function renderIframes(content) {
             title="Example Website">
         </iframe>
 
+        <hr>
+
         <h3>2. Iframe Attributes</h3>
 
         <ul>
@@ -2137,9 +3658,13 @@ function renderIframes(content) {
             <li>loading - Controls when the frame loads.</li>
         </ul>
 
+        <hr>
+
         <h3>3. Using an Iframe to Embed a Video</h3>
 
         <p>Iframes can also be used to embed videos from supported websites.</p>
+
+        <hr>
 
         <form action="../output.php" method="post" target="_blank">
 
@@ -2159,6 +3684,8 @@ function renderIframes(content) {
 
         </form>
 
+        <hr>
+
         <p>Note: Some websites block iframe embedding. The example website may not load on every website.</p>
         <br><br><br>
 
@@ -2175,9 +3702,13 @@ function renderBlockInline(content) {
 
         <p>HTML elements can be classified into block-level elements and inline elements.</p>
 
+        <hr>
+        
         <h3>1. Block-Level Elements</h3>
 
         <p>Block-level elements normally start on a new line and take up the available width of their container.</p>
+
+        <hr>
 
         <h3>Examples of Block Elements</h3>
 
@@ -2190,6 +3721,8 @@ function renderBlockInline(content) {
             <li>&lt;ul&gt;</li>
         </ul>
 
+        <hr>
+
         <h3>Block Example</h3>
 
         <div style="background-color: lightblue; padding: 10px;">
@@ -2200,9 +3733,13 @@ function renderBlockInline(content) {
             This is the second block element.
         </div>
 
+        <hr>
+
         <h3>2. Inline Elements</h3>
 
         <p>Inline elements normally do not start on a new line. They take up only the space needed by their content.</p>
+
+        <hr>
 
         <h3>Examples of Inline Elements</h3>
 
@@ -2215,11 +3752,15 @@ function renderBlockInline(content) {
             <li>&lt;code&gt;</li>
         </ul>
 
+        <hr>
+
         <h3>Inline Example</h3>
 
         <p>This is an <span style="color: red;">inline element</span> inside a paragraph.</p>
 
         <p>Here is another <span style="background-color: yellow;">inline example</span> inside the same paragraph.</p>
+
+        <hr>
 
         <h3>3. Difference Between Block and Inline</h3>
 
@@ -2241,7 +3782,8 @@ function renderBlockInline(content) {
                 <td>Examples: span, a, strong.</td>
             </tr>
         </table>
-        <br><br>
+
+        <hr>
 
 
         <form action="../output.php" method="post" target="_blank">
@@ -2277,12 +3819,16 @@ function renderClasses(content) {
 
         <p>Classes are mainly used to apply CSS styles to multiple elements or to select elements using JavaScript.</p>
 
+        <hr>
+        
         <h3>HTML Class Syntax</h3>
 
         <p>Use the class attribute inside an HTML opening tag.</p>
 
         <pre>&lt;element class="classname"&gt;Content&lt;/element&gt;</pre>
 
+        <hr>
+        
         <h3>Example</h3>
 
         <p>In this example, two elements use the same class name. Both elements receive the same CSS styling.</p>
@@ -2298,6 +3844,8 @@ function renderClasses(content) {
             &lt;h2 class="city"&gt;Colombo&lt;/h2&gt;
             &lt;p class="city"&gt;Colombo is a city in Sri Lanka.&lt;/p&gt;
         </pre>
+
+        <hr>
 
 
         <form action="../output.php" method="post" target="_blank">
@@ -2318,6 +3866,8 @@ function renderClasses(content) {
             <br>
             <button type="submit" name="runHtml">Run</button>
         </form>
+
+        <hr>
 
         <h3>Important Points</h3>
 
@@ -2342,10 +3892,14 @@ function renderId(content) {
 
         <p>An ID helps identify a specific element when applying CSS styles or accessing it using JavaScript.</p>
 
+        <hr>
+        
         <h3>HTML ID Syntax</h3>
 
         <pre>&lt;element id="uniqueName"&gt;Content&lt;/element&gt;</pre>
 
+        <hr>
+        
         <h3>Example</h3>
 
         <p>The following example uses an ID to style a heading.</p>
@@ -2360,6 +3914,8 @@ function renderId(content) {
 
             &lt;h1 id="main-heading"&gt;Welcome to HTML&lt;/h1&gt;
         </pre>
+
+        <hr>
 
 
         <form action="../output.php" method="post" target="_blank">
@@ -2378,11 +3934,15 @@ function renderId(content) {
             <button type="submit" name="runHtml">Run</button>
         </form>
 
+        <hr>
+
         <h3>Using ID with JavaScript</h3>
 
         <p>JavaScript can access an element using the getElementById() method.</p>
 
         <pre>document.getElementById("demo");</pre>
+
+        <hr>
 
         <h3>Important Points</h3>
         
@@ -2407,6 +3967,8 @@ function renderDiv(content) {
 
         <p>It is commonly used to organize webpage layouts and apply CSS styles to groups of elements.</p>
 
+        <hr>
+        
         <h3>HTML Div Syntax</h3>
 
         <pre>
@@ -2414,6 +3976,8 @@ function renderDiv(content) {
                 Content goes here
             &lt;/div&gt;
         </pre>
+
+        <hr>
 
         <h3>Example</h3>
 
@@ -2425,6 +3989,8 @@ function renderDiv(content) {
                 &lt;p&gt;Welcome to our website.&lt;/p&gt;
             &lt;/div&gt;
         </pre>
+
+        <hr>
 
         <form action="../output.php" method="post" target="_blank">
             <textarea name="mcg" id="mcg" rows="10" cols="50">
@@ -2440,6 +4006,8 @@ function renderDiv(content) {
             <br>
             <button type="submit" name="runHtml">Run</button>
         </form>
+
+        <hr>
 
         <h3>Important Points</h3>
         
@@ -2464,10 +4032,14 @@ function renderSpan(content) {
 
         <p>It is mainly used to apply styles to specific words or sections inside a sentence.</p>
 
+        <hr>
+        
         <h3>HTML Span Syntax</h3>
 
         <pre>&lt;span&gt;Content goes here&lt;/span&gt;</pre>
 
+        <hr>
+        
         <h3>Example</h3>
 
         <p>The following example changes the color of a single word.</p>
@@ -2479,6 +4051,8 @@ function renderSpan(content) {
                 is interesting.
             &lt;/p&gt;
         </pre>
+
+        <hr>
 
         <form action="../output.php" method="post" target="_blank">
             <textarea name="mcg" id="mcg" rows="8" cols="50">
@@ -2492,6 +4066,8 @@ function renderSpan(content) {
             <br>
             <button type="submit" name="runHtml">Run</button>
         </form>
+
+        <hr>
 
         <h3>Important Points</h3>
 
@@ -2516,10 +4092,14 @@ function renderEntities(content) {
 
         <p>Some characters have special meanings in HTML. Entities help display these characters correctly.</p>
 
+        <hr>
+        
         <h3>Why Do We Need HTML Entities?</h3>
 
         <p>The less-than symbol (&lt;) is used to start an HTML tag. If we want to display it as normal text, we should use an HTML entity.</p>
 
+        <hr>
+        
         <h3>Example</h3>
 
         <pre>
@@ -2529,6 +4109,8 @@ function renderEntities(content) {
             &lt;p&gt;&amp;copy; 2026 My Website&lt;/p&gt;
         </pre>
 
+        <hr>
+        
         <h3>Common HTML Entities</h3>
 
         <table border="1">
@@ -2572,7 +4154,8 @@ function renderEntities(content) {
                 <td>&reg;</td>
             </tr>
         </table>
-        <br><br>
+
+        <hr>
 
         <form action="../output.php" method="post" target="_blank">
             <textarea name="mcg" id="mcg" rows="10" cols="50">
@@ -2590,6 +4173,8 @@ function renderEntities(content) {
             <br>
             <button type="submit" name="runHtml">Run</button>
         </form>
+
+        <hr>
 
         <h3>Important Points</h3>
 
@@ -2614,6 +4199,8 @@ function renderSymbols(content) {
 
         <p>They can represent currency, mathematics, arrows, and other special characters.</p>
 
+        <hr>
+        
         <h3>Example</h3>
 
         <pre>
@@ -2623,6 +4210,8 @@ function renderSymbols(content) {
             &lt;p&gt;Arrow: &amp;rarr;&lt;/p&gt;
             &lt;p&gt;Check: &amp;#10003;&lt;/p&gt;
         </pre>
+
+        <hr>
 
         <h3>Common HTML Symbols</h3>
 
@@ -2668,7 +4257,8 @@ function renderSymbols(content) {
                 <td>Right Arrow</td>
             </tr>
         </table>
-        <br><br>
+
+        <hr>
 
         <form action="../output.php" method="post" target="_blank">
             <textarea name="mcg" id="mcg" rows="10" cols="50">
@@ -2688,6 +4278,8 @@ function renderSymbols(content) {
             <br>
             <button type="submit" name="runHtml">Run</button>
         </form>
+
+        <hr>
 
         <h3>Important Points</h3>
 
@@ -2773,3 +4365,4 @@ document.querySelectorAll('.linkb').forEach(link => {
 
 const content = document.getElementById('portalContent');
 renderHome(content);
+
