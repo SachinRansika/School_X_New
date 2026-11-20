@@ -529,12 +529,10 @@ function renderDocument(content) {
 
             <hr>
 
-            <h3>8. Try It Yourself</h3>
-
             <p>Create a complete HTML document using the correct structure. Add a title, heading and paragraph.</p>
 
             <form action="../output.php" method="post" target="_blank">
-                <textarea name="mcg" id="mcg" rows="16" cols="50">
+                <textarea name="mcg" id="mcg" rows="10" cols="50">
                     <!DOCTYPE html>
                     <html lang="en">
                         <head>
@@ -566,43 +564,197 @@ function renderDocument(content) {
 function renderHedings(content){
     content.innerHTML = 
     `
-    <h1>HTML Headings</h1><br>
-    
-    <p>Headings are used to give titles and organize the content of a webpage.</p>
-    
-    <p>HTML provides six levels of headings:</p>
+        <h1>HTML Headings</h1>
 
-    <form action="../output.php" method="post" target="_blank">
-        <textarea name="mcg" id="mcg" rows="10" cols="50">
-            <h1>Main Heading</h1>
-            <h2>Heading 2</h2>
-            <h3>Heading 3</h3>
-            <h4>Heading 4</h4>
-            <h5>Heading 5</h5>
-            <h6>Heading 6</h6>
-        </textarea>
-        <br>
-        <button type="submit" name="runHtml">Run</button>
-    </form><br>
+        <p>HTML headings are used to define titles and subtitles on a webpage. They help organize content into different sections and make information easier to understand.</p>
 
-    <p>&lt;h1&gt; is the largest and most important heading, while &lt;h6&gt; is the smallest.</p><br>
-    
-    <h3>Example</h3>
+        <p>HTML provides six heading levels, starting from &lt;h1&gt; (the most important heading) to &lt;h6&gt; (the least important heading).</p>
 
-    <form action="../output.php" method="post" target="_blank">
-        <textarea name="mcg" id="mcg" rows="10" cols="50">
-            <h1>Web Development</h1>
-            <h2>HTML</h2>
-            <h3>HTML Basics</h3>
-        </textarea>
-        <br>
-        <button type="submit" name="runHtml">Run</button>
-    </form><br>
+        <hr>
 
-    <p>Use headings to organize your webpage into clear sections.</p>
-    
-    <p>Tip: Normally, use one main &lt;h1&gt; for the main page title and use &lt;h2&gt; and &lt;h3&gt; for sub-sections.</p>
-    <br><br><br>
+        <h3>1. What Are HTML Headings?</h3>
+
+        <p>Headings are HTML elements used to introduce topics and sections of a webpage. They help users quickly understand what each section is about.</p>
+
+        <p>Headings also create a logical structure for webpage content, making it easier for users and search engines to understand the information.</p>
+
+        <strong>Remember:</strong>
+        HTML provides six heading elements:
+        &lt;h1&gt;, &lt;h2&gt;, &lt;h3&gt;, &lt;h4&gt;, &lt;h5&gt; and &lt;h6&gt;.
+
+        <hr>
+
+        <h3>2. Six Levels of HTML Headings</h3>
+
+        <p>Each heading level represents a different level of importance in the content hierarchy.</p>
+
+        <table border="1">
+            <tr>
+                <th>Heading</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>&lt;h1&gt;</td>
+                <td>Main heading of the page.</td>
+            </tr>
+            <tr>
+                <td>&lt;h2&gt;</td>
+                <td>Major section heading.</td>
+            </tr>
+            <tr>
+                <td>&lt;h3&gt;</td>
+                <td>Subsection heading under h2.</td>
+            </tr>
+            <tr>
+                <td>&lt;h4&gt;</td>
+                <td>Subsection under h3.</td>
+            </tr>
+            <tr>
+                <td>&lt;h5&gt;</td>
+                <td>Lower-level heading.</td>
+            </tr>
+            <tr>
+                <td>&lt;h6&gt;</td>
+                <td>Lowest-level heading.</td>
+            </tr>
+        </table>
+
+        <br><hr>
+
+        <h3>3. HTML Heading Example</h3>
+
+        <p>The following example demonstrates all six heading levels in one HTML document.</p>
+
+        <pre>
+            &lt;h1&gt;Main Heading&lt;/h1&gt;
+            &lt;h2&gt;Second Heading&lt;/h2&gt;
+            &lt;h3&gt;Third Heading&lt;/h3&gt;
+            &lt;h4&gt;Fourth Heading&lt;/h4&gt;
+            &lt;h5&gt;Fifth Heading&lt;/h5&gt;
+            &lt;h6&gt;Sixth Heading&lt;/h6&gt;
+        </pre>
+
+        <h4>Output:</h4>
+
+        <h1>Main Heading</h1>
+        <h2>Second Heading</h2>
+        <h3>Third Heading</h3>
+        <h4>Fourth Heading</h4>
+        <h5>Fifth Heading</h5>
+        <h6>Sixth Heading</h6>
+
+        <p>As shown above, browsers normally display different heading levels with different font sizes and styles. The h1 heading is usually the largest, while h6 is usually the smallest.</p>
+
+        <strong>Important:</strong>
+        The default heading sizes are provided by the browser. You can change their appearance using CSS.
+
+        <hr>
+
+        <h3>4. Understanding the Heading Hierarchy</h3>
+
+        <p>Headings should be arranged in a logical order. A webpage normally starts with its main heading, followed by section headings and smaller subsections.</p>
+
+        <pre>
+            &lt;h1&gt;Web Development&lt;/h1&gt;
+
+            &lt;h2&gt;HTML&lt;/h2&gt;
+                &lt;h3&gt;HTML Introduction&lt;/h3&gt;
+                &lt;h3&gt;HTML Elements&lt;/h3&gt;
+
+            &lt;h2&gt;CSS&lt;/h2&gt;
+                &lt;h3&gt;CSS Introduction&lt;/h3&gt;
+                &lt;h3&gt;CSS Selectors&lt;/h3&gt;
+
+            &lt;h2&gt;JavaScript&lt;/h2&gt;
+                &lt;h3&gt;JavaScript Basics&lt;/h3&gt;
+        </pre>
+
+        <p>Here, Web Development is the main topic. HTML, CSS and JavaScript are major sections. Their individual concepts are subsections.</p>
+
+        <p>Following a logical heading order helps readers understand the relationship between different sections of a webpage.</p>
+
+        <hr>
+
+        <h3>5. Importance of HTML Headings</h3>
+
+        <p>HTML headings provide several benefits:</p>
+
+            <ul>
+                <li>
+                    <strong>Content Organization:</strong>
+                    They divide webpage content into meaningful sections.
+                </li>
+                <li>
+                    <strong>Readability:</strong>
+                    They help users scan a webpage and find information quickly.
+                </li>
+                <li>
+                    <strong>Accessibility:</strong>
+                    Screen readers can use headings to help users
+                    navigate different sections.
+                </li>
+                <li>
+                    <strong>SEO:</strong>
+                    Descriptive headings help search engines
+                    understand the structure and topics of a page.
+                </li>
+                <li>
+                    <strong>Navigation:</strong>
+                    Proper heading structures make long pages easier
+                    to explore.
+                </li>
+            </ul>
+
+        <hr>
+        
+        <h3>6. Best Practices for HTML Headings</h3>
+
+        <ul>
+            <li>Use meaningful and descriptive heading text.</li>
+            <li>Start with a suitable main heading.</li>
+            <li>Organize sections using h2, h3 and other levels.</li>
+            <li>Keep the heading order logical.</li>
+            <li>Do not use heading tags only for styling.</li>
+            <li>Use CSS to control the visual appearance.</li>
+            <li>Avoid unnecessary or empty headings.</li>
+        </ul>
+
+        <hr>
+
+        <p>Create a webpage using all six heading levels. Add a paragraph below some headings and experiment with the structure.</p>
+
+        <form action="../output.php" method="post" target="_blank">
+            <textarea name="mcg" id="mcg" rows="10" cols="50">
+                <!DOCTYPE html>
+                <html>
+                    <head>
+                        <title>HTML Headings Example</title>
+                    </head>
+                    <body>
+
+                        <h1>Web Development</h1>
+
+                        <p>Learn the basics of web development.</p>
+
+                        <h2>HTML</h2>
+                        <p>HTML creates webpage structure.</p>
+
+                        <h3>HTML Headings</h3>
+
+                        <h4>Heading Levels</h4>
+
+                        <h5>Important Concepts</h5>
+
+                        <h6>Smallest Heading</h6>
+
+                    </body>
+                </html>
+            </textarea>
+            <br>
+            <button type="submit" name="runHtml">Run</button>
+
+        </form>
+        <br><br><br>
     
     `;
 }
@@ -611,53 +763,214 @@ function renderHedings(content){
 function renderParagraphs(content){
     content.innerHTML = 
     `
-    <h1>HTML Paragraphs</h1><br>
+    <h1>HTML Paragraphs</h1>
+
+    <p>HTML paragraphs are used to display blocks of text on a webpage. They help organize information into readable sections.</p>
+
+    <hr>
+
+    <h3>1. What Are HTML Paragraphs?</h3>
+
+    <p>The HTML paragraph element is represented by the &lt;p&gt; tag. It defines a paragraph of text. Browsers normally add some space before and after each paragraph.</p>
+
+    <pre>
+        &lt;p&gt;This is my first paragraph.&lt;/p&gt;
+        &lt;p&gt;This is my second paragraph.&lt;/p&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <p>This is my first paragraph.</p>
+    <p>This is my second paragraph.</p>
+
+    <hr>
+
+    <h3>2. Paragraph Opening and Closing Tags</h3>
+
+    <p>A paragraph normally has an opening tag, content and a closing tag.</p>
+
+    <pre>
+        &lt;p&gt;Learning HTML is interesting.&lt;/p&gt;
+    </pre>
+   
+    <ul>
+        <li>&lt;p&gt; - Opening tag.</li>
+        <li>Learning HTML is interesting. - Content.</li>
+        <li>&lt;/p&gt; - Closing tag.</li>
+    </ul>
+
+    <hr>
+
+    <h3>3. HTML Paragraphs and Automatic Spacing</h3>
+
+    <p>Browsers automatically display paragraphs as separate blocks and normally add vertical margins.</p>
+
+    <pre>
+        &lt;p&gt;First paragraph.&lt;/p&gt;
+        &lt;p&gt;Second paragraph.&lt;/p&gt;
+        &lt;p&gt;Third paragraph.&lt;/p&gt;
+    </pre>
+
+    <p>You do not need to add extra spaces between paragraph tags to separate them visually.</p>
+
+    <hr>
+
+    <h3>4. HTML Line Breaks</h3>
+
+    <p>The &lt;br&gt; element creates a line break. It moves the following content to a new line without starting a new paragraph.</p>
+
+    <pre>
+        &lt;p&gt;
+            My name is John.&lt;br&gt;
+            I am learning HTML.&lt;br&gt;
+            Welcome to my webpage!
+            &lt;/p&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <p>
+        My name is John.<br>
+        I am learning HTML.<br>
+        Welcome to my webpage!
+    </p>
     
-    <p>The &lt;p&gt; element is used to create paragraphs in HTML.</p><br>
+    <strong>Remember:</strong>
+    The br element is an empty element. It does not need a separate closing tag.
+
+    <hr>
+
+    <h3>5. HTML Horizontal Rules</h3>
+
+    <p>The &lt;hr&gt; element creates a thematic br between sections of content. Browsers normally display it as a horizontal line.</p>
+
+    <pre>
+        &lt;h2&gt;Introduction&lt;/h2&gt;
+        &lt;p&gt;This is the introduction section.&lt;/p&gt;
+
+        &lt;hr&gt;
+
+        &lt;h2&gt;Conclusion&lt;/h2&gt;
+        &lt;p&gt;This is the conclusion section.&lt;/p&gt;
+    </pre>
+          
+    <h4>Output:</h4>
+
+    <h2>Introduction</h2>
+    <p>This is the introduction section.</p>
+    <hr>
+    <h2>Conclusion</h2>
+    <p>This is the conclusion section.</p>
+
+    <hr>
+
+    <h3>6. HTML Preformatted Text</h3>
+
+    <p>The &lt;pre&gt; element displays text while preserving spaces and line breaks as written in the HTML source.</p>
+
+    <pre>
+        &lt;pre&gt;
+            Name: John
+            Age:  20
+            City: Colombo
+        &lt;/pre&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <pre>
+        Name: John
+        Age:  20
+        City: Colombo
+    </pre>
+
+    <p>Unlike normal paragraph text, the pre element preserves consecutive spaces and line breaks. Browsers commonly display it using a monospace font.</p>
+
+    <hr>
+
+    <h3>7. Difference Between p, br, hr and pre</h3>
+
+            <table border="1">
+                <tr>
+                    <th>Element</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td>&lt;p&gt;</td>
+                    <td>Defines a paragraph.</td>
+                </tr>
+                <tr>
+                    <td>&lt;br&gt;</td>
+                    <td>Creates a line break.</td>
+                </tr>
+                <tr>
+                    <td>&lt;hr&gt;</td>
+                    <td>Creates a thematic break.</td>
+                </tr>
+                <tr>
+                    <td>&lt;pre&gt;</td>
+                    <td>Preserves spaces and line breaks.</td>
+                </tr>
+            </table>
+
+    <hr>
+
+    <h3>8. Best Practices</h3>
+
+            <ul>
+                <li>Use paragraphs to organize related text.</li>
+                <li>Keep paragraphs clear and readable.</li>
+                <li>Use br only when a line break is meaningful.</li>
+                <li>Use CSS for spacing and alignment.</li>
+                <li>Use pre when preserving whitespace is important.</li>
+            </ul>
+
+    <hr>
+
+    <p>Create a webpage with two paragraphs, a line break, a horizontal rule and a preformatted text section.</p>
 
     <form action="../output.php" method="post" target="_blank">
         <textarea name="mcg" id="mcg" rows="10" cols="50">
-                
-            <p>This is my first paragraph.</p>
-               
+            <!DOCTYPE html>
+            <html>
+                <head>
+                    <title>HTML Paragraphs</title>
+                </head>
+                <body>
+
+                    <h1>My Introduction</h1>
+
+                    <p>My name is Alex.</p>
+
+                    <p>
+                        I am a student.<br>
+                        I enjoy learning web development.
+                    </p>
+
+                    <hr>
+
+                    <h2>My Details</h2>
+
+                    <pre>
+                        Name: Alex
+                        Age:  20
+                        City: Galle
+                    </pre>
+
+                </body>
+            </html>
         </textarea>
         <br>
         <button type="submit" name="runHtml">Run</button>
-    </form><br>
+    </form>
 
-    <p>You can create multiple paragraphs by using multiple &lt;p&gt; elements.</p><br>
+    <hr>
 
-    <form action="../output.php" method="post" target="_blank">
-        <textarea name="mcg" id="mcg" rows="10" cols="50">
+            
+    <strong>Remember:</strong>
+    Use p for paragraphs, br for line breaks, hr for thematic breaks and pre for preformatted text.
+    <br><br><br>
 
-            <p>HTML is used to create webpages.</p>
-            <p>CSS is used to style webpages.</p>
-               
-        </textarea>
-        <br>
-        <button type="submit" name="runHtml">Run</button>
-    </form><br>
-
-    <p>The browser automatically displays each paragraph on a new line.</p>
-    <br>
-    
-    <h3>Line Breaks</h3>
-    
-    <p>The &lt;br&gt; tag is used to create a line break.</p>
-
-    <form action="../output.php" method="post" target="_blank">
-        <textarea name="mcg" id="mcg" rows="10" cols="50">
-
-            Hello<br>
-            Welcome to SchoolX
-               
-        </textarea>
-        <br>
-        <button type="submit" name="runHtml">Run</button>
-        </form><br>
-
-    <p>The &lt;br&gt; element does not need a closing tag.</p><br><br><br>
-    
     `;
 }
 
@@ -665,33 +978,296 @@ function renderParagraphs(content){
 function renderLinks(content){
     content.innerHTML = 
     `
-    <h1>HTML Links</h1><br>
+    <h1>HTML Links</h1>
 
-    <p>Links allow users to move from one webpage to another webpage or website.</p>
+    <p>HTML links allow users to navigate from one webpage to another webpage or resource. Links are also known as hyperlinks.</p>
 
-    <p>The &lt;a&gt; element is used to create a link.</p><br>
+    <p>By clicking a link, users can open websites, visit another page, send an email or move to a particular section of the same webpage.</p>
+
+    <hr>
+
+    <h3>1. What Are HTML Links?</h3>
+
+    <p>HTML links are created using the anchor element, represented by the &lt;a&gt; tag.</p>
+
+    <p>The href attribute specifies the destination of the link.</p>
+
+    <pre>
+        &lt;a href="https://www.google.com"&gt;
+            Visit Google
+        &lt;/a&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <a href="https://www.google.com" target="_blank">
+        Visit Google
+    </a>
+
+    <p>When a user clicks the link, the browser navigates to the destination specified by href.</p>
+
+    <hr>
+
+    <h3>2. Understanding the Anchor Element</h3>
+
+    <pre>
+        &lt;a href="https://example.com"&gt;
+            Visit Website
+        &lt;/a&gt;
+    </pre>
+
+    <ul>
+        <li>&lt;a&gt; - Opening anchor tag.</li>
+        <li>href - Specifies the destination.</li>
+        <li>Visit Website - Clickable link text.</li>
+        <li>&lt;/a&gt; - Closing anchor tag.</li>
+    </ul>
+
+    <hr>
+
+    <h3>3. Absolute URLs</h3>
+
+    <p>An absolute URL contains the complete web address of a resource, including its protocol and domain.</p>
+
+    <pre>
+        &lt;a href="https://www.wikipedia.org"&gt;
+            Visit Wikipedia
+        &lt;/a&gt;
+    </pre>
+
+    <p>Absolute URLs are commonly used to link to external websites.</p>
+
+    <hr>
+
+    <h3>4. Relative URLs</h3>
+
+    <p>A relative URL specifies a resource location relative to the current document or its base URL.</p>
+
+    <p>It is commonly used to link between pages within the same website.</p>
+
+    <pre>
+        &lt;a href="about.html"&gt;
+            About Us
+        &lt;/a&gt;
+
+        &lt;a href="pages/contact.html"&gt;
+            Contact Us
+        &lt;/a&gt;
+    </pre>
+
+    <p>The actual destination depends on the folder structure of the website.</p>
+
+    <hr>
+
+    <h3>5. Opening Links in a New Tab</h3>
+
+    <p>The target attribute specifies where the linked document should open.</p>
+
+    <pre>
+        &lt;a href="https://www.google.com" target="_blank"&gt;
+            Open Google
+        &lt;/a&gt;
+    </pre>
+
+    <p>Common target values:</p>
+
+            <table border="1>
+                <tr>
+                    <th>Value</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td>_self</td>
+                    <td>Opens in the current browsing context. This is the default.</td>
+                </tr>
+                <tr>
+                    <td>_blank</td>
+                    <td>Opens in a new tab or window.</td>
+                </tr>
+                <tr>
+                    <td>_parent</td>
+                    <td>Opens in the parent browsing context.</td>
+                </tr>
+                <tr>
+                    <td>_top</td>
+                    <td>Opens in the top-level browsing context.</td>
+                </tr>
+            </table>
+
+    <hr>
+
+    <h3>6. Linking to an Email Address</h3>
+
+    <p>The mailto scheme allows users to open their default email application with a recipient address.</p>
+
+    <pre>
+        &lt;a href="mailto:info@example.com"&gt;
+            Send an Email
+        &lt;/a&gt;
+    </pre>
+
+    <h4>Output:</h4>
+
+    <a href="mailto:info@example.com">Send an Email</a>
+
+    <hr>
+
+    <h3>7. Linking to a Phone Number</h3>
+
+    <p>The tel scheme creates a link that can be used to call a phone number on supported devices.</p>
+
+    <pre>
+        &lt;a href="tel:+94112345678"&gt;
+            Call Us
+        &lt;/a&gt;
+    </pre>
+
+    <hr>
+
+    <h3>8. Linking to a Specific Section</h3>
+
+    <p>You can create links that move users to a particular section of the same webpage using an element ID.</p>
+
+    <pre>
+        &lt;a href="#contact"&gt;
+            Go to Contact Section
+        &lt;/a&gt;
+
+        &lt;h2 id="contact"&gt;Contact Us&lt;/h2&gt;
+        &lt;p&gt;You can contact us here.&lt;/p&gt;
+    </pre>
+
+    <p>The href value starts with # followed by the ID of the destination element.</p>
+
+    <hr>
+
+    <h3>9. Using an Image as a Link</h3>
+
+    <p>An image can be placed inside an anchor element to make the image clickable.</p>
+
+    <pre>
+        &lt;a href="https://www.example.com"&gt;
+            &lt;img src="logo.png" alt="Website logo" width="150"&gt;
+        &lt;/a&gt;
+    </pre>
+
+    <p>When a user clicks the image, the browser opens the linked destination.</p>
+
+    <hr>
+
+    <h3>10. Download Links</h3>
+
+    <p>The download attribute suggests that the browser download the linked resource instead of navigating to it.</p>
+
+    <pre>
+        &lt;a href="files/notes.pdf" download&gt;
+            Download Notes
+        &lt;/a&gt;
+    </pre>
+
+    <p>The behavior can depend on browser security rules and the origin of the linked file.</p>
+
+    <hr>
+
+    <h3>11. Important Link Attributes</h3>
+
+            <table border="1">
+                <tr>
+                    <th>Attribute</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td>href</td>
+                    <td>Specifies the destination URL.</td>
+                </tr>
+                <tr>
+                    <td>target</td>
+                    <td>Specifies where the destination opens.</td>
+                </tr>
+                <tr>
+                    <td>rel</td>
+                    <td>Describes the relationship with the linked resource.</td>
+                </tr>
+                <tr>
+                    <td>download</td>
+                    <td>Suggests downloading the linked resource.</td>
+                </tr>
+                <tr>
+                    <td>title</td>
+                    <td>Provides additional advisory information.</td>
+                </tr>
+            </table>
+
+    <hr>
+
+    <h3>12. Common Mistakes</h3>
+
+    <ul>
+        <li>Forgetting to include the href attribute when a destination is required.</li>
+        <li>Using an incorrect URL or file path.</li>
+        <li>Forgetting to close the anchor element.</li>
+        <li>Using unclear link text such as "Click here" everywhere.</li>
+        <li>Using target="_blank" without considering security and user experience.</li>
+    </ul>
+
+    <hr>
+
+    <h3>13. Best Practices</h3>
+
+    <ul>
+        <li>Use meaningful link text.</li>
+        <li>Check that the destination URL works.</li>
+        <li>Use relative URLs for pages within your own website when appropriate.</li>
+        <li>Use absolute URLs for external websites.</li>
+        <li>Use descriptive titles when they provide useful extra information.</li>
+        <li>Make links easy to identify and use.</li>
+    </ul>
+
+    <hr>
+
+    <p>Create a webpage containing an external link, an email link, a phone link and a link to a section within the same page.</p>
 
     <form action="../output.php" method="post" target="_blank">
         <textarea name="mcg" id="mcg" rows="10" cols="50">
+            <!DOCTYPE html>
+            <html>
+                <head>
+                    <title>HTML Links</title>
+                </head>
+                <body>
 
-            <a href="https://www.google.com">Visit Google</a>
-               
+                    <h1>My Useful Links</h1>
+
+                    <p>
+                        <a href="https://www.google.com" target="_blank">
+                            Visit Google
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="mailto:info@example.com">
+                            Send an Email
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="tel:+94112345678">
+                            Call Us
+                        </a>
+                    </p>
+
+                    <a href="#contact">Go to Contact</a>
+
+                    <h2 id="contact">Contact Section</h2>
+                    <p>Welcome to our contact section.</p>
+
+                </body>
+            </html>
         </textarea>
         <br>
         <button type="submit" name="runHtml">Run</button>
-    </form><br>
-
-    <p>The href attribute specifies where the link should go.</p>
-
-    <h3>Link to Another Page</h3>
-
-    <p>You can also link to another page in your own website.</p>
-
-    <p>&lt;a href="about.html"&gt; About Us &lt;/a&gt;</p>
-
-    <p>When the user clicks the link, the browser opens the specified page.</p>
-
-    <p>Links are an important part of website navigation.</p><br><br><br>
+    </form>
+    <br><br><br>
 
     `;
 }
