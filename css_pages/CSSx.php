@@ -99,12 +99,7 @@
 
         <a href="#" id="displayLink">CSS Display</a>
 
-        <a href="#" id="maxWidthLink">CSS Max-Width</a>
-
-        <a href="#" id="positionLink">CSS Position</a>
-
-        <a href="#" id="zIndexLink">CSS Z-Index</a>
-
+      
 
     </div>
 
