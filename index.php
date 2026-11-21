@@ -1,3 +1,7 @@
+<?php
+session_start();
+$loggedIn = isset($_SESSION["userid"]);
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,8 +15,12 @@
 
 <div class="topnav">
     <a href="index.php" id="main"><img src="images/school.png" alt="SchoolX logo" id="hd"></a>
-    <a href="login/signup.php" class="lgo">Sign Up</a>
-    <a href="login/login.php" class="lgo">Login</a>
+    <?php if ($loggedIn): ?>
+        <a href="login/logout_inc.php" class="lgo">Log Out</a>
+    <?php else: ?>
+        <a href="login/signup.php" class="lgo">Sign Up</a>
+        <a href="login/login.php" class="lgo">Login</a>
+    <?php endif; ?>
 </div>
 
 <div class="content1">
