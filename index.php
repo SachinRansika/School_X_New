@@ -1,6 +1,12 @@
 <?php
 session_start();
 $loggedIn = isset($_SESSION["userid"]);
+
+$htmlLink = $loggedIn ? "html_pages/htmlx.php" : "login/login.php";
+$cssLink  = $loggedIn ? "css_pages/cssx.php"   : "login/login.php";
+$jsLink   = $loggedIn ? "js_pages/jsx.php"     : "login/login.php";
+$phpLink  = $loggedIn ? "php_pages/phpx.php"   : "login/login.php";
+
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -74,7 +80,7 @@ $loggedIn = isset($_SESSION["userid"]);
 
     <h2>All languages</h2>
     <div class="languages">
-        <a href="html_pages/htmlx.php" style="text-decoration: none;">
+        <a href="<?= $htmlLink ?>" style="text-decoration: none;">
             <div class="card">
                 <img src="images/h.webp" alt="HTML logo">
                 <h3>HTML</h3>
@@ -82,7 +88,7 @@ $loggedIn = isset($_SESSION["userid"]);
             </div>
         </a>
 
-        <a href="css_pages/cssx.php"  style="text-decoration: none;">
+        <a href="<?= $cssLink ?>" style="text-decoration: none;">
             <div class="card">
                 <img src="images/c.webp" alt="CSS logo">
                 <h3>CSS</h3>
@@ -90,7 +96,7 @@ $loggedIn = isset($_SESSION["userid"]);
             </div>
         </a>
 
-        <a href="js_pages/jsx.php" style="text-decoration: none;">
+        <a href="<?= $jsLink ?>" style="text-decoration: none;">
             <div class="card">
                 <img src="images/j.webp" alt="JavaScript logo">
                 <h3>JavaScript</h3>
@@ -98,7 +104,7 @@ $loggedIn = isset($_SESSION["userid"]);
             </div>
         </a>
         
-        <a href="php_pages/phpx.php" style="text-decoration: none;">
+        <a href="<?= $phpLink ?>" style="text-decoration: none;">
             <div class="card">
                 <img src="images/p.webp" alt="PHP logo">
                 <h3>PHP</h3>
@@ -147,10 +153,10 @@ $loggedIn = isset($_SESSION["userid"]);
     <div class="final">
         <ul>
             <li style="font-weight: bold; color: #93deff;">Learn</li>
-            <li><a href="html_pages/htmlx.php">HTML</a></li>
-            <li><a href="css_pages/cssx.php">CSS</a></li>
-            <li><a href="js_pages/jsx.php">JavaScript</a></li>
-            <li><a href="php_pages/phpx.php">PHP</a></li>
+            <li><a href="<?= $htmlLink ?>" style="text-decoration: none;">HTML</a></li>
+            <li><a href="<?= $cssLink ?>" style="text-decoration: none;">CSS</a></li>
+            <li><a href="<?= $jsLink ?>" style="text-decoration: none;">JavaScript</a></li>
+            <li><a href="<?= $phpLink ?>" style="text-decoration: none;">PHP</a></li>
         </ul>
 
         <ul>
