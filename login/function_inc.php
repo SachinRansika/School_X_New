@@ -71,3 +71,36 @@ function createUser($conn, $Uname, $email, $usernameU, $pwd){
 
 }
 
+
+function emptyInputsLogin($userId, $pwd){
+
+    if(empty($userId) || empty($pwd)){
+        $result = true;
+    }else{
+        $result = false;
+    }
+    return $result;
+}
+
+function loginUser($conn, $userId, $pwd){
+    $uidexists = uidexists($conn, $userId, $userId);
+
+    if($uidexists === false){
+        header("location: signup.php?error = wronglogin1");
+        exit();
+    }
+    $pwdhashed = $uidexists["passwordU"];
+    $checkpwd = password_verify($pwd, $pwdhashed);
+
+    if($checkpwd === false){
+        header("location: login.php?error = wronglogin2");
+        exit();
+    }else if($checkpwd === true){
+        session_start();
+        $_SESSION["userid"] = $uidexists["userId"];
+        $_SESSION["useruid"] = $uidexists["username"];
+        header("location: ../html_pages/htmlx.php");
+        exit();
+    }
+        
+}
