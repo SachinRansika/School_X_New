@@ -1,3 +1,11 @@
+<?php
+session_start();
+if (!isset($_SESSION['useruid'])) {
+    header("Location: ..login/login.php");
+    exit();
+}
+?>
+
 <!DOCTYPE html><html>
 
 <head>
