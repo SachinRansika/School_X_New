@@ -27,6 +27,7 @@ $loggedIn = isset($_SESSION["userid"]);
     <img src="images/school.png" alt="schoolX illustration">
     <h1>Learn to Code. Build Your Future.</h1>
     <p>Learn HTML, CSS, JavaScript and PHP with free tutorials, examples and hands-on practice.</p>
+    <?php if(!$loggedIn): ?>
     <p>Create a free account to unlock more features</p>
 
     <div class="features">
@@ -48,6 +49,7 @@ $loggedIn = isset($_SESSION["userid"]);
 
 
     <p class="signin">Already a member? <a href="login/login.php">Sign in</a></p>
+    <?php endif; ?>
 </div>
 
 <div class="container">
