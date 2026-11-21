@@ -54,44 +54,7 @@ function  renderHome(content){
 
 <br>
 
-    `;
-
-}
-
-function  renderIntro(content){
-    content.innerHTML = 
-  `
-  <h1>Introduction to JavaScript</h1><br>
-
-<p>JavaScript is a programming language used to make webpages interactive and dynamic.</p><br>
-
-<p>HTML creates the structure of a webpage, CSS styles the webpage, and JavaScript adds functionality.</p><br>
-
-<h3>Why Learn JavaScript?</h3><br>
-
-<p>JavaScript helps you to:</p>
-
-<ul>
-    <li>Display messages and alerts</li>
-    <li>Change HTML content</li>
-    <li>Change CSS styles</li>
-    <li>Respond to button clicks</li>
-    <li>Validate form inputs</li>
-    <li>Create interactive websites</li>
-</ul><br>
-
-<h3>Your First JavaScript Example</h3><br>
-
-<form action="../output.php" method="post" target="_blank">
-    <textarea name="jscode" id="jscode" rows="10" cols="50">
-alert("Hello, World!");
-    </textarea>
-    <br>
-    <button type="submit" name="runJs">Run</button>
-</form><br>
-
-<p>This example displays a popup message saying Hello, World!</p>
-  `;
+`;
 }
 
 function  renderSyn(content){
@@ -100,27 +63,94 @@ function  renderSyn(content){
 `
 <h1>JavaScript Syntax</h1><br>
 
-<p>JavaScript syntax refers to the rules used to write JavaScript programs.</p><br>
+<p>JavaScript syntax is the set of rules for writing JavaScript programs. Just like English has grammar rules, JavaScript has rules about how code must be written. If you break a rule, the browser will not understand your code.</p><br>
 
 <h3>JavaScript Statements</h3><br>
 
-<p>A JavaScript statement is an instruction executed by the browser.</p><br>
-
-<h3>Example</h3><br>
+<p>A JavaScript statement is an instruction executed by the browser. A program is a list of statements, and the browser runs them one by one, from top to bottom.</p><br>
 
 <form action="../output.php" method="post" target="_blank">
     <textarea name="jscode" id="jscode" rows="10" cols="50">
 let name = "SchoolX";
 let age = 20;
 
-console.log(name);
-console.log(age);
+document.getElementById("result").innerHTML = name + " is " + age;
     </textarea>
     <br>
     <button type="submit" name="runJs">Run</button>
 </form><br>
 
-<p>The let keyword declares variables. The console.log() method displays values in the browser console.</p>
+<p>The let keyword creates a variable. This example has three statements, and each one ends with a semicolon.</p><br>
+
+<h3>Semicolons</h3><br>
+
+<p>A semicolon (;) marks the end of a statement. JavaScript can sometimes work without them, but it is a good habit to always write them.</p><br>
+
+<h3>JavaScript is Case Sensitive</h3><br>
+
+<p>Uppercase and lowercase letters are different. The names <b>myName</b> and <b>myname</b> are two different variables.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode2" rows="10" cols="50">
+let myName = "Nimal";
+let myname = "Kamal";
+
+document.getElementById("result").innerHTML = myName + " and " + myname;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>Both variables exist at the same time because the letter N is written differently.</p><br>
+
+<h3>JavaScript Comments</h3><br>
+
+<p>Comments are notes for people reading the code. The browser ignores them.</p>
+
+<ul>
+    <li><b>//</b> - a single-line comment</li>
+    <li><b>/* ... */</b> - a comment that can cover many lines</li>
+</ul><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode3" rows="10" cols="50">
+// This line is a comment and is ignored
+let price = 500;
+
+/* This comment
+   covers two lines */
+document.getElementById("result").innerHTML = price;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>Only the value of price is shown. The comments do nothing.</p><br>
+
+<h3>Naming Variables</h3><br>
+
+<p>Variable names must follow these rules:</p>
+
+<ul>
+    <li>They can contain letters, digits, underscores (_) and dollar signs ($)</li>
+    <li>They must start with a letter, an underscore or a dollar sign, not a digit</li>
+    <li>They cannot be reserved words such as let, const or function</li>
+</ul><br>
+
+<p>A common style is <b>camelCase</b>: the first word is lowercase and every next word starts with a capital letter, for example <b>firstName</b> or <b>totalPrice</b>.</p><br>
+
+<h3>Spaces</h3><br>
+
+<p>JavaScript ignores extra spaces and blank lines. These two lines do the same thing, but the second one is easier to read:</p>
+
+<ul>
+    <li>let total=5+3;</li>
+    <li>let total = 5 + 3;</li>
+</ul><br>
+
+<h3>What's Next?</h3><br>
+
+<p>In the next lesson, you will learn more about variables. Click <b>Variables</b> in the menu on the left.</p>
 `;
 }
 

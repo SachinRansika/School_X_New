@@ -28,7 +28,6 @@ if (!isset($_SESSION['useruid'])) {
     <ul class="sidebar">
 
     <li><a class="linkc" data-module="home" href="#">Home</a></li>
-    <li><a class="linkc" data-module="intro" href="#">Introduction</a></li>
     <li><a class="linkc" data-module="syn" href="#">Syntax</a></li>
     
 
