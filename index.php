@@ -29,7 +29,7 @@ $phpLink  = $loggedIn ? "php_pages/phpx.php"   : "login/login.php";
     <?php endif; ?>
 </div>
 
-<div class="content1">
+<div class="content1" style="height: auto; min-height: 450px;">
     <img src="images/school.png" alt="schoolX illustration">
     <h1>Learn to Code. Build Your Future.</h1>
     <p>Learn HTML, CSS, JavaScript and PHP with free tutorials, examples and hands-on practice.</p>
@@ -55,6 +55,12 @@ $phpLink  = $loggedIn ? "php_pages/phpx.php"   : "login/login.php";
 
 
     <p class="signin">Already a member? <a href="login/login.php">Sign in</a></p>
+
+    <?php else: ?>
+        <br>
+      <p>Welcome back,<strong> <?= htmlspecialchars($_SESSION["useruid"]) ?>!</strong></p>
+      <p>Pick a language below and continue learning.</p>
+      <p class="signin"><a href="#languages">Continue learning</a></p>  
     <?php endif; ?>
 </div>
 
@@ -153,16 +159,16 @@ $phpLink  = $loggedIn ? "php_pages/phpx.php"   : "login/login.php";
     <div class="final">
         <ul>
             <li style="font-weight: bold; color: #93deff;">Learn</li>
-            <li><a href="<?= $htmlLink ?>" style="text-decoration: none;">HTML</a></li>
-            <li><a href="<?= $cssLink ?>" style="text-decoration: none;">CSS</a></li>
-            <li><a href="<?= $jsLink ?>" style="text-decoration: none;">JavaScript</a></li>
-            <li><a href="<?= $phpLink ?>" style="text-decoration: none;">PHP</a></li>
+            <li><a href="<?= $htmlLink ?>" style="text-decoration: none; color: #ccc;">HTML</a></li>
+            <li><a href="<?= $cssLink ?>" style="text-decoration: none; color: #ccc;" >CSS</a></li>
+            <li><a href="<?= $jsLink ?>" style="text-decoration: none; color: #ccc;">JavaScript</a></li>
+            <li><a href="<?= $phpLink ?>" style="text-decoration: none; color: #ccc;">PHP</a></li>
         </ul>
 
         <ul>
             <li style="font-weight: bold; color: #93deff;">About Us</li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#languages">Courses</a></li>
+            <li><a href="#about" style="text-decoration: none; color: #ccc;">About Us</a></li>
+            <li><a href="#languages" style="text-decoration: none; color: #ccc;">Courses</a></li>
         </ul>
     </div>
 
