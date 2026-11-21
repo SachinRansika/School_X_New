@@ -1,11 +1,24 @@
+<?php
+session_start();
+if (!isset($_SESSION['useruid'])) {
+    header("Location: ..login/login.php");
+    exit();
+}
+?>
+
+
 <!DOCTYPE html>
 <html>
 
     <head>
-
+        <link rel="stylesheet" href="../headerStyle.css">
+        <link rel="stylesheet" href="../sidebarStyle.css">
+        <link rel="stylesheet" href="../textareaStyle.css">
     </head>
 
     <body>
+
+        <?php include '../header.php'; ?>
 
         <ul class="sidebar">
 
