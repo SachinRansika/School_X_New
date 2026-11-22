@@ -1378,6 +1378,12 @@ document.getElementById("result").innerHTML = text;
     <li>Forgetting the round brackets when calling a method.</li>
 </ul><br>
 
+
+
+<p>Great work! You have finished the JavaScript basics. More lessons will be added soon.</p>
+
+
+
 `;
 }
 
