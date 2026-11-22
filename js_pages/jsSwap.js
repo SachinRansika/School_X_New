@@ -927,6 +927,10 @@ document.querySelectorAll('.linkc').forEach(link => {
         renderCond(content);
     }
 
+    else if (module === 'loops') {
+       renderLoops(content);
+    }
+
 
     
 
