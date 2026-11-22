@@ -709,6 +709,179 @@ document.getElementById("result").innerHTML = dayName;
 
 
 
+function  renderLoops(content){
+    content.innerHTML = 
+
+`
+<h1>JavaScript Loops</h1><br>
+
+<p>Loops run the same code many times. Instead of writing the same line 100 times, you write it once and tell JavaScript how many times to repeat it.</p><br>
+
+<h3>Types of Loops</h3><br>
+
+<ul>
+    <li><b>for</b> - repeats code a set number of times</li>
+    <li><b>while</b> - repeats code as long as a condition is true</li>
+    <li><b>do...while</b> - like while, but always runs at least once</li>
+</ul><br>
+
+<h3>The for Loop</h3><br>
+
+<p>A for loop has three parts inside the round brackets, separated by semicolons:</p>
+
+<ul>
+    <li><b>Start</b> - runs once before the loop begins (let i = 1)</li>
+    <li><b>Condition</b> - checked before every round; the loop continues while it is true (i &lt;= 5)</li>
+    <li><b>Step</b> - runs after every round (i++ adds 1 to i)</li>
+</ul><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode" rows="10" cols="50">
+let text = "";
+
+for (let i = 1; i <= 5; i++) {
+    text += "Number " + i + "<br>";
+}
+
+document.getElementById("result").innerHTML = text;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The loop starts with i = 1 and repeats while i is 5 or less. Each round adds a line to the text. The text is shown after the loop finishes. Try changing 5 to 10.</p><br>
+
+<h3>The while Loop</h3><br>
+
+<p>A while loop checks the condition first and keeps repeating while it is true. You must change something inside the loop so the condition eventually becomes false.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode2" rows="10" cols="50">
+let text = "";
+let count = 1;
+
+while (count <= 3) {
+    text += "Count: " + count + "<br>";
+    count++;
+}
+
+document.getElementById("result").innerHTML = text;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The line count++ adds 1 each round. If you forget it, count never changes, the condition stays true forever, and the page freezes. This is called an infinite loop.</p><br>
+
+<h3>The do...while Loop</h3><br>
+
+<p>A do...while loop runs the code first and checks the condition afterwards. This means the code always runs at least one time.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode3" rows="10" cols="50">
+let text = "";
+let n = 10;
+
+do {
+    text += "n is " + n + "<br>";
+    n++;
+} while (n < 5);
+
+document.getElementById("result").innerHTML = text;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The condition n &lt; 5 is false from the start, but the code still runs once before the check. A normal while loop would show nothing here.</p><br>
+
+<h3>Adding Numbers with a Loop</h3><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode4" rows="10" cols="50">
+let total = 0;
+
+for (let i = 1; i <= 10; i++) {
+    total += i;
+}
+
+document.getElementById("result").innerHTML = "Sum of 1 to 10: " + total;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The variable total starts at 0, and each round adds the current value of i to it. The final answer is 55.</p><br>
+
+<h3>Looping Through an Array</h3><br>
+
+<p>Loops are often used to go through every item in a list. The length of an array tells you how many items it has, and the first item has the position 0.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode5" rows="10" cols="50">
+let fruits = ["Apple", "Banana", "Mango"];
+let text = "";
+
+for (let i = 0; i < fruits.length; i++) {
+    text += fruits[i] + "<br>";
+}
+
+document.getElementById("result").innerHTML = text;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The loop starts at position 0 and stops before position 3, so it shows all three fruits. You will learn more about arrays in a later lesson.</p><br>
+
+<h3>break and continue</h3><br>
+
+<ul>
+    <li><b>break</b> - stops the loop completely</li>
+    <li><b>continue</b> - skips the rest of the current round and moves to the next one</li>
+</ul><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode6" rows="10" cols="50">
+let text = "";
+
+for (let i = 1; i <= 10; i++) {
+    if (i === 3) {
+        continue;
+    }
+    if (i === 6) {
+        break;
+    }
+    text += i + " ";
+}
+
+document.getElementById("result").innerHTML = text;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The number 3 is skipped because of continue. The loop stops at 6 because of break, so the result is 1 2 4 5.</p><br>
+
+<h3>Common Mistakes</h3><br>
+
+<ul>
+    <li>Forgetting to change the variable inside a while loop, which causes an infinite loop.</li>
+    <li>Using &lt;= instead of &lt; when going through an array, which goes one position too far.</li>
+    <li>Putting a semicolon right after the closing round bracket of the loop.</li>
+</ul><br>
+
+<h3>What's Next?</h3><br>
+
+<p>In the next lesson, you will learn about functions, which let you save code and use it again whenever you need it. Click <b>Functions</b> in the menu on the left once it is added.</p>
+`;
+}
+
+
+
+
+
+
 
 
 
