@@ -881,6 +881,155 @@ document.getElementById("result").innerHTML = text;
 
 
 
+function  renderFuncs(content){
+    content.innerHTML = 
+
+`
+<h1>JavaScript Functions</h1><br>
+
+<p>A function is a block of code with a name. You write it once, and then you can use it as many times as you want. Functions keep your code short, organized and easy to fix.</p><br>
+
+<h3>Creating and Calling a Function</h3><br>
+
+<p>Use the keyword <b>function</b>, then a name, round brackets and curly brackets. The code inside the curly brackets does not run until you call the function by writing its name followed by round brackets.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode" rows="10" cols="50">
+function sayHello() {
+    document.getElementById("result").innerHTML = "Hello from a function!";
+}
+
+sayHello();
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The first part creates the function. The last line calls it. If you remove the last line, nothing is shown, because the function never runs.</p><br>
+
+<h3>Parameters</h3><br>
+
+<p>Parameters are variables written inside the round brackets. They let you send different values to the same function. The values you send when calling the function are called arguments.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode2" rows="10" cols="50">
+function showMessage(name, age) {
+    document.getElementById("result").innerHTML = name + " is " + age + " years old.";
+}
+
+showMessage("Nimal", 20);
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The function has two parameters, name and age. The call sends the values "Nimal" and 20, in the same order. Try calling it with different values.</p><br>
+
+<h3>Return Values</h3><br>
+
+<p>A function can give a value back using the <b>return</b> keyword. You can store the returned value in a variable or use it directly. When JavaScript reaches return, the function stops.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode3" rows="10" cols="50">
+function add(a, b) {
+    return a + b;
+}
+
+let sum = add(5, 7);
+
+document.getElementById("result").innerHTML = "Sum: " + sum;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The function adds the two numbers and returns 12. The returned value is stored in the variable sum.</p><br>
+
+<h3>Why Use Functions? Reusing Code</h3><br>
+
+<p>The same function can be called again and again with different values.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode4" rows="10" cols="50">
+function square(n) {
+    return n * n;
+}
+
+let text = "";
+
+for (let i = 1; i <= 5; i++) {
+    text += i + " squared is " + square(i) + "<br>";
+}
+
+document.getElementById("result").innerHTML = text;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The function is written once and used five times by the loop. If you ever need to change how squaring works, you change it in one place only.</p><br>
+
+<h3>Variable Scope</h3><br>
+
+<p>Scope means where a variable can be used.</p>
+
+<ul>
+    <li>A variable created <b>outside</b> a function is global. It can be used anywhere.</li>
+    <li>A variable created <b>inside</b> a function is local. It exists only inside that function.</li>
+</ul><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode5" rows="10" cols="50">
+let outside = "Global variable";
+
+function test() {
+    let inside = "Local variable";
+    return outside + " and " + inside;
+}
+
+document.getElementById("result").innerHTML = test();
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The function can use both variables. But if you try to use the variable inside from outside the function, JavaScript shows an error, because it does not exist there.</p><br>
+
+<h3>Arrow Functions</h3><br>
+
+<p>Modern JavaScript has a shorter way to write functions, called an arrow function. It uses the arrow symbol =&gt; instead of the word function.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode6" rows="10" cols="50">
+const double = (n) => n * 2;
+
+document.getElementById("result").innerHTML = double(8);
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>This does the same job as a normal function that returns n * 2. For short functions, the arrow style is quicker to write. The result is 16.</p><br>
+
+<h3>Common Mistakes</h3><br>
+
+<ul>
+    <li>Creating a function but never calling it.</li>
+    <li>Forgetting the round brackets when calling it. Writing sayHello without () does not run the function.</li>
+    <li>Forgetting return, which makes the result undefined.</li>
+    <li>Sending arguments in a different order than the parameters.</li>
+</ul><br>
+
+<h3>What's Next?</h3><br>
+
+<p>In the next lesson, you will learn about arrays, which store a list of values in one variable. Click <b>Arrays</b> in the menu on the left once it is added.</p>
+`;
+}
+
+
+
+
+
 
 
 
