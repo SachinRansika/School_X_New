@@ -155,6 +155,85 @@ document.getElementById("result").innerHTML = price;
 }
 
 
+function  renderVars(content){
+    content.innerHTML = 
+
+`
+<h1>JavaScript Variables</h1><br>
+
+<p>Variables are containers for storing data values. You give the container a name, put a value inside it, and then use the name whenever you need the value.</p><br>
+
+<h3>Declaring a Variable</h3><br>
+
+<p>JavaScript has two main keywords for creating variables:</p>
+
+<ul>
+    <li><b>let</b> - creates a variable whose value can change later</li>
+    <li><b>const</b> - creates a variable whose value cannot change</li>
+</ul><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode" rows="10" cols="50">
+let city = "Colombo";
+const country = "Sri Lanka";
+
+document.getElementById("result").innerHTML = city + ", " + country;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The text inside the quotes is the value. The + sign joins the values together.</p><br>
+
+<h3>Changing a Variable</h3><br>
+
+<p>A variable created with let can get a new value at any time. Use the name and an equals sign, without writing let again.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode2" rows="10" cols="50">
+let score = 10;
+score = 25;
+
+document.getElementById("result").innerHTML = "Score: " + score;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The score starts as 10, then changes to 25. Only the latest value is shown.</p><br>
+
+<h3>When to Use const</h3><br>
+
+<p>Use const for values that should never change, such as a tax rate or a website name. If you try to change a const variable, JavaScript shows an error. A good habit is to use const by default and use let only when the value needs to change.</p><br>
+
+<h3>Using Variables in Calculations</h3><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode3" rows="10" cols="50">
+let price = 500;
+let quantity = 3;
+let total = price * quantity;
+
+document.getElementById("result").innerHTML = "Total: " + total;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The * sign multiplies two numbers. The result is stored in a new variable called total.</p><br>
+
+<h3>The var Keyword</h3><br>
+
+<p>Older JavaScript code uses the keyword <b>var</b> to create variables. It still works, but let and const are safer, so use them in new code.</p><br>
+
+<h3>What's Next?</h3><br>
+
+<p>In the next lesson, you will learn about data types. Click <b>Data Types</b> in the menu on the left once it is added.</p>
+`;
+}
+
+
+
 
 
 
@@ -173,13 +252,14 @@ document.querySelectorAll('.linkc').forEach(link => {
        renderHome(content);
       
     } 
-    else if (module === 'intro') {
-       renderIntro(content);
-      
-    } 
+ 
     else if (module === 'syn') {
        renderSyn(content);
     }
+
+    
+
+
   });
 });
 
