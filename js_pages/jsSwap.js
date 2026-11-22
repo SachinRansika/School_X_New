@@ -1029,6 +1029,201 @@ document.getElementById("result").innerHTML = double(8);
 
 
 
+function  renderArrays(content){
+    content.innerHTML = 
+
+`
+<h1>JavaScript Arrays</h1><br>
+
+<p>An array is a variable that stores a list of values. Instead of creating a separate variable for every item, you keep them all together in one place, such as a list of names, marks or prices.</p><br>
+
+<h3>Creating an Array</h3><br>
+
+<p>Write the items inside square brackets, separated by commas. Items can be text, numbers, or any other type.</p><br>
+
+<h3>Accessing Items</h3><br>
+
+<p>Every item has a position number, called an index. The index starts at <b>0</b>, not 1. So the first item is at index 0, the second at index 1, and so on.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode" rows="10" cols="50">
+let fruits = ["Apple", "Banana", "Mango"];
+
+document.getElementById("result").innerHTML = fruits[0] + ", " + fruits[2];
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>fruits[0] is the first item and fruits[2] is the third item. Try fruits[1] to get Banana.</p><br>
+
+<h3>Changing Items</h3><br>
+
+<p>Use the index to give an item a new value.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode2" rows="10" cols="50">
+let fruits = ["Apple", "Banana", "Mango"];
+
+fruits[1] = "Orange";
+
+document.getElementById("result").innerHTML = fruits.join(", ");
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>Banana at index 1 is replaced by Orange. The join() method turns the whole array into one text, with the separator you choose between the items.</p><br>
+
+<h3>Array Length</h3><br>
+
+<p>The <b>length</b> property tells you how many items an array has. The last item is always at the index length - 1.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode3" rows="10" cols="50">
+let fruits = ["Apple", "Banana", "Mango", "Grapes"];
+
+document.getElementById("result").innerHTML =
+    "Length: " + fruits.length + "<br>" +
+    "Last item: " + fruits[fruits.length - 1];
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>There are 4 items, so the last one is at index 3, which is Grapes.</p><br>
+
+<h3>Adding and Removing Items</h3><br>
+
+<ul>
+    <li><b>push()</b> - adds an item to the end</li>
+    <li><b>pop()</b> - removes the last item</li>
+    <li><b>unshift()</b> - adds an item to the start</li>
+    <li><b>shift()</b> - removes the first item</li>
+</ul><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode4" rows="10" cols="50">
+let colors = ["Red", "Green"];
+
+colors.push("Blue");
+let text = "After push: " + colors.join(", ") + "<br>";
+
+let removed = colors.pop();
+text += "Removed: " + removed + "<br>";
+text += "After pop: " + colors.join(", ");
+
+document.getElementById("result").innerHTML = text;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>push() adds Blue to the end. pop() removes the last item and gives it back, so you can store it in a variable.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode5" rows="10" cols="50">
+let queue = ["Kamal", "Sunil"];
+
+queue.unshift("Nimal");
+let text = "After unshift: " + queue.join(", ") + "<br>";
+
+queue.shift();
+text += "After shift: " + queue.join(", ");
+
+document.getElementById("result").innerHTML = text;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>unshift() puts Nimal at the start. shift() removes the first item, which is Nimal again.</p><br>
+
+<h3>Looping Through an Array</h3><br>
+
+<p>Use a for loop to visit every item. This is useful for calculations such as totals and averages.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode6" rows="10" cols="50">
+let marks = [70, 80, 90];
+let total = 0;
+
+for (let i = 0; i < marks.length; i++) {
+    total += marks[i];
+}
+
+let average = total / marks.length;
+
+document.getElementById("result").innerHTML =
+    "Total: " + total + "<br>" +
+    "Average: " + average;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The loop adds every mark to total. Dividing by the length gives the average.</p><br>
+
+<h3>Searching an Array</h3><br>
+
+<ul>
+    <li><b>includes()</b> - checks if an item is in the array (true or false)</li>
+    <li><b>indexOf()</b> - gives the position of an item, or -1 if it is not found</li>
+</ul><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode7" rows="10" cols="50">
+let fruits = ["Apple", "Banana", "Mango"];
+
+document.getElementById("result").innerHTML =
+    "Has Banana: " + fruits.includes("Banana") + "<br>" +
+    "Position of Mango: " + fruits.indexOf("Mango") + "<br>" +
+    "Position of Grapes: " + fruits.indexOf("Grapes");
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>Grapes is not in the array, so indexOf() gives -1.</p><br>
+
+<h3>Sorting an Array</h3><br>
+
+<p>The sort() method puts items in alphabetical order, and reverse() flips the order. Both change the original array.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode8" rows="10" cols="50">
+let names = ["Sunil", "Kamal", "Nimal"];
+
+names.sort();
+let text = "Sorted: " + names.join(", ") + "<br>";
+
+names.reverse();
+text += "Reversed: " + names.join(", ");
+
+document.getElementById("result").innerHTML = text;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>sort() works well for text. For numbers it compares them as text, so 100 can come before 25. You can learn how to sort numbers correctly later.</p><br>
+
+<h3>Common Mistakes</h3><br>
+
+<ul>
+    <li>Starting to count from 1 instead of 0.</li>
+    <li>Using an index that does not exist, such as fruits[10], which gives undefined.</li>
+    <li>Using &lt;= instead of &lt; in a loop over an array, which goes one position too far.</li>
+    <li>Forgetting that sort() and reverse() change the original array.</li>
+</ul><br>
+
+<h3>What's Next?</h3><br>
+
+<p>In the next lesson, you will learn about objects, which store named values instead of a numbered list. Click <b>Objects</b> in the menu on the left once it is added.</p>
+`;
+}
+
+
 
 
 
