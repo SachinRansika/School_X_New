@@ -544,7 +544,7 @@ document.getElementById("result").innerHTML =
 
 
 
-function  renderCond(content){
+function  renderConditions(content){
     content.innerHTML = 
 
 `
@@ -750,9 +750,9 @@ document.querySelectorAll('.linkc').forEach(link => {
         renderOperators(content);
     }
 
-    
-
-   
+    else if (module === 'conditions') {
+        renderCond(content);
+    }
 
 
     
