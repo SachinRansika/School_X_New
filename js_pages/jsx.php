@@ -36,6 +36,8 @@ if (!isset($_SESSION['useruid'])) {
     <li><a class="linkc" data-module="loops" href="#">Loops</a></li>
     <li><a class="linkc" data-module="funcs" href="#">Functions</a></li>
     <li><a class="linkc" data-module="arrays" href="#">Arrays</a></li>
+    <li><a class="linkc" data-module="objs" href="#">Objects</a></li>
+
 
 
 
