@@ -1080,6 +1080,10 @@ document.querySelectorAll('.linkc').forEach(link => {
        renderLoops(content);
     }
 
+    else if (module === 'funcs') {
+       renderFuncs(content);
+    }
+
 
     
 
