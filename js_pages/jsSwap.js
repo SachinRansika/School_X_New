@@ -1279,6 +1279,10 @@ document.querySelectorAll('.linkc').forEach(link => {
        renderFuncs(content);
     }
 
+        else if (module === 'arrays') {
+       renderArrays(content);
+    }
+
 
     
 
