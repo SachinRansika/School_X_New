@@ -160,10 +160,10 @@ $phpLink  = $loggedIn ? "php_pages/phpx.php"   : "login/login.php";
     <div class="final">
         <ul>
             <li style="font-weight: bold; color: #93deff;">Learn</li>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>PHP</li>
+            <li><a href="<?= $htmlLink ?>" style="text-decoration: none; color: #ccc;">HTML</a></li>
+            <li><a href="<?= $cssLink ?>" style="text-decoration: none; color: #ccc;" >CSS</a></li>
+            <li><a href="<?= $jsLink ?>" style="text-decoration: none; color: #ccc;">JavaScript</a></li>
+            <li><a href="<?= $phpLink ?>" style="text-decoration: none; color: #ccc;">PHP</a></li>
         </ul>
 
         <ul>

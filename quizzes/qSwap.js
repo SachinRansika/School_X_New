@@ -187,18 +187,19 @@ function  renderPhp(content){
 
 
 document.querySelectorAll('.quiz').forEach(link => {
-  link.addEventListener('click', e => {
+link.addEventListener('click', e => {
     e.preventDefault();
-    const module = link.dataset.module;
-    const content = document.getElementById('quizContent');
 
 
-    
+      const module = link.dataset.module;
+      const content = document.getElementById('quizContent');
 
+
+  
   
 
     if (module === 'qHtml') {
-       renderHtml(content);
+         renderHtml(content);
       
     }else if(module ==='qCss'){
       renderCss(content);
