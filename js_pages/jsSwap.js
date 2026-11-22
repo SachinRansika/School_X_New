@@ -379,9 +379,170 @@ document.getElementById("result").innerHTML =
 
 <p>In the next lesson, you will learn about operators, which let you calculate and compare values. Click <b>Operators</b> in the menu on the left once it is added.</p>
 
-
-    `
+`
 }
+
+
+function rendereOperators (content){
+    content.innerHTML =
+    `
+
+    <h1> JavaScript Operators </h1></br>
+    
+    <p>Operators are symbols that perform actions on values. You already used some of them, such as + to add numbers or join text. In this lesson you will learn the most important ones.</p><br>
+
+    <h3>Types of Operators</h3><br>
+
+    <ul>
+      
+       <li><b>Arithmetic</b> - do calculations (+, -, *, /, %)</li>
+       <li><b>Assignment</b> - store or update a value in a variable (=, +=, -=)</li>
+       <li><b>Comparison</b> - compare two values (==, ===, !=, &gt;, &lt;)</li>
+       <li><b>Logical</b> - combine conditions (&amp;&amp;, ||, !)</li>
+
+    </ul>
+
+    <br>
+
+
+
+
+    <h3>Arithmetic Operators</h3><br>
+
+<ul>
+
+    <li><b>+</b> addition</li>
+    <li><b>-</b> subtraction</li>
+    <li><b>*</b> multiplication</li>
+    <li><b>/</b> division</li>
+    <li><b>%</b> remainder (what is left after dividing)</li>
+</ul>
+
+<br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode" rows="10" cols="50">
+let a = 12;
+let b = 5;
+
+document.getElementById("result").innerHTML =
+    "Sum: " + (a + b) + "<br>" +
+    "Difference: " + (a - b) + "<br>" +
+    "Product: " + (a * b) + "<br>" +
+    "Division: " + (a / b) + "<br>" +
+    "Remainder: " + (a % b);
+    </textarea>
+    
+    <br>
+
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>12 divided by 5 is 2 with 2 left over, so the remainder is 2. The remainder operator is often used to check if a number is even or odd.</p><br>
+
+
+
+<h3>Assignment Operators</h3><br>
+
+<p>The = sign does not mean "equal to" here. It means "store the value on the right in the variable on the left". Shortcuts like += change a variable using its own value.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode2" rows="10" cols="50">
+let score = 10;
+
+score += 5;
+score -= 3;
+
+document.getElementById("result").innerHTML = "Score: " + score;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form>
+
+<br>
+
+<p>score += 5 means "add 5 to score", which makes 15. Then score -= 3 makes 12.</p><br>
+
+
+
+<h3>Comparison Operators</h3><br>
+
+<p>Comparison operators compare two values and give a boolean result, either true or false.</p><br>
+
+<ul>
+
+    <li><b>==</b> equal in value</li>
+    <li><b>===</b> equal in value and type</li>
+    <li><b>!=</b> not equal</li>
+    <li><b>&gt;</b> greater than</li>
+    <li><b>&lt;</b> less than</li>
+    <li><b>&gt;=</b> greater than or equal to</li>
+    <li><b>&lt;=</b> less than or equal to</li>
+
+    </ul>
+
+<br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode3" rows="10" cols="50">
+let x = 5;
+
+document.getElementById("result").innerHTML =
+    "x > 3: " + (x > 3) + "<br>" +
+    "x == '5': " + (x == "5") + "<br>" +
+    "x === '5': " + (x === "5");
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form>
+
+<br>
+
+<p>The number 5 and the text "5" have the same value, so == gives true. They are different types, so === gives false. Using === is safer because it avoids surprises.</p><br>
+
+
+
+<h3>Logical Operators</h3><br>
+
+<p>Logical operators combine true/false results.</p><br>
+
+<ul>
+    <li><b>&amp;&amp;</b> AND - true only if both sides are true</li>
+    <li><b>||</b> OR - true if at least one side is true</li>
+    <li><b>!</b> NOT - turns true into false and false into true</li>
+</ul><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode4" rows="10" cols="50">
+let age = 20;
+let hasId = false;
+
+document.getElementById("result").innerHTML =
+    "AND: " + (age >= 18 && hasId) + "<br>" +
+    "OR: " + (age >= 18 || hasId) + "<br>" +
+    "NOT: " + (!hasId);
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The person is over 18 but has no ID. AND gives false because one side is false. OR gives true because one side is true. NOT turns false into true.</p><br>
+
+<h3>Joining Text with +</h3><br>
+
+<p>When the + sign is used with text, it joins the pieces together instead of adding. You saw this in earlier lessons, for example "Hello " + "World" gives Hello World.</p><br>
+
+<h3>What's Next?</h3><br>
+
+<p>In the next lesson, you will use these comparison and logical operators to make decisions in your code. Click <b>Conditions</b> in the menu on the left once it is added.</p>
+
+   
+`
+}
+
+
+
+
 
 
 
@@ -412,6 +573,16 @@ document.querySelectorAll('.linkc').forEach(link => {
     else if (module === 'vars') {
        renderVars(content);
     }
+
+    else if (module === 'types') {
+        renderTypes(content);
+    }
+
+    else if (module === 'operators') {
+        rendereOperators(content);
+    }
+
+   
 
 
     
