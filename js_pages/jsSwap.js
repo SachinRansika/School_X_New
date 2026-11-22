@@ -257,6 +257,11 @@ document.querySelectorAll('.linkc').forEach(link => {
        renderSyn(content);
     }
 
+    else if (module === 'vars') {
+       renderVars(content);
+    }
+    
+
     
 
 
