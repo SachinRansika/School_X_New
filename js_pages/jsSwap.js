@@ -1443,6 +1443,10 @@ document.querySelectorAll('.linkc').forEach(link => {
        renderArrays(content);
     }
 
+        else if (module === 'objs') {
+       renderObjs(content);
+    }
+
 
     
 
