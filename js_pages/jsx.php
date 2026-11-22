@@ -30,6 +30,7 @@ if (!isset($_SESSION['useruid'])) {
     <li><a class="linkc" data-module="home" href="#">Home</a></li>
     <li><a class="linkc" data-module="syn" href="#">Syntax</a></li>
     <li><a class="linkc"  data-module = "vars" href="#"> Variables </a> </li>
+    <li><a class="linkc" data-module = "types" href = "#"> Data Types </a> </li>
 
 
 
