@@ -1224,6 +1224,166 @@ document.getElementById("result").innerHTML = text;
 }
 
 
+function  renderObjs(content){
+    content.innerHTML = 
+
+`
+<h1>JavaScript Objects</h1><br>
+
+<p>An object stores related information together, using names instead of numbers. A student has a name, an age and a city. Instead of three separate variables, you can keep all three in one object.</p><br>
+
+<h3>Arrays vs Objects</h3><br>
+
+<ul>
+    <li>An <b>array</b> is a numbered list: fruits[0], fruits[1]</li>
+    <li>An <b>object</b> is a group of named values: student.name, student.age</li>
+</ul><br>
+
+<h3>Creating an Object</h3><br>
+
+<p>Write the object inside curly brackets. Each item is a <b>property</b> made of a name and a value, separated by a colon. Properties are separated by commas.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode" rows="10" cols="50">
+let student = {
+    name: "Kamal",
+    age: 18,
+    city: "Colombo"
+};
+
+document.getElementById("result").innerHTML =
+    student.name + " is " + student.age + " years old and lives in " + student.city;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>Use a dot and the property name to get a value, for example student.name.</p><br>
+
+<h3>Accessing Properties</h3><br>
+
+<p>There are two ways to get a value: dot notation (student.name) and bracket notation (student["name"]). Bracket notation is useful when the property name is stored in a variable.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode2" rows="10" cols="50">
+let student = { name: "Kamal", age: 18 };
+let key = "age";
+
+document.getElementById("result").innerHTML =
+    student["name"] + "<br>" +
+    student[key];
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The variable key holds the text "age", so student[key] gives the age. The result is Kamal and 18.</p><br>
+
+<h3>Changing, Adding and Deleting Properties</h3><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode3" rows="10" cols="50">
+let car = { brand: "Toyota", year: 2015 };
+
+car.year = 2020;
+car.color = "White";
+delete car.brand;
+
+document.getElementById("result").innerHTML =
+    "Year: " + car.year + "<br>" +
+    "Color: " + car.color + "<br>" +
+    "Brand: " + car.brand;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The year is changed, the color is added as a new property, and the brand is deleted. A property that does not exist gives undefined.</p><br>
+
+<h3>Object Methods</h3><br>
+
+<p>A property can hold a function. This is called a method. Inside a method, the keyword <b>this</b> means the object the method belongs to.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode4" rows="10" cols="50">
+let person = {
+    firstName: "Nimal",
+    lastName: "Perera",
+    fullName: function () {
+        return this.firstName + " " + this.lastName;
+    }
+};
+
+document.getElementById("result").innerHTML = person.fullName();
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>this.firstName means the firstName of this person. Call a method with round brackets: person.fullName().</p><br>
+
+<h3>Looping Through an Object</h3><br>
+
+<p>Use a for...in loop to visit every property. The loop variable holds the property name, and you use bracket notation to get its value.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode5" rows="10" cols="50">
+let book = { title: "JavaScript Basics", pages: 200, price: 1500 };
+let text = "";
+
+for (let key in book) {
+    text += key + ": " + book[key] + "<br>";
+}
+
+document.getElementById("result").innerHTML = text;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The loop runs three times, once for each property.</p><br>
+
+<h3>An Array of Objects</h3><br>
+
+<p>Real programs often store many objects in one array, such as a list of students. This combines what you learned in the last two lessons.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode6" rows="10" cols="50">
+let students = [
+    { name: "Nimal", marks: 70 },
+    { name: "Kamal", marks: 85 },
+    { name: "Sunil", marks: 90 }
+];
+
+let text = "";
+
+for (let i = 0; i < students.length; i++) {
+    text += students[i].name + ": " + students[i].marks + "<br>";
+}
+
+document.getElementById("result").innerHTML = text;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>students[i] is one object from the list, and .name or .marks gets a value from it.</p><br>
+
+<h3>Common Mistakes</h3><br>
+
+<ul>
+    <li>Using = instead of : between a property name and its value inside the curly brackets.</li>
+    <li>Forgetting the comma between properties.</li>
+    <li>Using a property name that does not exist, which gives undefined.</li>
+    <li>Forgetting the round brackets when calling a method.</li>
+</ul><br>
+
+<h3>What's Next?</h3><br>
+
+<p>In the next lesson, you will learn about events, which let your page react when the user clicks or types. Click <b>Events</b> in the menu on the left once it is added.</p>
+`;
+}
+
 
 
 
