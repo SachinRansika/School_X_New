@@ -233,6 +233,158 @@ document.getElementById("result").innerHTML = "Total: " + total;
 }
 
 
+function renderTypes(content){
+    content.innerHTML =
+
+    `
+    <h1> JavaScript Data Types </h1></br>
+
+    <p> A data type tells JavaScript what kind of value a variable holds. A name is text, an age is a number, and a yes/no answer is true or false. JavaScript treats each kind differently. <p>
+
+    </br>
+
+    <h3> The Main Data Types </h3>
+
+    <ul>
+
+       <li><b> String </b> - text that written inside quotes </li>
+       <li><b> Number </b> - whole numbers and decimal numbers </li>
+       <li><b> Boolean </b> - true or false </li>
+       <li><b> Array </b> - a list of values </li>
+       <li><b> Object </b> - a collection of named values </li>
+       <li><b>  Undefined </b> - a variable that has no value yet </li>
+       <li> <b> Null </b> - a variable that has no value at all </li>
+
+       </ul> 
+
+       <br>
+
+
+       <h3>Strings</h3><br>
+
+<p>A string is text. Write it inside double quotes or single quotes.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode" rows="10" cols="50">
+let firstName = "Nimal";
+let lastName = 'Perera';
+
+document.getElementById("result").innerHTML = firstName + " " + lastName;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>Both quote styles work. Just end the string with the same quote you started with.</p><br>
+
+
+
+<h3>Numbers</h3><br>
+
+<p>Numbers are written without quotes. They can be whole numbers or have decimals.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode2" rows="10" cols="50">
+let age = 20;
+let height = 5.8;
+
+document.getElementById("result").innerHTML = age + height;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>JavaScript adds the two numbers together and shows 25.8.</p><br>
+
+<h3>Numbers vs Strings</h3><br>
+
+<p>A number in quotes is a string, not a number. This changes how the + sign works:</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode3" rows="10" cols="50">
+let a = 10;
+let b = "10";
+
+document.getElementById("result").innerHTML = (a + a) + " and " + (b + b);
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>With numbers, + adds them and gives 20. With strings, + joins them and gives 1010.</p><br>
+
+
+
+
+<h3>Booleans</h3><br>
+
+<p>A boolean has only two possible values: true or false. Booleans are written without quotes and are used in conditions, which you will learn later.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode4" rows="10" cols="50">
+let isStudent = true;
+let isLoggedIn = false;
+
+document.getElementById("result").innerHTML = isStudent + " and " + isLoggedIn;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+
+<h3>Arrays and Objects</h3><br>
+
+<p>An array stores a list of values inside square brackets. An object stores named values inside curly brackets.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode5" rows="10" cols="50">
+let fruits = ["Apple", "Banana", "Mango"];
+let student = { name: "Kamal", age: 18 };
+
+document.getElementById("result").innerHTML = fruits[0] + " and " + student.name;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>fruits[0] gets the first item of the array. student.name gets the name from the object. You will study both in their own lessons.</p><br>
+
+<h3>Finding a Data Type with typeof</h3><br>
+
+<p>The typeof operator tells you what type a value is.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode6" rows="10" cols="50">
+let text = "Hello";
+let num = 25;
+let flag = true;
+
+document.getElementById("result").innerHTML =
+    typeof text + ", " + typeof num + ", " + typeof flag;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form><br>
+
+<p>The result is string, number, boolean.</p><br>
+
+
+
+
+<h3>Undefined and Null</h3><br>
+
+<p>A variable that is created without a value is <b>undefined</b>. <b>null</b> is a value you set yourself to say "there is nothing here".</p><br>
+
+<h3>What's Next?</h3><br>
+
+<p>In the next lesson, you will learn about operators, which let you calculate and compare values. Click <b>Operators</b> in the menu on the left once it is added.</p>
+
+
+    `
+}
+
+
+
 
 
 
@@ -260,7 +412,7 @@ document.querySelectorAll('.linkc').forEach(link => {
     else if (module === 'vars') {
        renderVars(content);
     }
-    
+
 
     
 
