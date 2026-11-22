@@ -1378,9 +1378,6 @@ document.getElementById("result").innerHTML = text;
     <li>Forgetting the round brackets when calling a method.</li>
 </ul><br>
 
-<h3>What's Next?</h3><br>
-
-<p>In the next lesson, you will learn about events, which let your page react when the user clicks or types. Click <b>Events</b> in the menu on the left once it is added.</p>
 `;
 }
 
