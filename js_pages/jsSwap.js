@@ -544,6 +544,174 @@ document.getElementById("result").innerHTML =
 
 
 
+function  renderCond(content){
+    content.innerHTML = 
+
+`
+<h1>JavaScript Conditions</h1><br>
+
+<p>Conditions let your program make decisions. The code checks if something is true or false, and then chooses what to do. For example: if the user is 18 or older, allow entry, otherwise do not.</p><br>
+
+<h3>Conditional Statements</h3><br>
+
+<ul>
+    <li><b>if</b> - runs code only if a condition is true</li>
+    <li><b>else</b> - runs code if the condition is false</li>
+    <li><b>else if</b> - checks another condition if the first one is false</li>
+    <li><b>switch</b> - chooses one of many blocks of code</li>
+</ul>
+
+<br>
+
+<h3>The if Statement</h3><br>
+
+<p>Write the condition inside round brackets. The code inside the curly brackets runs only when the condition is true.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode" rows="10" cols="50">
+let age = 20;
+
+if (age >= 18) {
+    document.getElementById("result").innerHTML = "You are an adult.";
+}
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form>
+
+<br>
+
+<p>The condition age &gt;= 18 is true, so the message is shown. Change age to 15 and run it again. Nothing is shown, because the condition is false.</p><br>
+
+<h3>The else Statement</h3><br>
+
+<p>Use else to run different code when the condition is false.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode2" rows="10" cols="50">
+let marks = 40;
+
+if (marks >= 50) {
+    document.getElementById("result").innerHTML = "Pass";
+} else {
+    document.getElementById("result").innerHTML = "Fail";
+}
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form>
+<br>
+
+<p>Only one of the two blocks runs. Since 40 is less than 50, the else block runs and shows Fail.</p><br>
+
+<h3>The else if Statement</h3><br>
+
+<p>Use else if when you have more than two choices. JavaScript checks the conditions from top to bottom and runs the first one that is true.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode3" rows="10" cols="50">
+let score = 72;
+let grade;
+
+if (score >= 75) {
+    grade = "A";
+} else if (score >= 65) {
+    grade = "B";
+} else if (score >= 50) {
+    grade = "C";
+} else {
+    grade = "F";
+}
+
+document.getElementById("result").innerHTML = "Grade: " + grade;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form>
+
+<br>
+
+<p>72 is not 75 or more, but it is 65 or more, so the grade is B. The remaining conditions are skipped.</p><br>
+
+<h3>Using Logical Operators</h3><br>
+
+<p>You can combine conditions with the logical operators from the last lesson: &amp;&amp; (AND), || (OR) and ! (NOT).</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode4" rows="10" cols="50">
+let age = 20;
+let hasTicket = true;
+
+if (age >= 18 && hasTicket) {
+    document.getElementById("result").innerHTML = "Entry allowed";
+} else {
+    document.getElementById("result").innerHTML = "Entry denied";
+}
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form>
+
+<br>
+
+<p>Both conditions must be true for entry. Change hasTicket to false and see what happens.</p><br>
+
+<h3>The switch Statement</h3><br>
+
+<p>When you compare one value against many fixed options, switch is shorter than a long chain of else if. The break keyword stops JavaScript from running the next case, and default runs when nothing matches.</p><br>
+
+<form action="../output.php" method="post" target="_blank">
+    <textarea name="jscode" id="jscode5" rows="10" cols="50">
+let day = 3;
+let dayName;
+
+switch (day) {
+    case 1:
+        dayName = "Monday";
+        break;
+    case 2:
+        dayName = "Tuesday";
+        break;
+    case 3:
+        dayName = "Wednesday";
+        break;
+    default:
+        dayName = "Unknown day";
+}
+
+document.getElementById("result").innerHTML = dayName;
+    </textarea>
+    <br>
+    <button type="submit" name="runJs">Run</button>
+</form>
+
+<br>
+
+<p>The value of day is 3, so the case 3 block runs and shows Wednesday. Try changing day to 7.</p><br>
+
+<h3>Common Mistakes</h3><br>
+
+<ul>
+    <li>Using = instead of === inside a condition. A single = stores a value, it does not compare.</li>
+    <li>Forgetting the curly brackets or the round brackets around the condition.</li>
+    <li>Forgetting break in a switch statement, which makes the next case run too.</li>
+</ul>
+
+<br>
+
+<h3>What's Next?</h3><br>
+
+<p>In the next lesson, you will learn about loops, which repeat code many times. Click <b>Loops</b> in the menu on the left once it is added.</p>
+`;
+}
+
+
+
+
+
+
+
+
 
 
 
@@ -579,8 +747,10 @@ document.querySelectorAll('.linkc').forEach(link => {
     }
 
     else if (module === 'operators') {
-        rendereOperators(content);
+        renderOperators(content);
     }
+
+    
 
    
 
