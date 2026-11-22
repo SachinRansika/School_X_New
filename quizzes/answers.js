@@ -39,5 +39,7 @@
           
 
       document.getElementById("result").innerText =
-        "You scored " + score + " out of " + Object.keys(answers).length;
+        "You scored " + score + " out of " + 3;
     }
+
+    //Object.keys(answers).length

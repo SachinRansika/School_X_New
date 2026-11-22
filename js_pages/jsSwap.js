@@ -383,7 +383,7 @@ document.getElementById("result").innerHTML =
 }
 
 
-function rendereOperators (content){
+function renderOperators(content){
     content.innerHTML =
     `
 
@@ -544,7 +544,7 @@ document.getElementById("result").innerHTML =
 
 
 
-function  renderConditions(content){
+function renderCond(content){
     content.innerHTML = 
 
 `

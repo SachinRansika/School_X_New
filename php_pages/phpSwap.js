@@ -971,9 +971,15 @@ document.querySelectorAll('.linkd').forEach(link => {
     }else if (module === 'forms') {
       renderForms(content);
     }
+
+     
   });
+ 
 });
 
+ const content = document.getElementById('portalContent');
 
-const content = document.getElementById('portalContent');
-renderHome(content);
+     renderHome(content);
+
+
+

@@ -1,118 +1,85 @@
+<?php
+session_start();
+if (!isset($_SESSION['useruid'])) {
+    header("Location: ../login/login.php");
+    exit();
+}
+?>
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 
 <head>
-    <meta charset="UTF-8">
-    <title>CSS Tutorial - SchoolX</title>
 
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-        }
+    <link rel="stylesheet" href="../headerStyle.css">
+    <link rel="stylesheet" href="../sidebarStyle.css">
+    <link rel="stylesheet" href="../textareaStyle.css">
 
-        .sidebar {
-            width: 220px;
-            height: 100vh;
-            background-color: #e7e9eb;
-            position: fixed;
-            padding-top: 15px;
-            overflow-y: auto;
-        }
 
-        .sidebar h3 {
-            padding-left: 12px;
-        }
 
-        .sidebar a {
-            display: block;
-            padding: 12px;
-            text-decoration: none;
-            color: black;
-        }
-
-        .sidebar a:hover {
-            background-color: #04AA6D;
-            color: white;
-        }
-
-        .content {
-            margin-left: 240px;
-            padding: 30px;
-        }
-    </style>
 </head>
 
 <body>
 
-    <!-- CSS SIDEBAR NAVIGATION -->
-
-    <div class="sidebar">
-
-        <h3>CSS Tutorial</h3>
-
-        <a href="#" id="homeLink">CSS HOME</a>
-
-        <a href="#" id="introLink">CSS Introduction</a>
-
-        <a href="#" id="syntaxLink">CSS Syntax</a>
-
-        <a href="#" id="selectorsLink">CSS Selectors</a>
-
-        <a href="#" id="groupingSelectorsLink">
-            CSS Grouping Selectors
-        </a>
-
-        <a href="#" id="howToLink">CSS How To</a>
-
-        <a href="#" id="commentsLink">CSS Comments</a>
-
-        <a href="#" id="errorsLink">CSS Errors</a>
-
-        <a href="#" id="colorsLink">CSS Colors</a>
-
-        <a href="#" id="backgroundsLink">CSS Backgrounds</a>
-
-        <a href="#" id="bordersLink">CSS Borders</a>
-
-        <a href="#" id="marginsLink">CSS Margins</a>
-
-        <a href="#" id="paddingLink">CSS Padding</a>
-
-        <a href="#" id="heightWidthLink">CSS Height and Width</a>
-
-        <a href="#" id="boxModelLink">CSS Box Model</a>
-
-        <a href="#" id="outlineLink">CSS Outline</a>
-
-        <a href="#" id="textLink">CSS Text</a>
-
-        <a href="#" id="fontsLink">CSS Fonts</a>
-
-        <a href="#" id="iconsLink">CSS Icons</a>
-
-        <a href="#" id="linksLink">CSS Links</a>
-
-        <a href="#" id="listsLink">CSS Lists</a>
-
-        <a href="#" id="tablesLink">CSS Tables</a>
-
-        <a href="#" id="displayLink">CSS Display</a>
-
-      
-
-    </div>
+    <?php include '../header.php'; ?>
 
 
+    <ul class="sidebar">
+ 
+
+    <li><a class="linka" data-module="home" href="#">CSS HOME</a></li>
+    <li><a class="linka" data-module="intro" href="#">CSS Introduction</a></li>
+    <li><a class="linka" data-module="syntax" href="#">CSS Syntax</a></li>
+    <li><a class="linka" data-module="selectors" href="#">CSS Selectors</a></li>
+    <li><a class="linka" data-module="groupingSelectors" href="#">CSS Grouping Selectors</a></li>
+    <li><a class="linka" data-module="how-to" href="#">CSS How To</a></li>
+    <li><a class="linka" data-module="comments" href="#">CSS Comments</a></li>
+    <li><a class="linka" data-module="errors" href="#">CSS Errors</a></li>
+    <li><a class="linka" data-module="colors" href="#">CSS Colors</a></li>
+    <li><a class="linka" data-module="backgrounds" href="#">CSS Backgrounds</a></li>
+    <li><a class="linka" data-module="borders" href="#">CSS Borders</a></li>
+    <li><a class="linka" data-module="margins" href="#">CSS Margins</a></li>
+    <li><a class="linka" data-module="padding" href="#">CSS Padding</a></li>
+    <li><a class="linka" data-module="height-width" href="#">CSS Height and Width</a></li>
+    <li><a class="linka" data-module="box-model" href="#">CSS Box Model</a></li>
+    <li><a class="linka" data-module="outline" href="#">CSS Outline</a></li>
+    <li><a class="linka" data-module="text" href="#">CSS Text</a></li>
+    <li><a class="linka" data-module="fonts" href="#">CSS Fonts</a></li>
+    <li><a class="linka" data-module="icons" href="#">CSS Icons</a></li>
+    <li><a class="linka" data-module="links" href="#">CSS Links</a></li>
+    <li><a class="linka" data-module="lists" href="#">CSS Lists</a></li>
+    <li><a class="linka" data-module="tables" href="#">CSS Tables</a></li>
+    <li><a class="linka" data-module="display" href="#">CSS Display</a></li>
+
+
+ 
+
+
+</ul>
+
+
+
+
+
+
+
+
+    <div id="content" style="margin-left:210px; padding:80px 16px 20px; height:1000px;">
+
+
+
+
+            <div class="contentBody" id="portalContent">
+                
     
 
-    <div class="content" id="portalContent"></div>
 
+        </div>
 
-   
+        
+    </div>
 
-    <script src="CSSswap.js"></script>
-
+    <script src="cssSwap.js"></script>
 </body>
 
 </html>

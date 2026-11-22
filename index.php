@@ -1,6 +1,6 @@
 <?php
 session_start();
-$loggedIn = isset($_SESSION["userid"]);
+$loggedIn = isset($_SESSION["useruid"]);
 
 $htmlLink = $loggedIn ? "html_pages/htmlx.php" : "login/login.php";
 $cssLink  = $loggedIn ? "css_pages/cssx.php"   : "login/login.php";
@@ -33,29 +33,36 @@ $phpLink  = $loggedIn ? "php_pages/phpx.php"   : "login/login.php";
     <img src="images/school.png" alt="schoolX illustration">
     <h1>Learn to Code. Build Your Future.</h1>
     <p>Learn HTML, CSS, JavaScript and PHP with free tutorials, examples and hands-on practice.</p>
-    <?php if(!$loggedIn): ?>
     <p>Create a free account to unlock more features</p>
 
     <div class="features">
         <ul>
-            <li>Progress tracking</li>
-            <li>Ad-free learning</li>
-            <li>Practice problems</li>
-            <li>Challenges</li>
+            <li>Free HTML, CSS, JavaScript &amp; PHP tutorials</li>
+            <li>Try-it-yourself code editor</li>
+            <li>Instant side-by-side output</li>
+            <li>Safe, sandboxed code runner</li>
         </ul>
 
         <ul>
-            <li>Build &amp; host websites</li>
-            <li>XP &amp; Streaks</li>
-            <li>Leagues</li>
-            <li>Avatar</li>
+        <li>Quizzes for every language</li>
+        <li>Instant quiz scoring</li>
+        <li>Step-by-step lessons</li>
+        <li>Secure login &amp; accounts</li>
         </ul>
     </div>
 
 
 
-    <p class="signin">Already a member? <a href="login/login.php">Sign in</a></p>
+     <?php if ($loggedIn): ?>
+        <p>Welcome to SchoolX.</p>
+        
+    <?php else: ?>
+        <p class="signin">Already a member?<a href="login/login.php">Sign in</a> </p>
+    
+    
     <?php endif; ?>
+
+
 </div>
 
 <div class="container">
@@ -114,9 +121,9 @@ $phpLink  = $loggedIn ? "php_pages/phpx.php"   : "login/login.php";
     </div>
 </div>
 
-    <div class="content2" id="about">
+    <div class="content3" id="about">
         <div class="whyw">
-            <h2>About SchoolX</h2>
+            <h3>About SchoolX</h3>
             <p>SchoolX is a learning website built by our group for beginners who want to learn web development step by step.</p>
             <h3>Our Goal</h3>
             <p>We want learning to be simple: short lessons, clear examples, and a place to practise what you learn.</p>
@@ -153,17 +160,24 @@ $phpLink  = $loggedIn ? "php_pages/phpx.php"   : "login/login.php";
     <div class="final">
         <ul>
             <li style="font-weight: bold; color: #93deff;">Learn</li>
-            <li><a href="<?= $htmlLink ?>" style="text-decoration: none;">HTML</a></li>
-            <li><a href="<?= $cssLink ?>" style="text-decoration: none;">CSS</a></li>
-            <li><a href="<?= $jsLink ?>" style="text-decoration: none;">JavaScript</a></li>
-            <li><a href="<?= $phpLink ?>" style="text-decoration: none;">PHP</a></li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>PHP</li>
         </ul>
 
         <ul>
             <li style="font-weight: bold; color: #93deff;">About Us</li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#languages">Courses</a></li>
+            <li>About Us</li>
+            <li>Courses</li>
         </ul>
+
+                <ul> 
+        <li style="font-weight: bold; color: #93deff;">Connect</li>
+        <li>GitHub</li>
+        <li>YouTube</li>
+        <li>Instagram</li>
+</ul>
     </div>
 
     <p>© 2026 SchoolX. All rights reserved.</p>

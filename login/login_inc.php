@@ -8,6 +8,7 @@ if(isset($_POST["login"])){
     require_once 'function_inc.php';
 
     if(emptyInputsLogin($userId, $pwd) !==false){
+        header('Location: login.php?error=emptyInputs');
             exit();
     }
 

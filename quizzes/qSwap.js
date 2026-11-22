@@ -35,6 +35,10 @@ function  renderHtml(content){
   </form>
 
   <div id="result"></div>
+  <br>
+  <a href="../html_pages/htmlx.php">
+    <button type="button">Back to learn</button>
+</a>
 
   `;
 }
@@ -76,6 +80,10 @@ function  renderCss(content){
   </form>
 
   <div id="result"></div>
+    <br>
+  <a href="../css_pages/cssx.php">
+    <button type="button">Back to learn</button>
+</a>
 
   `;
 }
@@ -90,8 +98,8 @@ function  renderJs(content){
       <p>1. Which keyword is used to declare a variable in JavaScript?</p>
       <div class="options">
         <label><input type="radio" name="jq1" value="a"> var</label>
-        <label><input type="radio" name="jq1" value="b"> let</label>
-        <label><input type="radio" name="jq1" value="c"> const</label>
+        <label><input type="radio" name="jq1" value="b"> int</label>
+        <label><input type="radio" name="jq1" value="c"> dim</label>
       </div>
     </div>
 
@@ -117,6 +125,10 @@ function  renderJs(content){
   </form>
 
   <div id="result"></div>
+    <br>
+  <a href="../js_pages/jsx.php">
+    <button type="button">Back to learn</button>
+</a>
 
   `;
 }
@@ -159,6 +171,10 @@ function  renderPhp(content){
   </form>
 
   <div id="result"></div>
+    <br>
+  <a href="../php_pages/phpx.php">
+    <button type="button">Back to learn</button>
+</a>
 
 
   `;

@@ -35,7 +35,7 @@ function uidExists($conn, $usernameU, $email){
 
     $stmt = mysqli_stmt_init($conn);
     if(!mysqli_stmt_prepare($stmt, $sql)){
-         header("location: signup.php?error = stmt failed");
+         header("location: signup.php?error=stmtfailed");
         exit();
 
     }
@@ -59,14 +59,14 @@ function createUser($conn, $Uname, $email, $usernameU, $pwd){
     $stmt = mysqli_stmt_init($conn);
 
     if(!mysqli_stmt_prepare($stmt, $sql)){
-         header("location: signup.php?error = stmt failed");
+         header("location: signup.php?error=stmtfailed");
         exit();
     }
     $hashedpwd = password_hash($pwd, PASSWORD_DEFAULT);
     mysqli_stmt_bind_param($stmt, "ssss", $Uname, $email, $usernameU, $hashedpwd);
     mysqli_stmt_execute($stmt);
     mysqli_stmt_close($stmt);
-    header("location: login.php?error= noneerror");
+    header("location: login.php?error=noneerror");
     exit();
 
 }
@@ -86,14 +86,14 @@ function loginUser($conn, $userId, $pwd){
     $uidexists = uidexists($conn, $userId, $userId);
 
     if($uidexists === false){
-        header("location: signup.php?error = wronglogin1");
+        header("location: login.php?error=wronglogin1");
         exit();
     }
     $pwdhashed = $uidexists["passwordU"];
     $checkpwd = password_verify($pwd, $pwdhashed);
 
     if($checkpwd === false){
-        header("location: login.php?error = wronglogin2");
+        header("location: login.php?error=wronglogin2");
         exit();
     }else if($checkpwd === true){
         session_start();

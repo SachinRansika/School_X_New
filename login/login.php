@@ -84,6 +84,26 @@ h4 {
         <input type="password" name="password" id="password" placeholder="Password" required><br><br>
         <button name="login">Log In</button>
     </form>
+
+    <?php
+
+        if(isset($_GET["error"])){
+            if($_GET["error"] == "emptyInputs"){
+                echo '<div class="error">Fill in the all fields</div>'; 
+            }elseif($_GET["error"] == "wronglogin1"){
+                echo '<div class="error">Invalid Details</div>'; 
+            }elseif($_GET["error"] == "wronglogin2"){
+                echo '<div class="error">Password is incorrect</div>'; 
+            }elseif($_GET["error"] == "noneerror"){
+                echo '<div class="error">Account Created</div>'; 
+            }elseif($_GET["error"] == "stmtfailed"){
+                echo '<div class="error">Something went wrong</div>'; 
+            }
+        }
+
+    ?> 
+
+
     <h4>Not account yet <a href="signup.php">create account</a></h4>
     
     </div>

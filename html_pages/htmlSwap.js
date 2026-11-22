@@ -2275,15 +2275,13 @@ function renderForms(content){
 
                         <br><br>
 
-                        <button type="submit">Register</button>
-                        <button type="reset">Clear</button>
+
 
                     </form>
 
                 </body>
             </html>
         </textarea>
-        <br>
         <button type="submit" name="runHtml">Run</button>
     </form>
 
@@ -4359,10 +4357,12 @@ document.querySelectorAll('.linkb').forEach(link => {
     }else if (module === 'symbols') {
       renderSymbols(content);
     }
+
+    
   });
 });
 
-
-const content = document.getElementById('portalContent');
+ const content = document.getElementById('portalContent');
 renderHome(content);
+
 

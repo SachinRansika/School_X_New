@@ -87,6 +87,27 @@ h4 {
         <input type="password" name="pwdr" id="pwdr" placeholder="Repeat Password" required><br><br>
         <button name="signup">Sign Up</button>
     </form>
+
+    <?php
+
+        if(isset($_GET["error"])){
+            if($_GET["error"] == "emptyInputs"){
+                echo '<div class="error">Fill in the all fields</div>'; 
+            }elseif($_GET["error"] == "invalidEmail"){
+                echo '<div class="error">Invalid Email</div>'; 
+            }elseif($_GET["error"] == "passwordMissMatch"){
+                echo '<div class="error">Password not matching</div>'; 
+            }elseif($_GET["error"] == "uidExists"){
+                echo '<div class="error">Username / email already in use</div>'; 
+            }elseif($_GET["error"] == "stmtfailed"){
+                echo '<div class="error">Something went wrong</div>'; 
+            }
+        }
+
+    ?>
+
+    
+
     <h4>Already have an account <a href="login.php">login</a></h4>
     
     </div>

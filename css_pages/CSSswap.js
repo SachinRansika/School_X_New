@@ -1,7 +1,5 @@
-const content = document.getElementById("portalContent");
 
 
-// CSS HOME PAGE
 function renderHome() {
 
     content.innerHTML = `
@@ -17,9 +15,6 @@ function renderHome() {
                 It controls the appearance and layout of web pages.
             </p>
 
-            <button onclick="renderIntroduction()">
-                Start Learning CSS
-            </button>
         </div>
 
 
@@ -93,16 +88,12 @@ p {
         </div>
 
 
-        <div class="tutorial-navigation">
-            <button onclick="renderIntroduction()">
-                Next ❯
-            </button>
-        </div>
+
 
     `;
 }
 
-// CSS INTRODUCTION PAGE
+
 function renderIntroduction() {
 
     content.innerHTML = `
@@ -220,22 +211,10 @@ p {
         </div>
 
 
-        <div class="tutorial-navigation">
-
-            <button onclick="renderHome()">
-                ❮ Previous
-            </button>
-
-            <button onclick="renderSyntax()">
-                Next ❯
-            </button>
-
-        </div>
-
     `;
 }
 
-// CSS SYNTAX PAGE
+
 function renderSyntax() {
 
     content.innerHTML = `
@@ -367,22 +346,12 @@ p {
         </div>
 
 
-        <div class="tutorial-navigation">
 
-            <button onclick="renderIntroduction()">
-                ❮ Previous
-            </button>
-
-            <button onclick="renderSelectors()">
-                Next ❯
-            </button>
-
-        </div>
 
     `;
 }
 
-// CSS SELECTORS PAGE
+
 function renderSelectors() {
 
     content.innerHTML = `
@@ -538,23 +507,14 @@ function renderSelectors() {
         </div>
 
 
-        <div class="tutorial-navigation">
 
-            <button onclick="renderSyntax()">
-                ❮ Previous
-            </button>
-
-            <button onclick="renderGroupingSelectors()">
-                Next ❯
-            </button>
-
-        </div>
 
     `;
 }
 
-// CSS GROUPING SELECTORS PAGE
-function renderGroupingSelectors() {
+
+
+function rendergroupingSelectors() {
 
     content.innerHTML = `
 
@@ -664,17 +624,7 @@ p {
         </div>
 
 
-        <div class="tutorial-navigation">
 
-            <button onclick="renderSelectors()">
-                ❮ Previous
-            </button>
-
-            <button onclick="renderHowTo()">
-               Next ❯
-            </button>
-
-        </div>
 
     `;
 }
@@ -836,15 +786,7 @@ p {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderGroupingSelectors()">
-                ❮ Previous
-            </button>
 
-            <button onclick="renderComments()">
-                Next ❯
-            </button>
-        </div>
     `;
 }
 
@@ -946,15 +888,7 @@ p {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderHowTo()">
-                ❮ Previous
-            </button>
 
-            <button onclick="renderErrors()">
-                Next ❯
-            </button>
-        </div>
     `;
 }
 
@@ -1124,10 +1058,7 @@ p {
             Correcting the code helps the intended styles appear.
         </div>
 
-        <div class="tutorial-navigation">
-            <button onclick="renderComments()">❮ Previous</button>
-            <button onclick="renderColors()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -1198,10 +1129,7 @@ h2 {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderErrors()">❮ Previous</button>
-            <button onclick="renderBackgrounds()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -1281,10 +1209,7 @@ p {
         )}
 
         
-        <div class="tutorial-navigation">
-    <button onclick="renderColors()">❮ Previous</button>
-    <button onclick="renderBorders()">Next ❯</button>
-</div>
+
     `;
 }
 
@@ -1376,10 +1301,6 @@ p {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderBackgrounds()">❮ Previous</button>
-            <button onclick="renderMargins()">Next ❯</button>
-        </div>
     `;
 }
 
@@ -1452,10 +1373,7 @@ h2 {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderBorders()">❮ Previous</button>
-            <button onclick="renderPadding()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -1530,10 +1448,7 @@ function renderPadding() {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderMargins()">❮ Previous</button>
-            <button onclick="renderHeightWidth()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -1611,10 +1526,7 @@ function renderHeightWidth() {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderPadding()">❮ Previous</button>
-            <button onclick="renderBoxModel()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -1699,10 +1611,7 @@ function renderBoxModel() {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderHeightWidth()">❮ Previous</button>
-            <button onclick="renderOutline()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -1793,10 +1702,7 @@ p {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderBoxModel()">❮ Previous</button>
-            <button onclick="renderText()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -1901,10 +1807,7 @@ h2 {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderOutline()">❮ Previous</button>
-            <button onclick="renderFonts()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -2001,10 +1904,7 @@ h2 {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderText()">❮ Previous</button>
-            <button onclick="renderIcons()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -2099,10 +1999,7 @@ h1:hover::before {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderFonts()">❮ Previous</button>
-            <button onclick="renderLinks()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -2201,10 +2098,7 @@ a:hover {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderIcons()">❮ Previous</button>
-            <button onclick="renderLists()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -2287,10 +2181,7 @@ ol {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderLinks()">❮ Previous</button>
-            <button onclick="renderTables()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -2375,10 +2266,7 @@ tr:hover {
 }`
         )}
 
-        <div class="tutorial-navigation">
-            <button onclick="renderLists()">❮ Previous</button>
-            <button onclick="renderDisplay()">Next ❯</button>
-        </div>
+
     `;
 }
 
@@ -2487,10 +2375,7 @@ function renderDisplay() {
             <li><b>visibility: hidden:</b> Hides the element but keeps its space.</li>
         </ul>
 
-        <div class="page-navigation">
-            <button onclick="renderTables()">❮ Previous</button>
-          
-        </div>
+
     `;
 }
 
@@ -2539,127 +2424,85 @@ function createCssExample(title, explanation, code) {
 
 // SIDEBAR NAVIGATION
 
-document.getElementById("homeLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderHome();
-});
+document.querySelectorAll('.linka').forEach(link => {
+    link.addEventListener('click', e => {
+        e.preventDefault();
 
-document.getElementById("introLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderIntroduction();
-});
+        const module = link.dataset.module;
+        const content = document.getElementById('portalContent');
 
-document.getElementById("syntaxLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderSyntax();
-});
+        if (module === 'home') {
+            renderHome(content);
 
-document.getElementById("selectorsLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderSelectors();
-});
+        } else if (module === 'intro') {
+            renderIntroduction(content);
 
-document.getElementById("groupingSelectorsLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderGroupingSelectors();
-});
+        } else if (module === 'syntax') {
+            renderSyntax(content);
 
-document.getElementById("howToLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderHowTo();
-});
+        } else if (module === 'selectors') {
+            renderSelectors(content);
 
-document.getElementById("commentsLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderComments();
-});
+        } else if (module === 'groupingSelectors') {
+            rendergroupingSelectors(content);
 
-document.getElementById("errorsLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderErrors();
-});
+        } else if (module === 'how-to') {
+            renderHowTo(content);
 
-document.getElementById("colorsLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderColors();
-});
+        } else if (module === 'comments') {
+            renderComments(content);
 
-document.getElementById("backgroundsLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderBackgrounds();
-});
+        } else if (module === 'errors') {
+            renderErrors(content);
 
-document.getElementById("bordersLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderBorders();
-});
+        } else if (module === 'colors') {
+            renderColors(content);
 
-document.getElementById("marginsLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderMargins();
-});
+        } else if (module === 'backgrounds') {
+            renderBackgrounds(content);
 
-document.getElementById("paddingLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderPadding();
-});
+        } else if (module === 'borders') {
+            renderBorders(content);
 
-document.getElementById("heightWidthLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderHeightWidth();
-});
+        } else if (module === 'margins') {
+            renderMargins(content);
 
-document.getElementById("boxModelLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderBoxModel();
-});
+        } else if (module === 'padding') {
+            renderPadding(content);
 
-document.getElementById("outlineLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderOutline();
-});
+        } else if (module === 'height-width') {
+            renderHeightWidth(content);
 
-document.getElementById("textLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderText();
-});
+        } else if (module === 'box-model') {
+            renderBoxModel(content);
 
-document.getElementById("fontsLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderFonts();
-});
+        } else if (module === 'outline') {
+            renderOutline(content);
 
-document.getElementById("iconsLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderIcons();
-});
+        } else if (module === 'text') {
+            renderText(content);
 
-document.getElementById("linksLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderLinks();
-});
+        } else if (module === 'fonts') {
+            renderFonts(content);
 
-document.getElementById("listsLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderLists();
-});
+        } else if (module === 'icons') {
+            renderIcons(content);
 
-document.getElementById("tablesLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderTables();
-});
+        } else if (module === 'links') {
+            renderLinks(content);
 
-document.getElementById("displayLink").addEventListener("click", function(event) {
-    event.preventDefault();
-    renderDisplay();
+        } else if (module === 'lists') {
+            renderLists(content);
+
+        } else if (module === 'tables') {
+            renderTables(content);
+
+        } else if (module === 'display') {
+            renderDisplay(content);
+        }
+    });
 });
 
 
-
-
-
-
-
-
-// LOAD HOME PAGE INITIALLY
-renderHome();
+ const content = document.getElementById('portalContent');
+renderHome(content);
